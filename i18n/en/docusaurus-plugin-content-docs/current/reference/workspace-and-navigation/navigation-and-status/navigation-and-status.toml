@@ -1,5 +1,5 @@
 [metadata]
-reviewed_source = "ac4e6f704e216a4c74df3057629ec05641563e5434cb332ce955dae2dea1e6bb"
+reviewed_source = "e1f0857adf1283af0edc32daa21f4287501f47a05cfe33aa60a858bce07ff16f"
 
 [[block]]
 key = "5c764d413be76d04"
@@ -66,7 +66,7 @@ translate = '''
 '''
 
 [[block]]
-key = "b7dbf4fc8c743b3f"
+key = "3ea24d050f064a5c"
 type = "table"
 origin = '''
 | 页面 | 主要用途 |
@@ -75,18 +75,18 @@ origin = '''
 | LUT 管理 | 管理 LUT、制作校准板、从照片提取 LUT、分析与对比 LUT |
 | 耗材管理 | 管理耗材档案、生成或提取梯度卡、查询叠层配方 |
 | 图像转矢量 | 将位图转换为可继续编辑或直接发送至“图像转换”的 SVG |
-| 创意工坊 | 浏览并使用扩展创意模块 |
+| [创意工坊](../creative-workshop/creative-workshop.mdx) | 在隔离沙箱中安装并运行图像处理扩展模块，将结果交回转换器或耗材库 |
 | 设置 | 配置打印机、喷嘴与切片软件，管理计算精度、缓存与界面选项 |
 '''
 translate = '''
-| Page | Purpose |
+| Page | Primary purpose |
 | --- | --- |
-| Converter | Import artwork, choose a color source and structure, preview, and export 3MF |
-| LUT Management | Manage LUTs, generate calibration boards, extract LUTs from photos, and inspect or compare LUTs |
-| Material Management | Manage material archives, generate or extract gradient cards, and query layer recipes |
-| Vectorizer | Convert bitmaps into editable SVGs or send them directly to Converter |
-| Creative Workshop | Browse and launch creative modules |
-| Settings | Configure your printer, nozzle, and slicer, and manage compute, cache, and interface options |
+| Converter | Upload artwork, configure color sources and model structure, preview, and export 3MF |
+| LUT Management | Manage LUTs, generate calibration boards, extract LUTs from photos, and analyze or compare LUTs |
+| Material Management | Manage filament profiles, generate or extract gradient cards, and query stacked color recipes |
+| Vectorizer | Trace bitmap images into editable SVGs or send them straight into Converter |
+| [Creative Workshop](../creative-workshop/creative-workshop.mdx) | Install and run sandboxed image-processing extension modules and hand outputs back to Converter or the material library |
+| Settings | Configure printers, nozzles, and slicers, and manage conversion quality, caches, and interface options |
 '''
 
 [[block]]

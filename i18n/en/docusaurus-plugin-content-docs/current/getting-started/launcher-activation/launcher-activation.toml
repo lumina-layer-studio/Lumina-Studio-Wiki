@@ -1,5 +1,5 @@
 [metadata]
-reviewed_source = "53d3e62c1fac7954590a49e04cd3107a25be2acfd3dd53d4981ddf0ba4ae099c"
+reviewed_source = "f27dbdfa55664b29914b72d1e5e1ba3f6d23600b8e1929ac2e23a6375e29bfad"
 
 [[block]]
 key = "1316211cf949a56a"
@@ -845,6 +845,171 @@ After installation completes, click **Launch Lumina**. Installed builds can also
 '''
 
 [[block]]
+key = "7df76339a1c9bd88"
+type = "heading"
+origin = '''
+## 更换电脑与自助解绑设备
+'''
+translate = '''
+## Switching computers and self-service device unbinding
+'''
+
+[[block]]
+key = "f46d01aa6288a697"
+type = "paragraph"
+origin = '''
+更换电脑、升级主板或重装操作系统后，若原授权的设备名额已满，可前往官网[启动器设备解绑页](https://www.luminastudio.com.cn/devices)自助释放闲置设备：
+'''
+translate = '''
+When you move to a new computer, replace a motherboard, or reinstall your operating system and hit your device limit, use the official [Launcher Device Unbinding page](https://www.luminastudio.com.cn/devices) to release an old slot yourself:
+'''
+
+[[block]]
+key = "6718b483e4dc2c9d"
+type = "list"
+composite = true
+origin = '''
+{{6718b483e4dc2c9d-cb6f4dba9c2597f8}}
+{{6718b483e4dc2c9d-132a953026f12c03}}
+{{6718b483e4dc2c9d-da62eaa7cd15c41b}}
+'''
+translate = '''
+{{6718b483e4dc2c9d-cb6f4dba9c2597f8}}
+{{6718b483e4dc2c9d-132a953026f12c03}}
+{{6718b483e4dc2c9d-da62eaa7cd15c41b}}
+'''
+
+[[block]]
+key = "6718b483e4dc2c9d-cb6f4dba9c2597f8"
+type = "listItem"
+composite = true
+origin = '''
+1. {{6718b483e4dc2c9d-cb6f4dba9c2597f8-7cc3c04db120e8dc}}
+   {{6718b483e4dc2c9d-cb6f4dba9c2597f8-f01c20b53ee60eda}}
+'''
+translate = '''
+1. {{6718b483e4dc2c9d-cb6f4dba9c2597f8-7cc3c04db120e8dc}}
+   {{6718b483e4dc2c9d-cb6f4dba9c2597f8-f01c20b53ee60eda}}
+'''
+
+[[block]]
+key = "6718b483e4dc2c9d-cb6f4dba9c2597f8-7cc3c04db120e8dc"
+type = "paragraph"
+origin = '''
+打开[启动器设备解绑页](https://www.luminastudio.com.cn/devices)：
+'''
+translate = '''
+Open the [Launcher Device Unbinding page](https://www.luminastudio.com.cn/devices):
+'''
+
+[[block]]
+key = "6718b483e4dc2c9d-cb6f4dba9c2597f8-f01c20b53ee60eda"
+type = "list"
+composite = true
+origin = '''
+{{6718b483e4dc2c9d-cb6f4dba9c2597f8-f01c20b53ee60eda-dd37734dfe98f6b6}}
+{{6718b483e4dc2c9d-cb6f4dba9c2597f8-f01c20b53ee60eda-02c51d5a43301887}}
+'''
+translate = '''
+{{6718b483e4dc2c9d-cb6f4dba9c2597f8-f01c20b53ee60eda-dd37734dfe98f6b6}}
+{{6718b483e4dc2c9d-cb6f4dba9c2597f8-f01c20b53ee60eda-02c51d5a43301887}}
+'''
+
+[[block]]
+key = "6718b483e4dc2c9d-cb6f4dba9c2597f8-f01c20b53ee60eda-dd37734dfe98f6b6"
+type = "listItem"
+composite = true
+origin = '''
+- {{6718b483e4dc2c9d-cb6f4dba9c2597f8-f01c20b53ee60eda-dd37734dfe98f6b6-ae03c36ce26d3be4}}
+'''
+translate = '''
+- {{6718b483e4dc2c9d-cb6f4dba9c2597f8-f01c20b53ee60eda-dd37734dfe98f6b6-ae03c36ce26d3be4}}
+'''
+
+[[block]]
+key = "6718b483e4dc2c9d-cb6f4dba9c2597f8-f01c20b53ee60eda-dd37734dfe98f6b6-ae03c36ce26d3be4"
+type = "paragraph"
+origin = '''
+**爱发电、官网 `LUM-` 订单或独立激活码**：在“订单号或激活码”填入完整凭证（可选填设备 ID 后 4 位），点击“查询已绑设备”；
+'''
+translate = '''
+**Afdian order, website `LUM-` order reference, or standalone activation code:** Paste the full credential into **Order reference or activation code** (with an optional last-4 device ID suffix) and click **Check bound devices**;
+'''
+
+[[block]]
+key = "6718b483e4dc2c9d-cb6f4dba9c2597f8-f01c20b53ee60eda-02c51d5a43301887"
+type = "listItem"
+composite = true
+origin = '''
+- {{6718b483e4dc2c9d-cb6f4dba9c2597f8-f01c20b53ee60eda-02c51d5a43301887-7bcdf6e8cbaccadd}}
+'''
+translate = '''
+- {{6718b483e4dc2c9d-cb6f4dba9c2597f8-f01c20b53ee60eda-02c51d5a43301887-7bcdf6e8cbaccadd}}
+'''
+
+[[block]]
+key = "6718b483e4dc2c9d-cb6f4dba9c2597f8-f01c20b53ee60eda-02c51d5a43301887-7bcdf6e8cbaccadd"
+type = "paragraph"
+origin = '''
+**Patreon 赞助**：点击“使用 Patreon 账号查询”，在跳转页面登录对应账号完成核验。
+'''
+translate = '''
+**Patreon membership:** Click **Continue with Patreon** and sign in with the Patreon account holding your membership.
+'''
+
+[[block]]
+key = "6718b483e4dc2c9d-132a953026f12c03"
+type = "listItem"
+composite = true
+origin = '''
+2. {{6718b483e4dc2c9d-132a953026f12c03-0ab0b9ac4d2b8573}}
+'''
+translate = '''
+2. {{6718b483e4dc2c9d-132a953026f12c03-0ab0b9ac4d2b8573}}
+'''
+
+[[block]]
+key = "6718b483e4dc2c9d-132a953026f12c03-0ab0b9ac4d2b8573"
+type = "paragraph"
+origin = '''
+在“已绑定设备”列表中核对系统类型、首次绑定时间与最近活跃时间，找到不再使用的旧设备并点击“解绑设备”。
+'''
+translate = '''
+In the **Bound devices** list, check the operating system, first-bound date, and last-seen timestamp, then click **Unbind** next to the retired computer.
+'''
+
+[[block]]
+key = "6718b483e4dc2c9d-da62eaa7cd15c41b"
+type = "listItem"
+composite = true
+origin = '''
+3. {{6718b483e4dc2c9d-da62eaa7cd15c41b-18d7536f9e68d72c}}
+'''
+translate = '''
+3. {{6718b483e4dc2c9d-da62eaa7cd15c41b-18d7536f9e68d72c}}
+'''
+
+[[block]]
+key = "6718b483e4dc2c9d-da62eaa7cd15c41b-18d7536f9e68d72c"
+type = "paragraph"
+origin = '''
+在确认弹窗中点击“确认解绑”。解绑成功后名额立即释放，即可在新电脑的 Lumina Launcher 中重新激活。
+'''
+translate = '''
+Click **Confirm unbind** in the confirmation dialog. The slot is released immediately so you can activate your new computer in Lumina Launcher.
+'''
+
+[[block]]
+key = "1d52fce682c0288a"
+type = "paragraph"
+origin = '''
+每份授权默认每 **30 天**可免费自助解绑 **1 次**，额度到期自动恢复；解绑旧设备不会删除该电脑上已离线保存的本地文件。如果只是在同一台电脑上更新启动器版本，直接覆盖安装即可保留原有绑定，无需解绑。
+'''
+translate = '''
+Each license includes **1 self-service unbind every rolling 30 days**, replenishing automatically once the window expires. Unbinding a computer never deletes local files already saved on that machine. Updating Lumina Launcher in place on the same computer keeps your existing binding intact—no unbind needed.
+'''
+
+[[block]]
 key = "3b30b685be5af364"
 type = "heading"
 origin = '''
@@ -983,23 +1148,23 @@ Click **Check for updates** to refresh the release list. If the launcher reports
 '''
 
 [[block]]
-key = "d491fe723b22abc3"
+key = "0e9e399c45d9cca6"
 type = "heading"
 origin = '''
-### 界面上没有“通过 Patreon 激活”按钮？
+### 界面上没有“通过 Patreon 激活”按钮，或自定义安装目录启动报错？
 '''
 translate = '''
-### "Activate with Patreon" is missing
+### Missing "Activate with Patreon", or startup fails in a custom install folder
 '''
 
 [[block]]
-key = "301ca6a85d41ac37"
+key = "fcef8062e894de8e"
 type = "paragraph"
 origin = '''
-请从官方渠道下载安装最新版 Lumina Launcher 后重试。
+请将 Lumina Launcher 更新至最新正式版（`0.1.19` 及以上）。新版启动器包含 Patreon 网页授权入口，并会自动修复 Windows 自定义安装目录及旧版管理员权限遗留的运行时访问权限问题，保留本机已有耗材与配置数据。
 '''
 translate = '''
-Download and install the latest Lumina Launcher from an official channel.
+Update Lumina Launcher to version `0.1.19` or newer. Current builds include browser-based Patreon sign-in and automatically repair Windows runtime sandbox permissions in custom installation folders or directories previously created under administrator privileges, while preserving your local materials and settings.
 '''
 
 [[block]]

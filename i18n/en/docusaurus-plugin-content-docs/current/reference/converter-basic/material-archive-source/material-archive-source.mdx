@@ -17,11 +17,12 @@ Material Archive mode uses individual filament profiles measured from gradient c
 
 Click **Select Materials** to pick filaments from your material library. Once confirmed, the list order defines the material-slot order used in generated recipes. Adding, removing, replacing, or reordering materials clears the current preview so you can regenerate it with the updated set. If a material folder was renamed in the library, Lumina Studio automatically links to the updated name; missing profiles are never silently replaced with unrelated filaments.
 
-## Color Layers
+## Color Layers and Dynamic Effective Layer Count
 
-Sets how many printed color layers each pixel recipe stacks, adjustable from **5–10** layers (default **5**). Because the same filament can appear on multiple layers, the layer count is independent of how many spools you select—for example, a 5-spool set can still generate 10-layer recipes.
+- **Fixed color layers:** Sets how many printed color layers form each pixel's recipe. The standard range spans **5–10** layers (default **5**), and enabling extended layer limits raises the ceiling up to **30 layers**. Because the same spool can be reused across multiple print layers, the color-layer count is not limited by the number of selected spools.
+- **Dynamic effective layers:** Lets you choose a **Minimum layers** and **Maximum layers** span between 5 and 30 layers alongside an allowed **ΔE₀₀ tolerance** (`0–5`, default `0.5`). Deep shadows and saturated hues keep the extra layers they need, while lighter regions shorten their active color stack using base-plate padding whenever the color difference stays within your tolerance.
 
-Increasing **Color Layers** expands the pool of achievable colors while also increasing model height and solve time. Regenerate the preview after changing this value.
+Raising the layer ceiling expands candidate color combinations while increasing model thickness and first-time catalog build time. After changing the layer count, dynamic span, or tolerance, regenerate the preview to apply the new recipes.
 
 ## Layer Height
 
@@ -57,6 +58,8 @@ Exhaustive and smart caches are stored separately and never overwrite each other
 
 ## Related pages
 
+- [Gamut Coverage and Filament Contribution](../../materials-and-recipes/material-gamut/material-gamut.mdx)
+- [Solver Cache](../../materials-and-recipes/material-solver-cache/material-solver-cache.mdx)
 - [Managing the Material Library](../../../knowledge/material-library-management/material-library-management.mdx)
 - [Choosing filaments](../../../knowledge/filament-selection/filament-selection.mdx)
 - [Exhaustive Cache Density](../../settings-import-export/solver-cache-density/solver-cache-density.mdx)

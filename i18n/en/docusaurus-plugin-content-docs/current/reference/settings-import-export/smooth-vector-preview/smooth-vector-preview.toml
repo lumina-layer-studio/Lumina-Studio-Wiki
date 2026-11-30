@@ -1,0 +1,471 @@
+[metadata]
+reviewed_source = "a55ca489719547e44d73751dd55eedc6ad490c9fea58153137d59993d80b70be"
+
+[[block]]
+key = "fe9d75e8529a8e13"
+type = "yaml"
+origin = '''
+---
+title: "平滑 SVG 轻量预览"
+description: "原生矢量模式下的浏览器 3D 预览网格构建方式、生效范围与排障回退说明。"
+sidebar_position: 5.5
+---
+'''
+translate = '''
+---
+title: "Smooth Lightweight SVG Preview"
+description: "How Lumina builds analytic browser 3D preview meshes in Vector mode, when the setting applies, and when previews fall back to pixel segmentation."
+sidebar_position: 5.5
+---
+'''
+
+[[block]]
+key = "5c10b224efafd2d3"
+type = "heading"
+origin = '''
+# 平滑 SVG 轻量预览
+'''
+translate = '''
+# Smooth Lightweight SVG Preview
+'''
+
+[[block]]
+key = "ff21c844af8d22a9"
+type = "paragraph"
+origin = '''
+打开**设置 → 转换与精度**，可找到**平滑 SVG 轻量预览**开关（默认开启）。开启后，原生“矢量”模式的单图预览直接根据 SVG 解析轮廓生成浏览器轻量 3D 模型，既消除曲线与斜边的像素台阶感，又省去逐像素切分产生的冗余三角面，显著减小前端 3D 网格体积并让旋转缩放更轻快；关闭后则回退为像素分段预览网格。
+'''
+translate = '''
+Under **Settings → Conversion & Quality**, **Smooth lightweight SVG preview** is enabled by default. When turned on, single-artwork previews in **Vector** mode extrude browser 3D geometry directly from parsed SVG contours—eliminating pixel stair-stepping along curves and diagonals while skipping per-pixel mesh subdivision so frontend 3D GLBs stay much smaller and orbit/zoom smoothly. Turn it off to fall back to pixel-segmented preview meshes.
+'''
+
+[[block]]
+key = "83c6af6fc681bfec"
+type = "mdxJsxFlowElement"
+origin = '''
+<img
+  src={require('./assets/01-smooth-vector-preview.webp').default}
+  alt="系统设置转换与精度页面中的平滑 SVG 轻量预览开关"
+/>
+'''
+translate = '''
+<img
+  src={require('./assets/01-smooth-vector-preview.webp').default}
+  alt="Smooth lightweight SVG preview toggle under Settings, Conversion & Quality"
+/>
+'''
+
+[[block]]
+key = "1d47ee907703814b"
+type = "heading"
+origin = '''
+## 生效条件与影响范围
+'''
+translate = '''
+## When it applies and what it affects
+'''
+
+[[block]]
+key = "f24e78be486a1040"
+type = "paragraph"
+origin = '''
+该开关仅在同时满足以下条件时介入浏览器 3D 预览：
+'''
+translate = '''
+This setting governs the browser 3D preview only when all three conditions hold:
+'''
+
+[[block]]
+key = "9e6f859ad2eb2723"
+type = "list"
+composite = true
+origin = '''
+{{9e6f859ad2eb2723-366533f208a0252b}}
+{{9e6f859ad2eb2723-5ca2464414cf62f0}}
+{{9e6f859ad2eb2723-2425a23dc62a6bca}}
+'''
+translate = '''
+{{9e6f859ad2eb2723-366533f208a0252b}}
+{{9e6f859ad2eb2723-5ca2464414cf62f0}}
+{{9e6f859ad2eb2723-2425a23dc62a6bca}}
+'''
+
+[[block]]
+key = "9e6f859ad2eb2723-366533f208a0252b"
+type = "listItem"
+composite = true
+origin = '''
+- {{9e6f859ad2eb2723-366533f208a0252b-0f5e1770ac22ab92}}
+'''
+translate = '''
+- {{9e6f859ad2eb2723-366533f208a0252b-0f5e1770ac22ab92}}
+'''
+
+[[block]]
+key = "9e6f859ad2eb2723-366533f208a0252b-0f5e1770ac22ab92"
+type = "paragraph"
+origin = '''
+输入文件为 SVG；
+'''
+translate = '''
+The uploaded artwork is an SVG file;
+'''
+
+[[block]]
+key = "9e6f859ad2eb2723-5ca2464414cf62f0"
+type = "listItem"
+composite = true
+origin = '''
+- {{9e6f859ad2eb2723-5ca2464414cf62f0-f05e013ef7a6168d}}
+'''
+translate = '''
+- {{9e6f859ad2eb2723-5ca2464414cf62f0-f05e013ef7a6168d}}
+'''
+
+[[block]]
+key = "9e6f859ad2eb2723-5ca2464414cf62f0-f05e013ef7a6168d"
+type = "paragraph"
+origin = '''
+图像转换的建模模式处于**矢量**；
+'''
+translate = '''
+Converter's modeling mode is set to **Vector**;
+'''
+
+[[block]]
+key = "9e6f859ad2eb2723-2425a23dc62a6bca"
+type = "listItem"
+composite = true
+origin = '''
+- {{9e6f859ad2eb2723-2425a23dc62a6bca-306db09f29a3cea7}}
+'''
+translate = '''
+- {{9e6f859ad2eb2723-2425a23dc62a6bca-306db09f29a3cea7}}
+'''
+
+[[block]]
+key = "9e6f859ad2eb2723-2425a23dc62a6bca-306db09f29a3cea7"
+type = "paragraph"
+origin = '''
+未开启模型贴图、大画幅分块或批量预览。
+'''
+translate = '''
+Model Texture, Large Format tiling, and Batch mode are all turned off.
+'''
+
+[[block]]
+key = "b7d6a1b7ccfecdad"
+type = "paragraph"
+origin = '''
+它只改变预览阶段浏览器三维视口加载的轻量 GLB 显示网格：
+'''
+translate = '''
+It changes only the lightweight GLB mesh displayed inside the browser's 3D preview viewport:
+'''
+
+[[block]]
+key = "f5c18484d66fa553"
+type = "list"
+composite = true
+origin = '''
+{{f5c18484d66fa553-fba1c01fd284e9d5}}
+{{f5c18484d66fa553-da26d69583564397}}
+{{f5c18484d66fa553-898391db772299de}}
+'''
+translate = '''
+{{f5c18484d66fa553-fba1c01fd284e9d5}}
+{{f5c18484d66fa553-da26d69583564397}}
+{{f5c18484d66fa553-898391db772299de}}
+'''
+
+[[block]]
+key = "f5c18484d66fa553-fba1c01fd284e9d5"
+type = "listItem"
+composite = true
+origin = '''
+- {{f5c18484d66fa553-fba1c01fd284e9d5-f541f14e81b16b0f}}
+'''
+translate = '''
+- {{f5c18484d66fa553-fba1c01fd284e9d5-f541f14e81b16b0f}}
+'''
+
+[[block]]
+key = "f5c18484d66fa553-fba1c01fd284e9d5-f541f14e81b16b0f"
+type = "paragraph"
+origin = '''
+**不改变** 2D 颜色预览图像与颜色工作站选区坐标；
+'''
+translate = '''
+It **does not change** the 2D color preview image or selection coordinates in Color Adjustment;
+'''
+
+[[block]]
+key = "f5c18484d66fa553-da26d69583564397"
+type = "listItem"
+composite = true
+origin = '''
+- {{f5c18484d66fa553-da26d69583564397-cf7cc657b5c82c47}}
+'''
+translate = '''
+- {{f5c18484d66fa553-da26d69583564397-cf7cc657b5c82c47}}
+'''
+
+[[block]]
+key = "f5c18484d66fa553-da26d69583564397-cf7cc657b5c82c47"
+type = "paragraph"
+origin = '''
+**不改变**所选耗材档案、经典 LUT 或逐层叠色配方；
+'''
+translate = '''
+It **does not change** selected material profiles, Classic LUTs, or layer-by-layer color recipes;
+'''
+
+[[block]]
+key = "f5c18484d66fa553-898391db772299de"
+type = "listItem"
+composite = true
+origin = '''
+- {{f5c18484d66fa553-898391db772299de-49eede8e42c8862b}}
+'''
+translate = '''
+- {{f5c18484d66fa553-898391db772299de-49eede8e42c8862b}}
+'''
+
+[[block]]
+key = "f5c18484d66fa553-898391db772299de-49eede8e42c8862b"
+type = "paragraph"
+origin = '''
+**不改变**点击“生成”后导出的 3MF 实体网格与打印路径。
+'''
+translate = '''
+It **does not change** the solid 3MF meshes or toolpaths produced when you click **Generate**.
+'''
+
+[[block]]
+key = "6b4222d3c532190c"
+type = "paragraph"
+origin = '''
+在已完成的原生矢量预览会话中切换该开关时，后台会单独重建当前会话的浏览器 3D 预览网格，无需重新执行色彩求解或清空颜色工作站编辑记录。
+'''
+translate = '''
+Toggling this switch during an active native Vector preview session rebuilds only the browser 3D preview mesh in place, without re-running color solving or clearing edits made in Color Adjustment.
+'''
+
+[[block]]
+key = "b0fa41e6ea9003cc"
+type = "heading"
+origin = '''
+## 何时回退为分段预览
+'''
+translate = '''
+## When previews fall back to pixel segmentation
+'''
+
+[[block]]
+key = "b61e9e295f74d720"
+type = "paragraph"
+origin = '''
+以下场景下，三维视口会使用像素分段预览或已生成的模型网格，切换此开关不会看到轮廓变化：
+'''
+translate = '''
+In the situations below, the 3D viewport displays either a pixel-segmented preview or the generated export mesh, so toggling this switch does not alter visible contours:
+'''
+
+[[block]]
+key = "b1653512f8b6587e"
+type = "list"
+composite = true
+origin = '''
+{{b1653512f8b6587e-33317b14de532dce}}
+{{b1653512f8b6587e-f7221915d63f9863}}
+{{b1653512f8b6587e-a48c1eaa7398d209}}
+{{b1653512f8b6587e-73e8886bc73f8e09}}
+'''
+translate = '''
+{{b1653512f8b6587e-33317b14de532dce}}
+{{b1653512f8b6587e-f7221915d63f9863}}
+{{b1653512f8b6587e-a48c1eaa7398d209}}
+{{b1653512f8b6587e-73e8886bc73f8e09}}
+'''
+
+[[block]]
+key = "b1653512f8b6587e-33317b14de532dce"
+type = "listItem"
+composite = true
+origin = '''
+- {{b1653512f8b6587e-33317b14de532dce-b2e32d809cdd422f}}
+'''
+translate = '''
+- {{b1653512f8b6587e-33317b14de532dce-b2e32d809cdd422f}}
+'''
+
+[[block]]
+key = "b1653512f8b6587e-33317b14de532dce-b2e32d809cdd422f"
+type = "paragraph"
+origin = '''
+上传 PNG、JPG、WebP 等位图，或将 SVG 切换为**高保真**、**像素艺术**模式；
+'''
+translate = '''
+You uploaded a raster image (PNG, JPG, WebP) or switched an SVG into **High Fidelity** or **Pixel Art** mode;
+'''
+
+[[block]]
+key = "b1653512f8b6587e-f7221915d63f9863"
+type = "listItem"
+composite = true
+origin = '''
+- {{b1653512f8b6587e-f7221915d63f9863-a51d793e57ac884a}}
+'''
+translate = '''
+- {{b1653512f8b6587e-f7221915d63f9863-a51d793e57ac884a}}
+'''
+
+[[block]]
+key = "b1653512f8b6587e-f7221915d63f9863-a51d793e57ac884a"
+type = "paragraph"
+origin = '''
+开启了模型贴图、大画幅分块或批量模式；
+'''
+translate = '''
+Model Texture, Large Format tiling, or Batch mode is active;
+'''
+
+[[block]]
+key = "b1653512f8b6587e-a48c1eaa7398d209"
+type = "listItem"
+composite = true
+origin = '''
+- {{b1653512f8b6587e-a48c1eaa7398d209-10a503b76a698d43}}
+'''
+translate = '''
+- {{b1653512f8b6587e-a48c1eaa7398d209-10a503b76a698d43}}
+'''
+
+[[block]]
+key = "b1653512f8b6587e-a48c1eaa7398d209-10a503b76a698d43"
+type = "paragraph"
+origin = '''
+已执行“生成”并正在查看完整导出模型的 3D 结果；
+'''
+translate = '''
+You already ran **Generate** and are viewing the full exported 3D model;
+'''
+
+[[block]]
+key = "b1653512f8b6587e-73e8886bc73f8e09"
+type = "listItem"
+composite = true
+origin = '''
+- {{b1653512f8b6587e-73e8886bc73f8e09-59789ceba7f5ffc9}}
+'''
+translate = '''
+- {{b1653512f8b6587e-73e8886bc73f8e09-59789ceba7f5ffc9}}
+'''
+
+[[block]]
+key = "b1653512f8b6587e-73e8886bc73f8e09-59789ceba7f5ffc9"
+type = "paragraph"
+origin = '''
+源文件路径数量、颜色分组超出轻量解析上限，或局部细碎几何触发安全回退。
+'''
+translate = '''
+The SVG exceeds lightweight path-count or color-group budgets, or degenerate geometry triggers a safety fallback.
+'''
+
+[[block]]
+key = "b60d19d7c9fe719d"
+type = "paragraph"
+origin = '''
+若个别复杂 SVG 在平滑轻量预览下出现局部显示差异，可临时关闭此开关对照检查，最终可打印轮廓始终以导出的 3MF 与切片软件预览为准。
+'''
+translate = '''
+If an intricate SVG looks slightly different under the smooth preview, turn this switch off temporarily to compare against the pixel-segmented mesh—printable geometry is always determined by the exported 3MF and your slicer preview.
+'''
+
+[[block]]
+key = "2ebb014b8f68bd72"
+type = "heading"
+origin = '''
+## 相关页面
+'''
+translate = '''
+## Related pages
+'''
+
+[[block]]
+key = "e7cf608bd6f3f674"
+type = "list"
+composite = true
+origin = '''
+{{e7cf608bd6f3f674-cd59ed2405ea2db9}}
+{{e7cf608bd6f3f674-91eee80cea9ff96d}}
+{{e7cf608bd6f3f674-7783498db5564272}}
+'''
+translate = '''
+{{e7cf608bd6f3f674-cd59ed2405ea2db9}}
+{{e7cf608bd6f3f674-91eee80cea9ff96d}}
+{{e7cf608bd6f3f674-7783498db5564272}}
+'''
+
+[[block]]
+key = "e7cf608bd6f3f674-cd59ed2405ea2db9"
+type = "listItem"
+composite = true
+origin = '''
+- {{e7cf608bd6f3f674-cd59ed2405ea2db9-a0d77606249dbe54}}
+'''
+translate = '''
+- {{e7cf608bd6f3f674-cd59ed2405ea2db9-a0d77606249dbe54}}
+'''
+
+[[block]]
+key = "e7cf608bd6f3f674-cd59ed2405ea2db9-a0d77606249dbe54"
+type = "paragraph"
+origin = '''
+[高保真 SVG 采样密度](../svg-raster-density/svg-raster-density.mdx)
+'''
+translate = '''
+[High-Fidelity SVG Raster Density](../svg-raster-density/svg-raster-density.mdx)
+'''
+
+[[block]]
+key = "e7cf608bd6f3f674-91eee80cea9ff96d"
+type = "listItem"
+composite = true
+origin = '''
+- {{e7cf608bd6f3f674-91eee80cea9ff96d-3525fefdf5839404}}
+'''
+translate = '''
+- {{e7cf608bd6f3f674-91eee80cea9ff96d-3525fefdf5839404}}
+'''
+
+[[block]]
+key = "e7cf608bd6f3f674-91eee80cea9ff96d-3525fefdf5839404"
+type = "paragraph"
+origin = '''
+[3D 高精度颜色预览](../../preview-and-palette/high-precision-3d-preview/high-precision-3d-preview.mdx)
+'''
+translate = '''
+[High-Precision 3D Color Preview](../../preview-and-palette/high-precision-3d-preview/high-precision-3d-preview.mdx)
+'''
+
+[[block]]
+key = "e7cf608bd6f3f674-7783498db5564272"
+type = "listItem"
+composite = true
+origin = '''
+- {{e7cf608bd6f3f674-7783498db5564272-71a37f7ac861821e}}
+'''
+translate = '''
+- {{e7cf608bd6f3f674-7783498db5564272-71a37f7ac861821e}}
+'''
+
+[[block]]
+key = "e7cf608bd6f3f674-7783498db5564272-71a37f7ac861821e"
+type = "paragraph"
+origin = '''
+[SVG 上传失败、白底、破洞和细节异常怎么排查？](../../../knowledge/svg-troubleshooting/svg-troubleshooting.mdx)
+'''
+translate = '''
+[Troubleshooting SVG Uploads, White Backgrounds, Holes, and Missing Details](../../../knowledge/svg-troubleshooting/svg-troubleshooting.mdx)
+'''

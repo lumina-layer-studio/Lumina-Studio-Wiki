@@ -1,5 +1,5 @@
 [metadata]
-reviewed_source = "eebb453a780351d9e977327f0e176384d9445956107c9c35910cda2bc506f44c"
+reviewed_source = "5d82b60ded7e86c0b6cdeade5ed2e79376733259e6634450ed0b601b763e867b"
 
 [[block]]
 key = "a0e8667704e9094a"
@@ -220,13 +220,13 @@ translate = '''
 '''
 
 [[block]]
-key = "ecc239ce94001f05"
+key = "6e3fee826697c043"
 type = "paragraph"
 origin = '''
-在 macOS 上可手动填写切片软件的 `.app` 路径（如 `/Applications/Bambu Studio.app`）。点击“校验并保存”后，软件会先验证路径有效性；验证通过后，点击“在切片软件中打开”将优先调用该路径。
+在 macOS 上可手动填写切片软件的 `.app` 路径（如 `/Applications/BambuStudio.app` 或 `/Applications/OrcaSlicer.app`，注意核对磁盘上的真实包名空格与大小写）。点击“校验并保存”后，软件会先验证路径有效性；验证通过后，点击“在切片软件中打开”将优先调用该路径。
 '''
 translate = '''
-On macOS, you can specify an application path such as `/Applications/Bambu Studio.app`. Click **Validate & Save** to verify and store the path; once validated, Lumina uses it first when opening a generated 3MF in your slicer.
+On macOS, you can manually enter a slicer's `.app` bundle path (such as `/Applications/BambuStudio.app` or `/Applications/OrcaSlicer.app`—match the exact bundle spacing and capitalization on disk). Click **Validate & Save** to verify the path; once validated, **Open in Slicer** launches that app bundle first.
 '''
 
 [[block]]
@@ -325,13 +325,13 @@ translate = '''
 '''
 
 [[block]]
-key = "00ae9c615e23bc11"
+key = "5d5666ad37830e19"
 type = "paragraph"
 origin = '''
-QIDI Studio、PrusaSlicer、Flash Studio 等不同切片器各自支持对应的机型、喷嘴规格与多色通道上限，切换切片软件后即可在下拉菜单中查看受支持的设备范围。
+Bambu Studio、OrcaSlicer、PrusaSlicer、ElegooSlicer、Snapmaker Orca、QIDI Studio、Flash Studio 与 AnycubicSlicer Next 各自支持对应的机型、喷嘴规格、打印板与多色通道上限，切换切片软件后即可在下拉菜单中查看受支持的设备范围。
 '''
 translate = '''
-Integrations such as QIDI Studio, PrusaSlicer, and Flash Studio each support specific printer models, nozzle sizes, and multicolor channel limits—select a slicer to view its supported hardware in the dropdown menus.
+Bambu Studio, OrcaSlicer, PrusaSlicer, ElegooSlicer, Snapmaker Orca, QIDI Studio, Flash Studio, and AnycubicSlicer Next each expose their own supported printers, nozzle sizes, build plates, and multicolor channel limits—switch slicers to browse the supported hardware list for that ecosystem.
 '''
 
 [[block]]

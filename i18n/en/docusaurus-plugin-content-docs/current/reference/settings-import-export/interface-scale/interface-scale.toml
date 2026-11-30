@@ -1,5 +1,5 @@
 [metadata]
-reviewed_source = "10ff3e63f0fad410135173c45bd9122cef132cfb5d41e26f7b641a4cc386ae21"
+reviewed_source = "3610a706bc7f8cef83a0ee876c0950c61bb2689aa3aac67df6875c78b8b59575"
 
 [[block]]
 key = "decca7f196b7cb89"
@@ -40,13 +40,13 @@ In the desktop app, **Interface scale** adjusts the display size of text, button
 '''
 
 [[block]]
-key = "030a7fbf2ef96d69"
+key = "8cb738eb190c82b1"
 type = "paragraph"
 origin = '''
-打开“设置 → 常规”，在“界面缩放”中可选择 80%、90%、100%、110%、125%、150% 或 175%。100% 跟随操作系统的默认显示缩放；需要放大界面可选更高百分比，希望同屏容纳更多内容则可选更低百分比。所选比例会自动保存，并在下次启动桌面版时继续生效。
+打开“设置 → 常规”，在“界面缩放”中可按 10% 步进选择 **30%–180%**（30%、40%、50%、60%、70%、80%、90%、100%、110%、120%、130%、140%、150%、160%、170% 或 180%）。100% 跟随操作系统的默认显示缩放；需要放大文字与控件可选更高百分比，希望在笔记本或副屏上同屏容纳更多面板则可选更低百分比。所选比例会自动保存，并在下次启动桌面版时继续生效。
 '''
 translate = '''
-Open **Settings → General** and choose 80%, 90%, 100%, 110%, 125%, 150%, or 175% under **Interface scale**. At 100%, Lumina follows your operating system's display scaling. Pick a higher percentage for larger controls or a lower percentage to fit more workspace on screen. Your preference is saved automatically across app restarts.
+Open **Settings → General** and choose a zoom level from **30% to 180%** in 10% increments (30%, 40%, 50%, 60%, 70%, 80%, 90%, 100%, 110%, 120%, 130%, 140%, 150%, 160%, 170%, or 180%) under **Interface scale**. **100%** follows your operating system's default display scaling; choose a higher step for larger text and controls, or a lower step to fit more panels onto a laptop or secondary monitor. Your selection saves automatically and persists across restarts.
 '''
 
 [[block]]

@@ -27,7 +27,7 @@ After changing any device setting, run Preview and Generate again to export a 3M
 
 ## Manual slicer path
 
-On macOS, you can specify an application path such as `/Applications/Bambu Studio.app`. Click **Validate & Save** to verify and store the path; once validated, Lumina uses it first when opening a generated 3MF in your slicer.
+On macOS, you can manually enter a slicer's `.app` bundle path (such as `/Applications/BambuStudio.app` or `/Applications/OrcaSlicer.app`—match the exact bundle spacing and capitalization on disk). Click **Validate & Save** to verify the path; once validated, **Open in Slicer** launches that app bundle first.
 
 Because the manual path only chooses which app launches the file, keep **Slicer Software** set to the matching slicer family so Lumina exports the right 3MF format.
 
@@ -47,7 +47,7 @@ To reuse process tuning from your slicer, import a [custom 3MF project template]
 
 **Automatic wipe-tower placement** is enabled by default so Lumina positions the model and wipe tower for your active build plate; turn it off to keep the template's wipe-tower coordinates for manual arrangement in your slicer. Whenever Lumina flags a layout warning, check the object, brim, and wipe-tower clearance in your slicer before printing.
 
-Integrations such as QIDI Studio, PrusaSlicer, and Flash Studio each support specific printer models, nozzle sizes, and multicolor channel limits—select a slicer to view its supported hardware in the dropdown menus.
+Bambu Studio, OrcaSlicer, PrusaSlicer, ElegooSlicer, Snapmaker Orca, QIDI Studio, Flash Studio, and AnycubicSlicer Next each expose their own supported printers, nozzle sizes, build plates, and multicolor channel limits—switch slicers to browse the supported hardware list for that ecosystem.
 
 Related pages:
 
