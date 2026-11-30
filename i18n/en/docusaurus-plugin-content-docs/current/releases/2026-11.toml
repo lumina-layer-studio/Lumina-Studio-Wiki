@@ -1,0 +1,668 @@
+[metadata]
+reviewed_source = "fe3059fb99a24749cfdee4c7ce17a8008e25048bc874c8d3ab18a8a6987fb3c7"
+
+[[block]]
+key = "7a8c622935495399"
+type = "yaml"
+origin = '''
+---
+title: "2.0 开发月报：2026 年 11 月"
+description: "统计至 11 月 30 日：公开耗材与社区投稿、在线预览站、30 层动态求解、原生 SVG 引擎、创意工坊托管后端与启动器设备自助解绑。"
+sidebar_position: 38
+---
+'''
+translate = '''
+---
+title: "2.0 Development Report: November 2026"
+description: "Through November 30: public filament catalogs and community submissions, Online Preview, 30-layer dynamic solving, native SVG engine updates, Creative Workshop managed runtimes, and self-service launcher device unbinding."
+sidebar_position: 38
+---
+'''
+
+[[block]]
+key = "9f31470a20e450e6"
+type = "heading"
+origin = '''
+# Lumina Studio 2.0 开发月报：2026 年 11 月
+'''
+translate = '''
+# Lumina Studio 2.0 Development Report: November 2026
+'''
+
+[[block]]
+key = "47bc73f1c3e009b1"
+type = "blockquote"
+composite = true
+origin = '''
+> {{47bc73f1c3e009b1-2594d5556945a03e}}
+'''
+translate = '''
+> {{47bc73f1c3e009b1-2594d5556945a03e}}
+'''
+
+[[block]]
+key = "47bc73f1c3e009b1-2594d5556945a03e"
+type = "paragraph"
+origin = '''
+统计至 2026 年 11 月 30 日
+'''
+translate = '''
+Updated through November 30, 2026
+'''
+
+[[block]]
+key = "78ef165d207e5ec8"
+type = "paragraph"
+origin = '''
+11 月的工作重心放在开源后的公共基础设施与复杂工程稳定性上：耗材档案与经典 LUT 迁入公开资源目录并打通社区投稿，[在线预览站](https://test.luminastudio.com.cn/)开放免登录试用；耗材叠色上限扩展至 30 层并配套色域覆盖与求解缓存工作台；原生 C++ SVG 几何引擎、多切片器 3MF 工程与创意工坊托管运行时完成多轮加固；官网同步上线启动器设备自助解绑入口。
+'''
+translate = '''
+November focused on public open-source infrastructure and complex-project reliability: official filament profiles and Classic LUTs moved into public catalogs with direct community submissions, the [Online Preview](https://test.luminastudio.com.cn/) opened for sign-in-free browser trials, Material Archive solving scaled up to 30 color layers alongside Gamut Coverage and Solver Cache workspaces, native C++ SVG geometry, multi-slicer 3MF exports, and Creative Workshop managed runtimes underwent multiple rounds of hardening, and self-service launcher device unbinding went live on the website.
+'''
+
+[[block]]
+key = "b5d8e952ba648991"
+type = "heading"
+origin = '''
+## 公开资源目录、社区投稿与在线预览站
+'''
+translate = '''
+## Public catalogs, community submissions, and Online Preview
+'''
+
+[[block]]
+key = "d0177e8d33f6c209"
+type = "list"
+composite = true
+origin = '''
+{{d0177e8d33f6c209-29df239f3922fc2f}}
+{{d0177e8d33f6c209-d53617bafae0c920}}
+{{d0177e8d33f6c209-97f95d3dcf677c56}}
+{{d0177e8d33f6c209-210f0c128c6c053c}}
+{{d0177e8d33f6c209-7deed43705526bcc}}
+'''
+translate = '''
+{{d0177e8d33f6c209-29df239f3922fc2f}}
+{{d0177e8d33f6c209-d53617bafae0c920}}
+{{d0177e8d33f6c209-97f95d3dcf677c56}}
+{{d0177e8d33f6c209-210f0c128c6c053c}}
+{{d0177e8d33f6c209-7deed43705526bcc}}
+'''
+
+[[block]]
+key = "d0177e8d33f6c209-29df239f3922fc2f"
+type = "listItem"
+composite = true
+origin = '''
+- {{d0177e8d33f6c209-29df239f3922fc2f-dbc1c584d5c1500e}}
+'''
+translate = '''
+- {{d0177e8d33f6c209-29df239f3922fc2f-dbc1c584d5c1500e}}
+'''
+
+[[block]]
+key = "d0177e8d33f6c209-29df239f3922fc2f-dbc1c584d5c1500e"
+type = "paragraph"
+origin = '''
+官方耗材档案与经典 LUT 迁移至公开目录，桌面版与在线站共用统一的目录索引与版本修订状态，详见[云端耗材库](../reference/materials-and-recipes/cloud-material-library/cloud-material-library.mdx)。
+'''
+translate = '''
+Official filament profiles and Classic LUTs moved into open public registries, sharing a unified catalog index and revision tracking across desktop builds and the web preview. See [Cloud Material Library](../reference/materials-and-recipes/cloud-material-library/cloud-material-library.mdx).
+'''
+
+[[block]]
+key = "d0177e8d33f6c209-d53617bafae0c920"
+type = "listItem"
+composite = true
+origin = '''
+- {{d0177e8d33f6c209-d53617bafae0c920-abfa666a643eef8c}}
+'''
+translate = '''
+- {{d0177e8d33f6c209-d53617bafae0c920-abfa666a643eef8c}}
+'''
+
+[[block]]
+key = "d0177e8d33f6c209-d53617bafae0c920-abfa666a643eef8c"
+type = "paragraph"
+origin = '''
+支持通过 10 位一次性连接码绑定 Lumina 社区账号，跨设备同步公开资源的点赞与收藏；桌面版可直接将自测梯度卡档案或校准 LUT 提交审核，并在“我的投稿”中跟进修订，详见[社区账号、收藏与投稿](../reference/materials-and-recipes/community-resources/community-resources.mdx)。
+'''
+translate = '''
+Link a Lumina community account via a one-time 10-character connection code to sync public likes and favorites across devices; desktop builds can submit measured gradient-card profiles or calibrated LUTs directly for review and track revisions under **My Submissions**. See [Community Account, Favorites, and Submissions](../reference/materials-and-recipes/community-resources/community-resources.mdx).
+'''
+
+[[block]]
+key = "d0177e8d33f6c209-97f95d3dcf677c56"
+type = "listItem"
+composite = true
+origin = '''
+- {{d0177e8d33f6c209-97f95d3dcf677c56-c4cd8838bb653312}}
+'''
+translate = '''
+- {{d0177e8d33f6c209-97f95d3dcf677c56-c4cd8838bb653312}}
+'''
+
+[[block]]
+key = "d0177e8d33f6c209-97f95d3dcf677c56-c4cd8838bb653312"
+type = "paragraph"
+origin = '''
+“设置 → 常规”新增**耗材包装名称**切换，可按界面语言、中国大陆包装或国际包装展示同款线材的地区商品名称，同时保留原始校准档案名；新增经品牌授权的 Polymaker Panchroma PLA 标识与六朔（LIUSHUO）赞助鸣谢。
+'''
+translate = '''
+Added **Filament naming region** under **Settings → General** to display regional retail names (**Match UI language**, **Mainland China**, or **International**) while preserving underlying calibrated archive IDs, alongside authorized Polymaker Panchroma PLA branding and LIUSHUO sponsorship credits.
+'''
+
+[[block]]
+key = "d0177e8d33f6c209-210f0c128c6c053c"
+type = "listItem"
+composite = true
+origin = '''
+- {{d0177e8d33f6c209-210f0c128c6c053c-7658d6ef095a170d}}
+'''
+translate = '''
+- {{d0177e8d33f6c209-210f0c128c6c053c-7658d6ef095a170d}}
+'''
+
+[[block]]
+key = "d0177e8d33f6c209-210f0c128c6c053c-7658d6ef095a170d"
+type = "paragraph"
+origin = '''
+[在线预览站](https://test.luminastudio.com.cn/)预装公开耗材与 LUT 库，免登录每天可导出 3 张不同原图，连接社区账号后再赠 3 张（合计每天 6 张不同原图），详见[在线预览与导出额度](../getting-started/online-preview/online-preview.mdx)。
+'''
+translate = '''
+The [Online Preview](https://test.luminastudio.com.cn/) ships preloaded with public filament and LUT catalogs, offering 3 distinct source-artwork exports per day without signing in and 3 bonus exports after linking a community account (6 distinct artworks per day total). See [Online Preview and Daily Export Quota](../getting-started/online-preview/online-preview.mdx).
+'''
+
+[[block]]
+key = "d0177e8d33f6c209-7deed43705526bcc"
+type = "listItem"
+composite = true
+origin = '''
+- {{d0177e8d33f6c209-7deed43705526bcc-0fb3eeb0e14f5f0e}}
+'''
+translate = '''
+- {{d0177e8d33f6c209-7deed43705526bcc-0fb3eeb0e14f5f0e}}
+'''
+
+[[block]]
+key = "d0177e8d33f6c209-7deed43705526bcc-0fb3eeb0e14f5f0e"
+type = "paragraph"
+origin = '''
+对齐公开仓库与官网的许可说明，区分自有软件代码的 AGPL-3.0-only 开源许可与用户导出模型、打印成品的商业销售规则。
+'''
+translate = '''
+Aligned licensing documentation across the public repository and official site, clearly separating the AGPL-3.0-only license covering Lumina's software code from your right to sell exported models and physical 3D prints commercially.
+'''
+
+[[block]]
+key = "e029197b8d7d85bb"
+type = "heading"
+origin = '''
+## 30 层动态耗材求解、色域覆盖与求解缓存
+'''
+translate = '''
+## 30-layer dynamic material solving, Gamut Coverage, and Solver Cache
+'''
+
+[[block]]
+key = "b341686818450bb9"
+type = "list"
+composite = true
+origin = '''
+{{b341686818450bb9-2c6442ce1eb623bc}}
+{{b341686818450bb9-2741f5f31110440d}}
+{{b341686818450bb9-19703594bec6ea1e}}
+'''
+translate = '''
+{{b341686818450bb9-2c6442ce1eb623bc}}
+{{b341686818450bb9-2741f5f31110440d}}
+{{b341686818450bb9-19703594bec6ea1e}}
+'''
+
+[[block]]
+key = "b341686818450bb9-2c6442ce1eb623bc"
+type = "listItem"
+composite = true
+origin = '''
+- {{b341686818450bb9-2c6442ce1eb623bc-6fe585a824abb36e}}
+'''
+translate = '''
+- {{b341686818450bb9-2c6442ce1eb623bc-6fe585a824abb36e}}
+'''
+
+[[block]]
+key = "b341686818450bb9-2c6442ce1eb623bc-6fe585a824abb36e"
+type = "paragraph"
+origin = '''
+耗材档案模式的叠色层数上限从 10 层扩展至 **30 层**，支持开启动态有效叠层数并设置最小层数、最大层数与 ΔE₀₀ 色差容差，在保持暗部与高饱和色彩还原的同时按容差收紧浅色区域的实际层数，详见[耗材档案来源](../reference/converter-basic/material-archive-source/material-archive-source.mdx)。
+'''
+translate = '''
+Raised the color-layer ceiling in Material Archive mode from 10 to **30 layers**, pairing extended fixed stacks with dynamic effective layer counts governed by minimum/maximum layer bounds and a ΔE₀₀ tolerance so deep shadows retain rich depth while lighter regions use shorter stacks. See [Material Archive Source](../reference/converter-basic/material-archive-source/material-archive-source.mdx).
+'''
+
+[[block]]
+key = "b341686818450bb9-2741f5f31110440d"
+type = "listItem"
+composite = true
+origin = '''
+- {{b341686818450bb9-2741f5f31110440d-32c7a7b1292f1a70}}
+'''
+translate = '''
+- {{b341686818450bb9-2741f5f31110440d-32c7a7b1292f1a70}}
+'''
+
+[[block]]
+key = "b341686818450bb9-2741f5f31110440d-32c7a7b1292f1a70"
+type = "paragraph"
+origin = '''
+“耗材管理”新增[色域覆盖](../reference/materials-and-recipes/material-gamut/material-gamut.mdx)与[求解缓存](../reference/materials-and-recipes/material-solver-cache/material-solver-cache.mdx)工作台，无需先生成模型即可评估组合的 sRGB 覆盖率、分组平均色差与单卷耗材贡献，并按需预构建或清理固定层数与动态层数缓存。
+'''
+translate = '''
+Added [Gamut Coverage](../reference/materials-and-recipes/material-gamut/material-gamut.mdx) and [Solver Cache](../reference/materials-and-recipes/material-solver-cache/material-solver-cache.mdx) workspaces under **Material Management** to inspect sRGB coverage, grouped mean color error, and per-spool contribution up front, and to prebuild or clean fixed-layer and dynamic-layer caches.
+'''
+
+[[block]]
+key = "b341686818450bb9-19703594bec6ea1e"
+type = "listItem"
+composite = true
+origin = '''
+- {{b341686818450bb9-19703594bec6ea1e-6b9b3ab7a7f51a21}}
+'''
+translate = '''
+- {{b341686818450bb9-19703594bec6ea1e-6b9b3ab7a7f51a21}}
+'''
+
+[[block]]
+key = "b341686818450bb9-19703594bec6ea1e-6b9b3ab7a7f51a21"
+type = "paragraph"
+origin = '''
+收紧深层色域分析与大规模图像清理时的工作进程峰值内存，跨会话复用耗时的动态耗材目录构建结果，并将云端同步与离线种子导入改造为可重入的原子事务，避免中途退出留下残缺索引。
+'''
+translate = '''
+Trimmed peak worker memory across deep-layer gamut analysis and large-image region cleanup, reused expensive dynamic filament catalog builds across sessions, and made cloud catalog syncs and offline seed imports atomic and re-entrant so interrupted runs never leave partial indexes behind.
+'''
+
+[[block]]
+key = "32bd46f7419ff28c"
+type = "heading"
+origin = '''
+## 原生 SVG 几何引擎与轻量预览
+'''
+translate = '''
+## Native SVG geometry engine and lightweight previews
+'''
+
+[[block]]
+key = "ebb463415e07e583"
+type = "list"
+composite = true
+origin = '''
+{{ebb463415e07e583-309680283c628ab2}}
+{{ebb463415e07e583-9fe6b1406dd90877}}
+{{ebb463415e07e583-909c0f97135e6d44}}
+'''
+translate = '''
+{{ebb463415e07e583-309680283c628ab2}}
+{{ebb463415e07e583-9fe6b1406dd90877}}
+{{ebb463415e07e583-909c0f97135e6d44}}
+'''
+
+[[block]]
+key = "ebb463415e07e583-309680283c628ab2"
+type = "listItem"
+composite = true
+origin = '''
+- {{ebb463415e07e583-309680283c628ab2-c18038590b8e0631}}
+'''
+translate = '''
+- {{ebb463415e07e583-309680283c628ab2-c18038590b8e0631}}
+'''
+
+[[block]]
+key = "ebb463415e07e583-309680283c628ab2-c18038590b8e0631"
+type = "paragraph"
+origin = '''
+升级独立 C++ 原生几何引擎 `lumina-svg-core`，修复正交旋转（90° / 180° / 270°）下的浮点残差导致复杂矢量路径过度细分与内存暴涨的问题，旋转后的 SVG 在导出时直接复用预览阶段的精确配色结果。
+'''
+translate = '''
+Upgraded the standalone C++ geometry engine `lumina-svg-core`, eliminating floating-point rotation residuals at 90° / 180° / 270° that could over-subdivide complex vector paths and spike memory, while reusing exact preview color assignments during rotated SVG export.
+'''
+
+[[block]]
+key = "ebb463415e07e583-9fe6b1406dd90877"
+type = "listItem"
+composite = true
+origin = '''
+- {{ebb463415e07e583-9fe6b1406dd90877-faaedf2034ae78f8}}
+'''
+translate = '''
+- {{ebb463415e07e583-9fe6b1406dd90877-faaedf2034ae78f8}}
+'''
+
+[[block]]
+key = "ebb463415e07e583-9fe6b1406dd90877-faaedf2034ae78f8"
+type = "paragraph"
+origin = '''
+原生 SVG 导出完整识别颜色工作站标记的自由色槽位，修复矢量浮雕外轮廓朝向与主体不一致的问题，并让外轮廓与挂件环共用同一套矢量结构规划。
+'''
+translate = '''
+Native SVG exports now honor free-color slots marked in Color Adjustment, align vector relief outlines with main-body orientation, and share a unified vector structure plan across outlines and keychain loops.
+'''
+
+[[block]]
+key = "ebb463415e07e583-909c0f97135e6d44"
+type = "listItem"
+composite = true
+origin = '''
+- {{ebb463415e07e583-909c0f97135e6d44-c8eb493923fbd9c8}}
+'''
+translate = '''
+- {{ebb463415e07e583-909c0f97135e6d44-c8eb493923fbd9c8}}
+'''
+
+[[block]]
+key = "ebb463415e07e583-909c0f97135e6d44-c8eb493923fbd9c8"
+type = "paragraph"
+origin = '''
+系统设置新增[平滑 SVG 轻量预览](../reference/settings-import-export/smooth-vector-preview/smooth-vector-preview.mdx)开关，默认基于 SVG 原始路径构建浏览器轻量 3D 预览，排障时可随时切回像素分段预览而不影响 2D 预览与导出的 3MF。
+'''
+translate = '''
+Added [Smooth Lightweight SVG Preview](../reference/settings-import-export/smooth-vector-preview/smooth-vector-preview.mdx) in Settings to extrude browser 3D preview geometry directly from SVG contours by default, with a live fallback toggle to pixel-segmented meshes that leaves 2D previews and exported 3MF files untouched.
+'''
+
+[[block]]
+key = "d8ca68030967f6ec"
+type = "heading"
+origin = '''
+## 创意工坊托管运行时与新扩展工具
+'''
+translate = '''
+## Creative Workshop managed runtimes and extension tools
+'''
+
+[[block]]
+key = "e0d5a41eedd85947"
+type = "list"
+composite = true
+origin = '''
+{{e0d5a41eedd85947-ba7c7e27fc2828f9}}
+{{e0d5a41eedd85947-93525f5f80c2785e}}
+{{e0d5a41eedd85947-1eb4dae2ad209a68}}
+'''
+translate = '''
+{{e0d5a41eedd85947-ba7c7e27fc2828f9}}
+{{e0d5a41eedd85947-93525f5f80c2785e}}
+{{e0d5a41eedd85947-1eb4dae2ad209a68}}
+'''
+
+[[block]]
+key = "e0d5a41eedd85947-ba7c7e27fc2828f9"
+type = "listItem"
+composite = true
+origin = '''
+- {{e0d5a41eedd85947-ba7c7e27fc2828f9-68b028d4b1d561c3}}
+'''
+translate = '''
+- {{e0d5a41eedd85947-ba7c7e27fc2828f9-68b028d4b1d561c3}}
+'''
+
+[[block]]
+key = "e0d5a41eedd85947-ba7c7e27fc2828f9-68b028d4b1d561c3"
+type = "paragraph"
+origin = '''
+[创意工坊](../reference/workspace-and-navigation/creative-workshop/creative-workshop.mdx)新增按需启停的本机托管 Python 后端运行时，闲置时自动释放进程；安装面板展示 Python 解释器、依赖库与模型体积明细，并提供包含国内镜像在内的多源校验下载与进度恢复。
+'''
+translate = '''
+[Creative Workshop](../reference/workspace-and-navigation/creative-workshop/creative-workshop.mdx) added an on-demand managed local Python backend runtime that shuts down automatically when idle, complete with itemized interpreter/package/model download sizes, multi-mirror checksum verification, and stage-level resume.
+'''
+
+[[block]]
+key = "e0d5a41eedd85947-93525f5f80c2785e"
+type = "listItem"
+composite = true
+origin = '''
+- {{e0d5a41eedd85947-93525f5f80c2785e-f2681d1352270d1c}}
+'''
+translate = '''
+- {{e0d5a41eedd85947-93525f5f80c2785e-f2681d1352270d1c}}
+'''
+
+[[block]]
+key = "e0d5a41eedd85947-93525f5f80c2785e-f2681d1352270d1c"
+type = "paragraph"
+origin = '''
+新增经宿主弹窗确认的耗材归档导入接口（`material.import`），工坊模块生成的耗材包需经用户核对来源并通过完整性校验后才会写入本地耗材库。
+'''
+translate = '''
+Added host-confirmed filament archive import (`material.import`), requiring explicit user approval and archive-integrity validation before a Workshop module can write generated filament packages into the local material library.
+'''
+
+[[block]]
+key = "e0d5a41eedd85947-1eb4dae2ad209a68"
+type = "listItem"
+composite = true
+origin = '''
+- {{e0d5a41eedd85947-1eb4dae2ad209a68-3be55dc7995b7628}}
+'''
+translate = '''
+- {{e0d5a41eedd85947-1eb4dae2ad209a68-3be55dc7995b7628}}
+'''
+
+[[block]]
+key = "e0d5a41eedd85947-1eb4dae2ad209a68-3be55dc7995b7628"
+type = "paragraph"
+origin = '''
+除“拼豆工作台”外，官方目录新增像素边框生成等图像处理模块，处理结果可直接交回“图像转换”继续建模。
+'''
+translate = '''
+Expanded the official Workshop catalog alongside the bead workbench with new image-preparation modules such as pixel-border generation, handing processed artwork straight back to **Converter**.
+'''
+
+[[block]]
+key = "f25b117245034dd6"
+type = "heading"
+origin = '''
+## 多切片器原生 3MF、便携项目与拼图修复
+'''
+translate = '''
+## Multi-slicer native 3MF, portable projects, and puzzle fixes
+'''
+
+[[block]]
+key = "f33509c2b87c5aea"
+type = "list"
+composite = true
+origin = '''
+{{f33509c2b87c5aea-04daa6a2f4eb94bc}}
+{{f33509c2b87c5aea-a20be4accff3fe45}}
+{{f33509c2b87c5aea-c9797e42fa53bd4f}}
+{{f33509c2b87c5aea-a573e08073122cfd}}
+'''
+translate = '''
+{{f33509c2b87c5aea-04daa6a2f4eb94bc}}
+{{f33509c2b87c5aea-a20be4accff3fe45}}
+{{f33509c2b87c5aea-c9797e42fa53bd4f}}
+{{f33509c2b87c5aea-a573e08073122cfd}}
+'''
+
+[[block]]
+key = "f33509c2b87c5aea-04daa6a2f4eb94bc"
+type = "listItem"
+composite = true
+origin = '''
+- {{f33509c2b87c5aea-04daa6a2f4eb94bc-d90c7661749dbc87}}
+'''
+translate = '''
+- {{f33509c2b87c5aea-04daa6a2f4eb94bc-d90c7661749dbc87}}
+'''
+
+[[block]]
+key = "f33509c2b87c5aea-04daa6a2f4eb94bc-d90c7661749dbc87"
+type = "paragraph"
+origin = '''
+升级底层 `fatcat-metadata`（`0.1.4` → `0.1.10`），刷新 Bambu Studio、OrcaSlicer、PrusaSlicer、ElegooSlicer、Snapmaker Orca、QIDI Studio、Flash Studio（含 Guider 固定热床 PLA 配置）与 AnycubicSlicer Next 的原生机型、耗材与打印板预设。
+'''
+translate = '''
+Upgraded `fatcat-metadata` (`0.1.4` → `0.1.10`), refreshing native printer, filament, and build-plate presets across Bambu Studio, OrcaSlicer, PrusaSlicer, ElegooSlicer, Snapmaker Orca, QIDI Studio, Flash Studio (including fixed-bed PLA settings on Guider printers), and AnycubicSlicer Next.
+'''
+
+[[block]]
+key = "f33509c2b87c5aea-a20be4accff3fe45"
+type = "listItem"
+composite = true
+origin = '''
+- {{f33509c2b87c5aea-a20be4accff3fe45-2c2d12d803343348}}
+'''
+translate = '''
+- {{f33509c2b87c5aea-a20be4accff3fe45-2c2d12d803343348}}
+'''
+
+[[block]]
+key = "f33509c2b87c5aea-a20be4accff3fe45-2c2d12d803343348"
+type = "paragraph"
+origin = '''
+多喷头与多色工程保留原生多工具预热温度、外置料盘分配与擦料塔占位，修复自定义 3MF 项目模板导入后的原生耗材槽位布局，并在 macOS 原生导出期间隔离 OpenMP 运行时冲突。
+'''
+translate = '''
+Preserved multi-tool preheat temperatures, external-spool assignments, and wipe-tower reservations in multi-toolhead and multicolor projects, fixed native filament-slot layouts when importing custom 3MF project templates, and isolated OpenMP runtime conflicts during native exports on macOS.
+'''
+
+[[block]]
+key = "f33509c2b87c5aea-c9797e42fa53bd4f"
+type = "listItem"
+composite = true
+origin = '''
+- {{f33509c2b87c5aea-c9797e42fa53bd4f-7716372d8213ecdb}}
+'''
+translate = '''
+- {{f33509c2b87c5aea-c9797e42fa53bd4f-7716372d8213ecdb}}
+'''
+
+[[block]]
+key = "f33509c2b87c5aea-c9797e42fa53bd4f-7716372d8213ecdb"
+type = "paragraph"
+origin = '''
+便携项目（`.lum` / `.lumina.json`）与分享卡打通跨工作流恢复：大体积模型采用流式写入嵌入项目数据，桌面端多实例启动时保留双击打开的工程请求，支持恢复可继续编辑的提取器工程，并在缩放预览尺寸或重选区域后保留已确认的动态耗材配方。
+'''
+translate = '''
+Expanded portable project (`.lum` / `.lumina.json`) and share-card restoration: large models stream embedded project data to disk, desktop multi-instance handoff preserves double-clicked project files on launch, extractor sessions reopen for continued editing, and confirmed dynamic filament recipes stay intact across preview resizes and region edits.
+'''
+
+[[block]]
+key = "f33509c2b87c5aea-a573e08073122cfd"
+type = "listItem"
+composite = true
+origin = '''
+- {{f33509c2b87c5aea-a573e08073122cfd-37d320d7fc8f5bdf}}
+'''
+translate = '''
+- {{f33509c2b87c5aea-a573e08073122cfd-37d320d7fc8f5bdf}}
+'''
+
+[[block]]
+key = "f33509c2b87c5aea-a573e08073122cfd-37d320d7fc8f5bdf"
+type = "paragraph"
+origin = '''
+修复拼图导出中纯底板分片、预留孔洞与浮雕配方的保留问题；桌面版[界面缩放](../reference/settings-import-export/interface-scale/interface-scale.mdx)扩展为 30%–180% 的 10% 等步进档位。
+'''
+translate = '''
+Fixed backing-only pieces, reserved holes, and relief recipe preservation in puzzle exports, and expanded desktop [Interface scale](../reference/settings-import-export/interface-scale/interface-scale.mdx) to 10% steps from **30% to 180%**.
+'''
+
+[[block]]
+key = "559b7482b48dfd91"
+type = "heading"
+origin = '''
+## 启动器 0.1.19、设备自助解绑与问题反馈
+'''
+translate = '''
+## Launcher 0.1.19, self-service device unbinding, and bug reporting
+'''
+
+[[block]]
+key = "c364680cfce87117"
+type = "list"
+composite = true
+origin = '''
+{{c364680cfce87117-6fcebb541efdbf3a}}
+{{c364680cfce87117-eee5cb76f8a076d2}}
+{{c364680cfce87117-103ee2dc1053bbb9}}
+'''
+translate = '''
+{{c364680cfce87117-6fcebb541efdbf3a}}
+{{c364680cfce87117-eee5cb76f8a076d2}}
+{{c364680cfce87117-103ee2dc1053bbb9}}
+'''
+
+[[block]]
+key = "c364680cfce87117-6fcebb541efdbf3a"
+type = "listItem"
+composite = true
+origin = '''
+- {{c364680cfce87117-6fcebb541efdbf3a-b8327a8fe3f58b34}}
+'''
+translate = '''
+- {{c364680cfce87117-6fcebb541efdbf3a-b8327a8fe3f58b34}}
+'''
+
+[[block]]
+key = "c364680cfce87117-6fcebb541efdbf3a-b8327a8fe3f58b34"
+type = "paragraph"
+origin = '''
+官网上线[启动器设备解绑页](https://www.luminastudio.com.cn/devices)，支持凭爱发电订单号、官网 `LUM-` 订单号、独立激活码或 Patreon 账号查询已绑定设备，在更换电脑或重装系统后自助释放名额（每份授权默认每 30 天可自助解绑 1 次），详见[使用启动器激活 Lumina Studio](../getting-started/launcher-activation/launcher-activation.mdx)。
+'''
+translate = '''
+Launched the [Launcher Device Unbinding page](https://www.luminastudio.com.cn/devices) on the official website, supporting Afdian orders, website `LUM-` order references, standalone activation codes, and Patreon OAuth sign-in so users can release retired computers themselves (1 self-service unbind per rolling 30 days by default). See [Activate Lumina Studio with the Launcher](../getting-started/launcher-activation/launcher-activation.mdx).
+'''
+
+[[block]]
+key = "c364680cfce87117-eee5cb76f8a076d2"
+type = "listItem"
+composite = true
+origin = '''
+- {{c364680cfce87117-eee5cb76f8a076d2-483d360443876307}}
+'''
+translate = '''
+- {{c364680cfce87117-eee5cb76f8a076d2-483d360443876307}}
+'''
+
+[[block]]
+key = "c364680cfce87117-eee5cb76f8a076d2-483d360443876307"
+type = "paragraph"
+origin = '''
+Lumina Launcher 更新至 `0.1.19`：自动修复 Windows 自定义安装目录与历史管理员权限遗留的运行时沙箱访问问题，恢复离线安装目录的自更新与数据衔接，打通国内高速分发通道，并将创意工坊访问权限与受限内测通道解耦。
+'''
+translate = '''
+Updated Lumina Launcher to `0.1.19`: automatically repairs Windows runtime sandbox ACLs in custom install directories and folders left over from earlier administrator runs, restores self-updates and data continuity for offline installs, adds high-speed Mainland China distribution mirrors, and decouples Creative Workshop access from restricted beta channels.
+'''
+
+[[block]]
+key = "c364680cfce87117-103ee2dc1053bbb9"
+type = "listItem"
+composite = true
+origin = '''
+- {{c364680cfce87117-103ee2dc1053bbb9-dac163a1edfb87fa}}
+'''
+translate = '''
+- {{c364680cfce87117-103ee2dc1053bbb9-dac163a1edfb87fa}}
+'''
+
+[[block]]
+key = "c364680cfce87117-103ee2dc1053bbb9-dac163a1edfb87fa"
+type = "paragraph"
+origin = '''
+[反馈问题](../reference/workspace-and-navigation/bug-report/bug-report.mdx)改为优先直连上传并在网络受阻时自动回退代理通道，同时支持勾选“需要回复”并留下 QQ、微信或邮箱等跟进方式。
+'''
+translate = '''
+Updated [Report a bug](../reference/workspace-and-navigation/bug-report/bug-report.mdx) to upload diagnostics over a direct connection first with automatic proxy fallback when blocked, plus an optional reply toggle for leaving an email, WeChat, or QQ contact.
+'''
+
+[[block]]
+key = "394e03a3bc2f39ee"
+type = "paragraph"
+origin = '''
+[← 2026 年 10 月](./2026-10.md) · [更新日志总览](./overview.md)
+'''
+translate = '''
+[← October 2026](./2026-10.md) · [Changelog](./overview.md)
+'''

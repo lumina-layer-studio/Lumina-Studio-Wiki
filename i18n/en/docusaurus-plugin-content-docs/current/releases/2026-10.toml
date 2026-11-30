@@ -1,6 +1,6 @@
 [metadata]
 migration_layout = "preserved English structure; root blocks retain grouped or omitted source sections"
-reviewed_source = "09172f79128c7ea4bf89e1dde18a0c1bdcadf444282f671687f6f6190a3c4ea9"
+reviewed_source = "254d0e032c3029a0c1ca2bdcfcd29fbea9c6e08c4da30487061292af6c7b593c"
 
 [[block]]
 key = "ced9ead07dd0ea37"
@@ -707,11 +707,11 @@ translate = '''
 '''
 
 [[block]]
-key = "1967ec27b4ac1309"
+key = "b143211b67e0ac76"
 type = "paragraph"
 origin = '''
-[← 2026 年 9 月](./2026-09.md) · [更新日志总览](./overview.md)
+[← 2026 年 9 月](./2026-09.md) · [更新日志总览](./overview.md) · [2026 年 11 月 →](./2026-11.md)
 '''
 translate = '''
-[← September](./2026-09.md) · [Changelog](./overview.md)
+[← September 2026](./2026-09.md) · [Changelog](./overview.md) · [November 2026 →](./2026-11.md)
 '''

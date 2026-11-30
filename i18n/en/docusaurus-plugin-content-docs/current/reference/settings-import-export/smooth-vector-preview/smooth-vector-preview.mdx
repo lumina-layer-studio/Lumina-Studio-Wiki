@@ -1,0 +1,47 @@
+---
+title: "Smooth Lightweight SVG Preview"
+description: "How Lumina builds analytic browser 3D preview meshes in Vector mode, when the setting applies, and when previews fall back to pixel segmentation."
+sidebar_position: 5.5
+---
+
+# Smooth Lightweight SVG Preview
+
+Under **Settings → Conversion & Quality**, **Smooth lightweight SVG preview** is enabled by default. When turned on, single-artwork previews in **Vector** mode extrude lightweight browser 3D geometry directly from parsed SVG contours, reducing pixel stair-stepping along curves and diagonals. Turn it off to use pixel-segmented preview meshes instead.
+
+<img
+  src={require('./assets/01-smooth-vector-preview.webp').default}
+  alt="Smooth lightweight SVG preview toggle under Settings, Conversion & Quality"
+/>
+
+## When it applies and what it affects
+
+This setting governs the browser 3D preview only when all three conditions hold:
+
+- The uploaded artwork is an SVG file;
+- Converter's modeling mode is set to **Vector**;
+- Model Texture, Large Format tiling, and Batch mode are all turned off.
+
+It changes only the lightweight GLB mesh displayed inside the browser's 3D preview viewport:
+
+- It **does not change** the 2D color preview image or selection coordinates in Color Adjustment;
+- It **does not change** selected material profiles, Classic LUTs, or layer-by-layer color recipes;
+- It **does not change** the solid 3MF meshes or toolpaths produced when you click **Generate**.
+
+Toggling this switch during an active native Vector preview session rebuilds only the browser 3D preview mesh in place, without re-running color solving or clearing edits made in Color Adjustment.
+
+## When previews fall back to pixel segmentation
+
+In the situations below, the 3D viewport displays either a pixel-segmented preview or the generated export mesh, so toggling this switch does not alter visible contours:
+
+- You uploaded a raster image (PNG, JPG, WebP) or switched an SVG into **High Fidelity** or **Pixel Art** mode;
+- Model Texture, Large Format tiling, or Batch mode is active;
+- You already ran **Generate** and are viewing the full exported 3D model;
+- The SVG exceeds lightweight path-count or color-group budgets, or degenerate geometry triggers a safety fallback.
+
+If an intricate SVG looks slightly different under the smooth preview, turn this switch off temporarily to compare against the pixel-segmented mesh—printable geometry is always determined by the exported 3MF and your slicer preview.
+
+## Related pages
+
+- [High-Fidelity SVG Raster Density](../svg-raster-density/svg-raster-density.mdx)
+- [High-Precision 3D Color Preview](../../preview-and-palette/high-precision-3d-preview/high-precision-3d-preview.mdx)
+- [Troubleshooting SVG Uploads, White Backgrounds, Holes, and Missing Details](../../../knowledge/svg-troubleshooting/svg-troubleshooting.mdx)

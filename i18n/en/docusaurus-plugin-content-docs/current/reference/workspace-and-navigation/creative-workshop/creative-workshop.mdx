@@ -1,0 +1,51 @@
+---
+title: "Creative Workshop"
+description: "Install and manage sandboxed image extension modules, configure the managed local Python runtime, and hand results back to Converter or the material library."
+sidebar_position: 4
+---
+
+# Creative Workshop
+
+**Creative Workshop** in the primary navigation bar lets you browse, install, and run sandboxed image-processing extension modules—such as the bead pattern workbench and pixel-border generator—and hand finished outputs straight to **Converter** or your local material library without manually exporting and re-uploading files.
+
+<img
+  src={require('./assets/01-creative-workshop.webp').default}
+  alt="Installed and Discover views inside Creative Workshop in Lumina Studio"
+/>
+
+## Views
+
+| View | Purpose |
+| --- | --- |
+| Installed | Check enabled status, installed versions, and update notices; open, disable, roll back, or uninstall modules |
+| Discover | Browse official and community modules from the signature-verified Workshop catalog, inspect permissions, and install |
+| Storage | Inspect disk usage across managed Python runtimes, shared models, and temporary task files, and clean them up on demand |
+| Developer | Import local `.lumina-workshop` bundles in the desktop app or install an exact semantic version from a GitHub Release for testing |
+
+Switching top-level pages preserves a module's saved local projects. Uninstalling a module keeps its local project data by default unless you explicitly check **Also delete local projects**.
+
+## Permission review and sandboxing
+
+When you install a module for the first time—or when an update requests permissions not previously granted—Lumina Studio stages the package and presents a permission prompt before activating it. Common controlled permissions include:
+
+- **Choose images:** Lets you explicitly pick input images for the module;
+- **Read and write module projects:** Saves drafts and history inside that module's isolated storage scope;
+- **Read the current print color library:** Reads the active filament or LUT palette to assist color matching;
+- **Hand images to the converter:** Sends processed bitmaps or SVGs straight into **Converter**;
+- **Import materials into the material library after you confirm:** Requests importing a filament archive, which still requires explicit confirmation in a host dialog and archive-integrity validation before anything is written.
+
+In desktop secure mode, frontend extensions run inside an isolated sandbox without arbitrary network or filesystem access. In web-browser builds, only bundled modules and signed official frontend-only modules run in restricted mode; community modules and modules requiring a local Python backend require the desktop app.
+
+## Managed local Python runtime and download mirrors
+
+Some modules run local compute tasks on your machine. When you open one for the first time, Lumina lists the required Python interpreter, package dependencies, and model download sizes, and automatically reuses any matching shared runtime already installed.
+
+- **On-demand lifecycle:** Managed backends start only when a module runs a task and shut down automatically once idle, avoiding background memory overhead;
+- **Multi-mirror downloads:** Automatically selects fast verified mirrors (including regional PyPI and official checksum-verified mirrors), falls back across alternate endpoints if a connection stalls, and preserves completed installation stages;
+- **Automatic task cleanup:** Retained source copies and intermediate task artifacts are purged automatically 14 days after completion, or anytime manually from **Storage**.
+
+## Related pages
+
+- [Navigation, Language, Theme, and Connection Status](../navigation-and-status/navigation-and-status.mdx)
+- [Saving Projects and Share Cards](../../../knowledge/share-card-json/share-card-json.mdx)
+- [Import and Export Materials](../../materials-and-recipes/material-import-export/material-import-export.mdx)

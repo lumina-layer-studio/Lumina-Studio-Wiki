@@ -14,24 +14,25 @@ Lumina Studio is developed in the open at the [Lumina-Layers repository](https:/
 
 ## Latest progress
 
-### [October 2026: Open source, conversion presets, and print projects](./2026-10.md)
+### [November 2026: Public catalogs, 30-layer dynamic solving, and native project hardening](./2026-11.md)
 
-Updated through October 30. Lumina Studio moved to open-source development and published the 2.0.1 source release, adding conversion presets and desktop interface scaling, streamlining color source, crop/rotate, and export controls, and fixing print-project and Color Workstation issues.
+Through November 30: official material profiles and Classic LUTs moved into public catalogs alongside community submissions and the [Online Preview](https://test.luminastudio.com.cn/); Material Archive solving scaled up to 30 color layers with dedicated Gamut Coverage and Solver Cache views; native C++ SVG geometry, Creative Workshop managed runtimes, and multi-slicer 3MF exports received broad reliability updates; and Launcher `0.1.19` shipped alongside self-service device unbinding.
 
-Reports covering late July, August, and September are also complete. For the latest commits and releases, visit the [Lumina-Layers repository](https://github.com/lumina-layer-studio/Lumina-Layers).
+For ongoing commits and source releases, see the [Lumina-Layers repository](https://github.com/lumina-layer-studio/Lumina-Layers).
 
 ## 2.0 development reports
 
-| Month | Main work |
+| Month | Highlights |
 | --- | --- |
-| [October 2026](./2026-10.md) | Open source, 2.0.1 source, conversion presets, interface and print-project updates; through October 30 |
-| [September 2026](./2026-09.md) | Lightweight previews, desktop operation, transparency, wipe towers, and batch generation |
-| [August 2026](./2026-08.md) | Project saving, shared selection, dynamic material layers, and backing settings |
-| [July 2026](./2026-07.md) | Native SVG relief, planar artwork, Workshop, materials, and Flash Studio |
-| [June 2026](./2026-06.md) | Cloud materials/LUTs, device integration, puzzles, and material solving |
-| [May 2026](./2026-05.md) | Batch 3MF, ColorChecker, material recipes, and precise matching |
-| [April 2026](./2026-04.md) | The 2.0 workspace, color tools, vector processing, and share cards |
-| [March 2026](./2026-03.md) | The 2.0 architecture, native 3MF, DNG, LUTs, and machine integration |
+| [November 2026](./2026-11.md) | Public catalogs and submissions, Online Preview, 30-layer dynamic solving, native SVG, managed Workshop runtimes, and device unbinding |
+| [October 2026](./2026-10.md) | Open-source release, 2.0.1 source, conversion presets, interface updates, and print projects (through Oct 30) |
+| [September 2026](./2026-09.md) | Lightweight preview, desktop runtime, transparency, wipe towers, and batch generation |
+| [August 2026](./2026-08.md) | Project saving, unified selection, dynamic material layers, backing settings, and printer profiles |
+| [July 2026](./2026-07.md) | Native SVG relief, planar model textures, Workshop, material previews, and Flash Studio |
+| [June 2026](./2026-06.md) | Cloud materials and LUTs, device support, puzzles, material solving, and stability |
+| [May 2026](./2026-05.md) | Batch 3MF, ColorChecker, material recipes, and exact color matching |
+| [April 2026](./2026-04.md) | 2.0 workspace, Color Workstation, vector pipeline, and share cards |
+| [March 2026](./2026-03.md) | 2.0 architecture, native 3MF, DNG, LUT workflows, and printer foundations |
 
 Entries are grouped by user-facing capability, combining initial work and follow-up fixes (including 486 merged pull requests archived in the initial pass through July 17).
 

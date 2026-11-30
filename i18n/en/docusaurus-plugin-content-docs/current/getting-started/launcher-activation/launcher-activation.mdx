@@ -92,6 +92,18 @@ Once your device shows **Activated**, install the application:
 1. On **Home**, select an available release and click **Install**.
 2. After installation completes, click **Launch Lumina**. Installed builds can also be managed from **Versions**.
 
+## Switching computers and self-service device unbinding
+
+When you move to a new computer, replace a motherboard, or reinstall your operating system and hit your device limit, use the official [Launcher Device Unbinding page](https://www.luminastudio.com.cn/devices) to release an old slot yourself:
+
+1. Open the [Launcher Device Unbinding page](https://www.luminastudio.com.cn/devices):
+   - **Afdian order, website `LUM-` order reference, or standalone activation code:** Paste the full credential into **Order reference or activation code** (with an optional last-4 device ID suffix) and click **Check bound devices**;
+   - **Patreon membership:** Click **Continue with Patreon** and sign in with the Patreon account holding your membership.
+2. In the **Bound devices** list, check the operating system, first-bound date, and last-seen timestamp, then click **Unbind** next to the retired computer.
+3. Click **Confirm unbind** in the confirmation dialog. The slot is released immediately so you can activate your new computer in Lumina Launcher.
+
+Each license includes **1 self-service unbind every rolling 30 days**, replenishing automatically once the window expires. Unbinding a computer never deletes local files already saved on that machine. Updating Lumina Launcher in place on the same computer keeps your existing binding intact—no unbind needed.
+
 ## Troubleshooting
 
 ### The launcher stays on "Verifying order"
@@ -108,9 +120,9 @@ Keep the launcher online and wait a moment for verification to finish. If it rem
 
 Click **Check for updates** to refresh the release list. If the launcher reports that activation was saved but the version list could not refresh, simply retry later—you do not need to activate again.
 
-### "Activate with Patreon" is missing
+### Missing "Activate with Patreon", or startup fails in a custom install folder
 
-Download and install the latest Lumina Launcher from an official channel.
+Update Lumina Launcher to version `0.1.19` or newer. Current builds include browser-based Patreon sign-in and automatically repair Windows runtime sandbox permissions in custom installation folders or directories previously created under administrator privileges, while preserving your local materials and settings.
 
 ### Contacting support
 

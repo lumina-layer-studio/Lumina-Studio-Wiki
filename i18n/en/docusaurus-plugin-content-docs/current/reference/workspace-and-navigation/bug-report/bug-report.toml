@@ -1,5 +1,5 @@
 [metadata]
-reviewed_source = "d6bd5acae808f887a62a81c2e2832f0fa4a5e0329fa54a1170a84d0602d45328"
+reviewed_source = "cc5bbc1f2428e8ebf042ede77c8054ca8df5c285d98c474e0d0ef7709c7c217f"
 
 [[block]]
 key = "ad4e05679de8ab3b"
@@ -171,13 +171,13 @@ Whether the issue occurs every time or only with a specific file.
 '''
 
 [[block]]
-key = "1dcf7f81d159fa88"
+key = "f8609b336f8ebea6"
 type = "paragraph"
 origin = '''
-联系邮箱为选填项，便于维护者跟进回复；还可额外上传 PNG、JPG、WebP 或 GIF 截图（如文件格式或大小不符，请按窗口提示调整）。
+如希望维护者处理后联系告知结果，可勾选“需要回复”并填写 QQ、微信或邮箱等联系方式；还可额外上传 PNG、JPG、WebP 或 GIF 截图（如文件格式或大小不符，请按窗口提示调整）。
 '''
 translate = '''
-Contact email is optional and lets maintainers follow up with you. You can also attach PNG, JPG, WebP, or GIF screenshots; adjust the file if the form flags a size or format limit.
+If you want maintainers to follow up once the issue is investigated, enable the reply option and leave a contact method (email, WeChat, or QQ). You can also attach a PNG, JPG, WebP, or GIF screenshot within the size and format limits shown in the dialog.
 '''
 
 [[block]]
@@ -283,13 +283,13 @@ translate = '''
 '''
 
 [[block]]
-key = "601e30fb4322cc41"
+key = "60005698c009d3b9"
 type = "paragraph"
 origin = '''
-若上传失败，请先检查网络连接并点击“重试”；若多次重试仍未成功，可复制窗口生成的备用报告文本，连同工单编号与复现步骤一并发送给维护者。系统邮件或 QQ 邮箱等备用入口仅在线上直传不可用时启用，日常正常提交无需预先配置。
+提交时软件优先直连上传诊断包，遇到局部网络受阻时会自动尝试备用代理通道。若最终仍提示上传失败，请先点击“重试”；多次重试未成功时，可复制窗口生成的备用报告文本，连同工单编号与复现步骤一并发送给维护者。系统邮件或 QQ 邮箱等备用入口仅在线上上传不可用时启用，日常正常提交无需预先配置。
 '''
 translate = '''
-Check your network connection and click **Retry**. If direct upload remains unavailable, copy the fallback report text and share it with the maintainers alongside your ticket ID and reproduction steps. Fallback options such as system mail or QQ Mail are used only when direct submission fails.
+When submitting, Lumina uploads diagnostic packages over a direct connection first and automatically retries over a fallback proxy route if local network conditions block direct access. If submission still fails, click **Retry** first; if repeated retries fail, copy the fallback report text from the dialog and send it along with your ticket ID and reproduction steps. Mail-based fallback options appear only when direct and proxy uploads are unavailable.
 '''
 
 [[block]]

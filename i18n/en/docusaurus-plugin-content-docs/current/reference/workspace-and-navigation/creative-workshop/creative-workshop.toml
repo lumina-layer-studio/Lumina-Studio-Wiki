@@ -1,0 +1,436 @@
+[metadata]
+reviewed_source = "8a6eae4052d5db2c13deb3c815ca6f74e1f5b4c749de8deda862805e204ce949"
+
+[[block]]
+key = "4938421e702150b9"
+type = "yaml"
+origin = '''
+---
+title: "创意工坊"
+description: "安装与管理隔离运行的图像扩展模块，配置本机托管 Python 后端，并将处理结果交回图像转换或耗材库。"
+sidebar_position: 4
+---
+'''
+translate = '''
+---
+title: "Creative Workshop"
+description: "Install and manage sandboxed image extension modules, configure the managed local Python runtime, and hand results back to Converter or the material library."
+sidebar_position: 4
+---
+'''
+
+[[block]]
+key = "f316746b4ec1a8c0"
+type = "heading"
+origin = '''
+# 创意工坊
+'''
+translate = '''
+# Creative Workshop
+'''
+
+[[block]]
+key = "64e7ed0d2cfce832"
+type = "paragraph"
+origin = '''
+主导航中的**创意工坊**用于在受控沙箱中浏览、安装和运行图像处理扩展模块（如拼豆工作台、像素边框生成等），处理完成后可直接将结果交回“图像转换”或本地耗材库，无需手动导出再重新上传。
+'''
+translate = '''
+**Creative Workshop** in the primary navigation bar lets you browse, install, and run sandboxed image-processing extension modules—such as the bead pattern workbench and pixel-border generator—and hand finished outputs straight to **Converter** or your local material library without manually exporting and re-uploading files.
+'''
+
+[[block]]
+key = "96703d3787d81430"
+type = "mdxJsxFlowElement"
+origin = '''
+<img
+  src={require('./assets/01-creative-workshop.webp').default}
+  alt="Lumina Studio 创意工坊的已安装与发现页面"
+/>
+'''
+translate = '''
+<img
+  src={require('./assets/01-creative-workshop.webp').default}
+  alt="Installed and Discover views inside Creative Workshop in Lumina Studio"
+/>
+'''
+
+[[block]]
+key = "644a1901ef0bfb4a"
+type = "heading"
+origin = '''
+## 页面分区
+'''
+translate = '''
+## Views
+'''
+
+[[block]]
+key = "1604c988c1149483"
+type = "table"
+origin = '''
+| 视图 | 用途 |
+| --- | --- |
+| 已安装 | 查看本机已装模块的启用状态、当前版本号与更新提示，执行打开、停用、回退或卸载 |
+| 发现 | 从签名校验的工坊目录浏览官方及社区模块，查看权限说明并一键安装 |
+| 存储 | 查看托管 Python 后端环境、共享模型与临时任务数据的磁盘占用并按需清理 |
+| 开发者 | 在桌面版中导入本地 `.lumina-workshop` 单文件包，或指定精确语义版本从 GitHub Release 安装调试 |
+'''
+translate = '''
+| View | Purpose |
+| --- | --- |
+| Installed | Check enabled status, installed versions, and update notices; open, disable, roll back, or uninstall modules |
+| Discover | Browse official and community modules from the signature-verified Workshop catalog, inspect permissions, and install |
+| Storage | Inspect disk usage across managed Python runtimes, shared models, and temporary task files, and clean them up on demand |
+| Developer | Import local `.lumina-workshop` bundles in the desktop app or install an exact semantic version from a GitHub Release for testing |
+'''
+
+[[block]]
+key = "61e69afa969e8038"
+type = "paragraph"
+origin = '''
+切换主导航不会关闭模块已保存的本地工程；卸载模块时默认保留本地工程数据，仅在主动勾选“同时删除本地工程”时才会一并移除。
+'''
+translate = '''
+Switching top-level pages preserves a module's saved local projects. Uninstalling a module keeps its local project data by default unless you explicitly check **Also delete local projects**.
+'''
+
+[[block]]
+key = "09100360bcf6db7e"
+type = "heading"
+origin = '''
+## 权限确认与沙箱隔离
+'''
+translate = '''
+## Permission review and sandboxing
+'''
+
+[[block]]
+key = "defe1489021efb2a"
+type = "paragraph"
+origin = '''
+首次安装模块，或新版本请求了此前未授予的权限时，Lumina Studio 会先暂存安装包并弹出权限清单，经你确认后才会激活运行。常见受控权限包括：
+'''
+translate = '''
+When you install a module for the first time—or when an update requests permissions not previously granted—Lumina Studio stages the package and presents a permission prompt before activating it. Common controlled permissions include:
+'''
+
+[[block]]
+key = "6e80a9a4e4127194"
+type = "list"
+composite = true
+origin = '''
+{{6e80a9a4e4127194-560a5900c0e1af36}}
+{{6e80a9a4e4127194-fd0e46f3f036b042}}
+{{6e80a9a4e4127194-2f5c183078598e70}}
+{{6e80a9a4e4127194-8e758c36b78c4618}}
+{{6e80a9a4e4127194-735b681cb5c36dc6}}
+'''
+translate = '''
+{{6e80a9a4e4127194-560a5900c0e1af36}}
+{{6e80a9a4e4127194-fd0e46f3f036b042}}
+{{6e80a9a4e4127194-2f5c183078598e70}}
+{{6e80a9a4e4127194-8e758c36b78c4618}}
+{{6e80a9a4e4127194-735b681cb5c36dc6}}
+'''
+
+[[block]]
+key = "6e80a9a4e4127194-560a5900c0e1af36"
+type = "listItem"
+composite = true
+origin = '''
+- {{6e80a9a4e4127194-560a5900c0e1af36-e62da02ed7729892}}
+'''
+translate = '''
+- {{6e80a9a4e4127194-560a5900c0e1af36-e62da02ed7729892}}
+'''
+
+[[block]]
+key = "6e80a9a4e4127194-560a5900c0e1af36-e62da02ed7729892"
+type = "paragraph"
+origin = '''
+**选择图片**：由用户显式选取输入图片；
+'''
+translate = '''
+**Choose images:** Lets you explicitly pick input images for the module;
+'''
+
+[[block]]
+key = "6e80a9a4e4127194-fd0e46f3f036b042"
+type = "listItem"
+composite = true
+origin = '''
+- {{6e80a9a4e4127194-fd0e46f3f036b042-1b17ea2827fbe4a7}}
+'''
+translate = '''
+- {{6e80a9a4e4127194-fd0e46f3f036b042-1b17ea2827fbe4a7}}
+'''
+
+[[block]]
+key = "6e80a9a4e4127194-fd0e46f3f036b042-1b17ea2827fbe4a7"
+type = "paragraph"
+origin = '''
+**读写模块工程**：在该模块专属存储空间内保存草稿与历史；
+'''
+translate = '''
+**Read and write module projects:** Saves drafts and history inside that module's isolated storage scope;
+'''
+
+[[block]]
+key = "6e80a9a4e4127194-2f5c183078598e70"
+type = "listItem"
+composite = true
+origin = '''
+- {{6e80a9a4e4127194-2f5c183078598e70-d96eb6ae0513a40f}}
+'''
+translate = '''
+- {{6e80a9a4e4127194-2f5c183078598e70-d96eb6ae0513a40f}}
+'''
+
+[[block]]
+key = "6e80a9a4e4127194-2f5c183078598e70-d96eb6ae0513a40f"
+type = "paragraph"
+origin = '''
+**读取当前打印色库**：读取当前选中的耗材或 LUT 色板以辅助配色预览；
+'''
+translate = '''
+**Read the current print color library:** Reads the active filament or LUT palette to assist color matching;
+'''
+
+[[block]]
+key = "6e80a9a4e4127194-8e758c36b78c4618"
+type = "listItem"
+composite = true
+origin = '''
+- {{6e80a9a4e4127194-8e758c36b78c4618-3ee285d3583359ca}}
+'''
+translate = '''
+- {{6e80a9a4e4127194-8e758c36b78c4618-3ee285d3583359ca}}
+'''
+
+[[block]]
+key = "6e80a9a4e4127194-8e758c36b78c4618-3ee285d3583359ca"
+type = "paragraph"
+origin = '''
+**将图像交给转换器**：把处理完的位图或 SVG 直接送入“图像转换”；
+'''
+translate = '''
+**Hand images to the converter:** Sends processed bitmaps or SVGs straight into **Converter**;
+'''
+
+[[block]]
+key = "6e80a9a4e4127194-735b681cb5c36dc6"
+type = "listItem"
+composite = true
+origin = '''
+- {{6e80a9a4e4127194-735b681cb5c36dc6-6b2d85978325d18a}}
+'''
+translate = '''
+- {{6e80a9a4e4127194-735b681cb5c36dc6-6b2d85978325d18a}}
+'''
+
+[[block]]
+key = "6e80a9a4e4127194-735b681cb5c36dc6-6b2d85978325d18a"
+type = "paragraph"
+origin = '''
+**导入耗材到耗材库**：发起耗材归档导入请求，写入前仍需经宿主弹窗二次确认并完成归档结构校验。
+'''
+translate = '''
+**Import materials into the material library after you confirm:** Requests importing a filament archive, which still requires explicit confirmation in a host dialog and archive-integrity validation before anything is written.
+'''
+
+[[block]]
+key = "5bdfbca840d5ddfd"
+type = "paragraph"
+origin = '''
+在桌面安全模式下，前端扩展运行在无任意网络与任意磁盘路径权限的独立沙箱中；在网页浏览器环境中，仅预装模块与签名目录中的官方纯前端模块可受限运行，社区模块与本机后端模块需使用桌面版。
+'''
+translate = '''
+In desktop secure mode, frontend extensions run inside an isolated sandbox without arbitrary network or filesystem access. In web-browser builds, only bundled modules and signed official frontend-only modules run in restricted mode; community modules and modules requiring a local Python backend require the desktop app.
+'''
+
+[[block]]
+key = "29da84d28a758fc4"
+type = "heading"
+origin = '''
+## 本机托管后端与下载源
+'''
+translate = '''
+## Managed local Python runtime and download mirrors
+'''
+
+[[block]]
+key = "78159dc2115ed792"
+type = "paragraph"
+origin = '''
+部分模块需要在本机运行计算后端。首次打开此类模块时，界面会列出所需 Python 解释器、依赖库与模型文件的体积明细，已有同版本共享环境时会自动复用。
+'''
+translate = '''
+Some modules run local compute tasks on your machine. When you open one for the first time, Lumina lists the required Python interpreter, package dependencies, and model download sizes, and automatically reuses any matching shared runtime already installed.
+'''
+
+[[block]]
+key = "5a2e8a646f5421ca"
+type = "list"
+composite = true
+origin = '''
+{{5a2e8a646f5421ca-5df35ff846a4154d}}
+{{5a2e8a646f5421ca-777eb636eaa1a0d0}}
+{{5a2e8a646f5421ca-e543d12a95583484}}
+'''
+translate = '''
+{{5a2e8a646f5421ca-5df35ff846a4154d}}
+{{5a2e8a646f5421ca-777eb636eaa1a0d0}}
+{{5a2e8a646f5421ca-e543d12a95583484}}
+'''
+
+[[block]]
+key = "5a2e8a646f5421ca-5df35ff846a4154d"
+type = "listItem"
+composite = true
+origin = '''
+- {{5a2e8a646f5421ca-5df35ff846a4154d-5ffcae5dca03b1e9}}
+'''
+translate = '''
+- {{5a2e8a646f5421ca-5df35ff846a4154d-5ffcae5dca03b1e9}}
+'''
+
+[[block]]
+key = "5a2e8a646f5421ca-5df35ff846a4154d-5ffcae5dca03b1e9"
+type = "paragraph"
+origin = '''
+**按需启停**：后端仅在模块执行任务时启动，空闲后自动停止，不常驻占用内存；
+'''
+translate = '''
+**On-demand lifecycle:** Managed backends start only when a module runs a task and shut down automatically once idle, avoiding background memory overhead;
+'''
+
+[[block]]
+key = "5a2e8a646f5421ca-777eb636eaa1a0d0"
+type = "listItem"
+composite = true
+origin = '''
+- {{5a2e8a646f5421ca-777eb636eaa1a0d0-81af97210752a66c}}
+'''
+translate = '''
+- {{5a2e8a646f5421ca-777eb636eaa1a0d0-81af97210752a66c}}
+'''
+
+[[block]]
+key = "5a2e8a646f5421ca-777eb636eaa1a0d0-81af97210752a66c"
+type = "paragraph"
+origin = '''
+**多源下载**：默认自动选择可用高速源（含清华 PyPI 镜像与官方校验镜像），单源受阻时自动尝试备用地址并保留已完成的分阶段进度；
+'''
+translate = '''
+**Multi-mirror downloads:** Automatically selects fast verified mirrors (including regional PyPI and official checksum-verified mirrors), falls back across alternate endpoints if a connection stalls, and preserves completed installation stages;
+'''
+
+[[block]]
+key = "5a2e8a646f5421ca-e543d12a95583484"
+type = "listItem"
+composite = true
+origin = '''
+- {{5a2e8a646f5421ca-e543d12a95583484-96c1461c921484b8}}
+'''
+translate = '''
+- {{5a2e8a646f5421ca-e543d12a95583484-96c1461c921484b8}}
+'''
+
+[[block]]
+key = "5a2e8a646f5421ca-e543d12a95583484-96c1461c921484b8"
+type = "paragraph"
+origin = '''
+**任务数据清理**：保留的原图副本与中间结果会在任务完成 14 天后自动清理，也可随时在“存储”视图手动删除。
+'''
+translate = '''
+**Automatic task cleanup:** Retained source copies and intermediate task artifacts are purged automatically 14 days after completion, or anytime manually from **Storage**.
+'''
+
+[[block]]
+key = "2ebb014b8f68bd72"
+type = "heading"
+origin = '''
+## 相关页面
+'''
+translate = '''
+## Related pages
+'''
+
+[[block]]
+key = "10dfab05fdef66b8"
+type = "list"
+composite = true
+origin = '''
+{{10dfab05fdef66b8-7078f38eda2a88f7}}
+{{10dfab05fdef66b8-bbe6fbf38765004a}}
+{{10dfab05fdef66b8-086bf3625c3d2166}}
+'''
+translate = '''
+{{10dfab05fdef66b8-7078f38eda2a88f7}}
+{{10dfab05fdef66b8-bbe6fbf38765004a}}
+{{10dfab05fdef66b8-086bf3625c3d2166}}
+'''
+
+[[block]]
+key = "10dfab05fdef66b8-7078f38eda2a88f7"
+type = "listItem"
+composite = true
+origin = '''
+- {{10dfab05fdef66b8-7078f38eda2a88f7-746a9c0be78b6342}}
+'''
+translate = '''
+- {{10dfab05fdef66b8-7078f38eda2a88f7-746a9c0be78b6342}}
+'''
+
+[[block]]
+key = "10dfab05fdef66b8-7078f38eda2a88f7-746a9c0be78b6342"
+type = "paragraph"
+origin = '''
+[导航、语言、主题与连接状态](../navigation-and-status/navigation-and-status.mdx)
+'''
+translate = '''
+[Navigation, Language, Theme, and Connection Status](../navigation-and-status/navigation-and-status.mdx)
+'''
+
+[[block]]
+key = "10dfab05fdef66b8-bbe6fbf38765004a"
+type = "listItem"
+composite = true
+origin = '''
+- {{10dfab05fdef66b8-bbe6fbf38765004a-fbaed8e5747d9a10}}
+'''
+translate = '''
+- {{10dfab05fdef66b8-bbe6fbf38765004a-fbaed8e5747d9a10}}
+'''
+
+[[block]]
+key = "10dfab05fdef66b8-bbe6fbf38765004a-fbaed8e5747d9a10"
+type = "paragraph"
+origin = '''
+[保存项目与分享卡](../../../knowledge/share-card-json/share-card-json.mdx)
+'''
+translate = '''
+[Saving Projects and Share Cards](../../../knowledge/share-card-json/share-card-json.mdx)
+'''
+
+[[block]]
+key = "10dfab05fdef66b8-086bf3625c3d2166"
+type = "listItem"
+composite = true
+origin = '''
+- {{10dfab05fdef66b8-086bf3625c3d2166-e15381b05d633c48}}
+'''
+translate = '''
+- {{10dfab05fdef66b8-086bf3625c3d2166-e15381b05d633c48}}
+'''
+
+[[block]]
+key = "10dfab05fdef66b8-086bf3625c3d2166-e15381b05d633c48"
+type = "paragraph"
+origin = '''
+[导入与导出耗材](../../materials-and-recipes/material-import-export/material-import-export.mdx)
+'''
+translate = '''
+[Import and Export Materials](../../materials-and-recipes/material-import-export/material-import-export.mdx)
+'''

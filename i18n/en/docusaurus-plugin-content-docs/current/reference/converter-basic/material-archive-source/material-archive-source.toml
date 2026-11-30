@@ -1,5 +1,5 @@
 [metadata]
-reviewed_source = "33ae9ea638ec6b960feba132567eeb02c8581b11962140a1719c4e0908d24b6c"
+reviewed_source = "8f511217405faa787e3fe4d99734919103d4643552e1be2bc03413b79e63af93"
 
 [[block]]
 key = "9e608fc5cb284bea"
@@ -76,33 +76,78 @@ Click **Select Materials** to pick filaments from your material library. Once co
 '''
 
 [[block]]
-key = "4db57e13f775fd5b"
+key = "4c7986a78eff4edd"
 type = "heading"
 origin = '''
-## 叠色层数
+## 叠色层数与动态有效层数
 '''
 translate = '''
-## Color Layers
+## Color Layers and Dynamic Effective Layer Count
 '''
 
 [[block]]
-key = "7e5ea8d885eb6b1d"
-type = "paragraph"
+key = "75f1a0d1f5e1968a"
+type = "list"
+composite = true
 origin = '''
-设置每个像素配方叠印的彩色层数，可调范围为 5–10 层（默认 5 层）。同一卷耗材可以在不同打印层重复使用，因此叠色层数不受已选耗材卷数限制——例如选定 5 卷耗材时，同样可以计算 10 层叠色配方。
+{{75f1a0d1f5e1968a-a8633463aa589a2b}}
+{{75f1a0d1f5e1968a-bf56324757253884}}
 '''
 translate = '''
-Sets how many printed color layers each pixel recipe stacks, adjustable from **5–10** layers (default **5**). Because the same filament can appear on multiple layers, the layer count is independent of how many spools you select—for example, a 5-spool set can still generate 10-layer recipes.
+{{75f1a0d1f5e1968a-a8633463aa589a2b}}
+{{75f1a0d1f5e1968a-bf56324757253884}}
 '''
 
 [[block]]
-key = "bb2f5712805d31dc"
-type = "paragraph"
+key = "75f1a0d1f5e1968a-a8633463aa589a2b"
+type = "listItem"
+composite = true
 origin = '''
-增加叠色层数能提供更丰富的候选色彩组合，同时也会增加模型高度与求解耗时。修改后需重新生成预览。
+- {{75f1a0d1f5e1968a-a8633463aa589a2b-e92ccbd465a39327}}
 '''
 translate = '''
-Increasing **Color Layers** expands the pool of achievable colors while also increasing model height and solve time. Regenerate the preview after changing this value.
+- {{75f1a0d1f5e1968a-a8633463aa589a2b-e92ccbd465a39327}}
+'''
+
+[[block]]
+key = "75f1a0d1f5e1968a-a8633463aa589a2b-e92ccbd465a39327"
+type = "paragraph"
+origin = '''
+**固定叠色层数**：设置每个像素配方叠印的彩色层数，默认可调范围为 5–10 层，开启高级层数上限后最高可设至 **30 层**（默认 5 层）。同一卷耗材可以在不同打印层重复使用，因此叠色层数不受已选耗材卷数限制。
+'''
+translate = '''
+**Fixed color layers:** Sets how many printed color layers form each pixel's recipe. The standard range spans **5–10** layers (default **5**), and enabling extended layer limits raises the ceiling up to **30 layers**. Because the same spool can be reused across multiple print layers, the color-layer count is not limited by the number of selected spools.
+'''
+
+[[block]]
+key = "75f1a0d1f5e1968a-bf56324757253884"
+type = "listItem"
+composite = true
+origin = '''
+- {{75f1a0d1f5e1968a-bf56324757253884-076822ed7f590972}}
+'''
+translate = '''
+- {{75f1a0d1f5e1968a-bf56324757253884-076822ed7f590972}}
+'''
+
+[[block]]
+key = "75f1a0d1f5e1968a-bf56324757253884-076822ed7f590972"
+type = "paragraph"
+origin = '''
+**动态有效层数**：开启后，可在 5–30 层之间设定**最小层数**与**最大层数**，并调整短配方允许的 **ΔE₀₀ 色差容差**（`0–5`，默认 `0.5`）。求解器会为暗部或高饱和区域保留所需的深层叠色，同时在不超过容差损失的前提下用底板耗材补位缩短浅色区域的实际显色层数。
+'''
+translate = '''
+**Dynamic effective layers:** Lets you choose a **Minimum layers** and **Maximum layers** span between 5 and 30 layers alongside an allowed **ΔE₀₀ tolerance** (`0–5`, default `0.5`). Deep shadows and saturated hues keep the extra layers they need, while lighter regions shorten their active color stack using base-plate padding whenever the color difference stays within your tolerance.
+'''
+
+[[block]]
+key = "3202b23a2f5ce8e7"
+type = "paragraph"
+origin = '''
+增加层数上限能提供更丰富的候选色彩组合，同时也会增加模型高度与首次目录构建耗时。修改层数、动态范围或容差后需重新生成预览。
+'''
+translate = '''
+Raising the layer ceiling expands candidate color combinations while increasing model thickness and first-time catalog build time. After changing the layer count, dynamic span, or tolerance, regenerate the preview to apply the new recipes.
 '''
 
 [[block]]
@@ -370,35 +415,81 @@ translate = '''
 '''
 
 [[block]]
-key = "1edb2d0d5392b5a9"
+key = "f6db6a0423df1d1d"
 type = "list"
 composite = true
 origin = '''
-{{1edb2d0d5392b5a9-1d1ca4a76c5a99ec}}
-{{1edb2d0d5392b5a9-f395fb9482c1b64f}}
-{{1edb2d0d5392b5a9-b8a75b300f64eb28}}
-{{1edb2d0d5392b5a9-6191a15f867e66d8}}
+{{f6db6a0423df1d1d-86b86addc374158f}}
+{{f6db6a0423df1d1d-3290bd5f8b7f3f1d}}
+{{f6db6a0423df1d1d-1d1ca4a76c5a99ec}}
+{{f6db6a0423df1d1d-f395fb9482c1b64f}}
+{{f6db6a0423df1d1d-b8a75b300f64eb28}}
+{{f6db6a0423df1d1d-6191a15f867e66d8}}
 '''
 translate = '''
-{{1edb2d0d5392b5a9-1d1ca4a76c5a99ec}}
-{{1edb2d0d5392b5a9-f395fb9482c1b64f}}
-{{1edb2d0d5392b5a9-b8a75b300f64eb28}}
-{{1edb2d0d5392b5a9-6191a15f867e66d8}}
+{{f6db6a0423df1d1d-86b86addc374158f}}
+{{f6db6a0423df1d1d-3290bd5f8b7f3f1d}}
+{{f6db6a0423df1d1d-1d1ca4a76c5a99ec}}
+{{f6db6a0423df1d1d-f395fb9482c1b64f}}
+{{f6db6a0423df1d1d-b8a75b300f64eb28}}
+{{f6db6a0423df1d1d-6191a15f867e66d8}}
 '''
 
 [[block]]
-key = "1edb2d0d5392b5a9-1d1ca4a76c5a99ec"
+key = "f6db6a0423df1d1d-86b86addc374158f"
 type = "listItem"
 composite = true
 origin = '''
-- {{1edb2d0d5392b5a9-1d1ca4a76c5a99ec-a020f62f139cb728}}
+- {{f6db6a0423df1d1d-86b86addc374158f-5afd02b6d8bd9932}}
 '''
 translate = '''
-- {{1edb2d0d5392b5a9-1d1ca4a76c5a99ec-a020f62f139cb728}}
+- {{f6db6a0423df1d1d-86b86addc374158f-5afd02b6d8bd9932}}
 '''
 
 [[block]]
-key = "1edb2d0d5392b5a9-1d1ca4a76c5a99ec-a020f62f139cb728"
+key = "f6db6a0423df1d1d-86b86addc374158f-5afd02b6d8bd9932"
+type = "paragraph"
+origin = '''
+[色域覆盖与各耗材的贡献](../../materials-and-recipes/material-gamut/material-gamut.mdx)
+'''
+translate = '''
+[Gamut Coverage and Filament Contribution](../../materials-and-recipes/material-gamut/material-gamut.mdx)
+'''
+
+[[block]]
+key = "f6db6a0423df1d1d-3290bd5f8b7f3f1d"
+type = "listItem"
+composite = true
+origin = '''
+- {{f6db6a0423df1d1d-3290bd5f8b7f3f1d-d2287619556a16c9}}
+'''
+translate = '''
+- {{f6db6a0423df1d1d-3290bd5f8b7f3f1d-d2287619556a16c9}}
+'''
+
+[[block]]
+key = "f6db6a0423df1d1d-3290bd5f8b7f3f1d-d2287619556a16c9"
+type = "paragraph"
+origin = '''
+[求解缓存](../../materials-and-recipes/material-solver-cache/material-solver-cache.mdx)
+'''
+translate = '''
+[Solver Cache](../../materials-and-recipes/material-solver-cache/material-solver-cache.mdx)
+'''
+
+[[block]]
+key = "f6db6a0423df1d1d-1d1ca4a76c5a99ec"
+type = "listItem"
+composite = true
+origin = '''
+- {{f6db6a0423df1d1d-1d1ca4a76c5a99ec-a020f62f139cb728}}
+'''
+translate = '''
+- {{f6db6a0423df1d1d-1d1ca4a76c5a99ec-a020f62f139cb728}}
+'''
+
+[[block]]
+key = "f6db6a0423df1d1d-1d1ca4a76c5a99ec-a020f62f139cb728"
 type = "paragraph"
 origin = '''
 [耗材库管理](../../../knowledge/material-library-management/material-library-management.mdx)
@@ -408,18 +499,18 @@ translate = '''
 '''
 
 [[block]]
-key = "1edb2d0d5392b5a9-f395fb9482c1b64f"
+key = "f6db6a0423df1d1d-f395fb9482c1b64f"
 type = "listItem"
 composite = true
 origin = '''
-- {{1edb2d0d5392b5a9-f395fb9482c1b64f-c729cc90dac4bc65}}
+- {{f6db6a0423df1d1d-f395fb9482c1b64f-c729cc90dac4bc65}}
 '''
 translate = '''
-- {{1edb2d0d5392b5a9-f395fb9482c1b64f-c729cc90dac4bc65}}
+- {{f6db6a0423df1d1d-f395fb9482c1b64f-c729cc90dac4bc65}}
 '''
 
 [[block]]
-key = "1edb2d0d5392b5a9-f395fb9482c1b64f-c729cc90dac4bc65"
+key = "f6db6a0423df1d1d-f395fb9482c1b64f-c729cc90dac4bc65"
 type = "paragraph"
 origin = '''
 [耗材选择](../../../knowledge/filament-selection/filament-selection.mdx)
@@ -429,18 +520,18 @@ translate = '''
 '''
 
 [[block]]
-key = "1edb2d0d5392b5a9-b8a75b300f64eb28"
+key = "f6db6a0423df1d1d-b8a75b300f64eb28"
 type = "listItem"
 composite = true
 origin = '''
-- {{1edb2d0d5392b5a9-b8a75b300f64eb28-3fbba44da78bdca9}}
+- {{f6db6a0423df1d1d-b8a75b300f64eb28-3fbba44da78bdca9}}
 '''
 translate = '''
-- {{1edb2d0d5392b5a9-b8a75b300f64eb28-3fbba44da78bdca9}}
+- {{f6db6a0423df1d1d-b8a75b300f64eb28-3fbba44da78bdca9}}
 '''
 
 [[block]]
-key = "1edb2d0d5392b5a9-b8a75b300f64eb28-3fbba44da78bdca9"
+key = "f6db6a0423df1d1d-b8a75b300f64eb28-3fbba44da78bdca9"
 type = "paragraph"
 origin = '''
 [穷举缓存精度](../../settings-import-export/solver-cache-density/solver-cache-density.mdx)
@@ -450,18 +541,18 @@ translate = '''
 '''
 
 [[block]]
-key = "1edb2d0d5392b5a9-6191a15f867e66d8"
+key = "f6db6a0423df1d1d-6191a15f867e66d8"
 type = "listItem"
 composite = true
 origin = '''
-- {{1edb2d0d5392b5a9-6191a15f867e66d8-c330205a22413743}}
+- {{f6db6a0423df1d1d-6191a15f867e66d8-c330205a22413743}}
 '''
 translate = '''
-- {{1edb2d0d5392b5a9-6191a15f867e66d8-c330205a22413743}}
+- {{f6db6a0423df1d1d-6191a15f867e66d8-c330205a22413743}}
 '''
 
 [[block]]
-key = "1edb2d0d5392b5a9-6191a15f867e66d8-c330205a22413743"
+key = "f6db6a0423df1d1d-6191a15f867e66d8-c330205a22413743"
 type = "paragraph"
 origin = '''
 [来源类型](../source-type/source-type.mdx)

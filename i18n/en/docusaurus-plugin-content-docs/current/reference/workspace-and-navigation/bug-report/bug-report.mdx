@@ -19,7 +19,7 @@ In your description, include:
 3. Expected result versus what actually happened.
 4. Whether the issue occurs every time or only with a specific file.
 
-Contact email is optional and lets maintainers follow up with you. You can also attach PNG, JPG, WebP, or GIF screenshots; adjust the file if the form flags a size or format limit.
+If you want maintainers to follow up once the issue is investigated, enable the reply option and leave a contact method (email, WeChat, or QQ). You can also attach a PNG, JPG, WebP, or GIF screenshot within the size and format limits shown in the dialog.
 
 <img src={require('./assets/01-bug-report.webp').default} alt="English bug-report form with description, optional email, screenshot and attachment notice; no report was sent" />
 
@@ -45,7 +45,7 @@ Wait until the status shows **Upload succeeded** before closing the dialog so al
 
 ## If submission fails
 
-Check your network connection and click **Retry**. If direct upload remains unavailable, copy the fallback report text and share it with the maintainers alongside your ticket ID and reproduction steps. Fallback options such as system mail or QQ Mail are used only when direct submission fails.
+When submitting, Lumina uploads diagnostic packages over a direct connection first and automatically retries over a fallback proxy route if local network conditions block direct access. If submission still fails, click **Retry** first; if repeated retries fail, copy the fallback report text from the dialog and send it along with your ticket ID and reproduction steps. Mail-based fallback options appear only when direct and proxy uploads are unavailable.
 
 If the original task was closed, replaced by a new session, or missing key files, reopen the project, trigger the issue again, and collect a fresh report.
 
