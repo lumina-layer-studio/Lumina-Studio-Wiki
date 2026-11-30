@@ -1,5 +1,5 @@
 [metadata]
-reviewed_source = "b17b59061a9290eab6ddbdeb9f795a27dfde5f76f010d9d588e72431c783e69f"
+reviewed_source = "a55ca489719547e44d73751dd55eedc6ad490c9fea58153137d59993d80b70be"
 
 [[block]]
 key = "fe9d75e8529a8e13"
@@ -30,13 +30,13 @@ translate = '''
 '''
 
 [[block]]
-key = "2b60aa87f2f04e05"
+key = "ff21c844af8d22a9"
 type = "paragraph"
 origin = '''
-打开**设置 → 转换与精度**，可找到**平滑 SVG 轻量预览**开关（默认开启）。开启后，原生“矢量”模式的单图预览优先直接从 SVG 解析轮廓挤出浏览器轻量 3D 模型，减少曲线与斜边的像素台阶感；关闭后则统一采用像素分段预览网格。
+打开**设置 → 转换与精度**，可找到**平滑 SVG 轻量预览**开关（默认开启）。开启后，原生“矢量”模式的单图预览直接根据 SVG 解析轮廓生成浏览器轻量 3D 模型，既消除曲线与斜边的像素台阶感，又省去逐像素切分产生的冗余三角面，显著减小前端 3D 网格体积并让旋转缩放更轻快；关闭后则回退为像素分段预览网格。
 '''
 translate = '''
-Under **Settings → Conversion & Quality**, **Smooth lightweight SVG preview** is enabled by default. When turned on, single-artwork previews in **Vector** mode extrude lightweight browser 3D geometry directly from parsed SVG contours, reducing pixel stair-stepping along curves and diagonals. Turn it off to use pixel-segmented preview meshes instead.
+Under **Settings → Conversion & Quality**, **Smooth lightweight SVG preview** is enabled by default. When turned on, single-artwork previews in **Vector** mode extrude browser 3D geometry directly from parsed SVG contours—eliminating pixel stair-stepping along curves and diagonals while skipping per-pixel mesh subdivision so frontend 3D GLBs stay much smaller and orbit/zoom smoothly. Turn it off to fall back to pixel-segmented preview meshes.
 '''
 
 [[block]]

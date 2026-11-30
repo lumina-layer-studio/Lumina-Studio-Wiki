@@ -1,5 +1,5 @@
 [metadata]
-reviewed_source = "fe3059fb99a24749cfdee4c7ce17a8008e25048bc874c8d3ab18a8a6987fb3c7"
+reviewed_source = "3c9d508bed36bb63a94f8546764d792c911c9dfe8c16c2f13453f2df8c18ffcc"
 
 [[block]]
 key = "7a8c622935495399"
@@ -293,33 +293,33 @@ translate = '''
 '''
 
 [[block]]
-key = "ebb463415e07e583"
+key = "1ced2bb7e7c41629"
 type = "list"
 composite = true
 origin = '''
-{{ebb463415e07e583-309680283c628ab2}}
-{{ebb463415e07e583-9fe6b1406dd90877}}
-{{ebb463415e07e583-909c0f97135e6d44}}
+{{1ced2bb7e7c41629-309680283c628ab2}}
+{{1ced2bb7e7c41629-9fe6b1406dd90877}}
+{{1ced2bb7e7c41629-1767d8303c4271f0}}
 '''
 translate = '''
-{{ebb463415e07e583-309680283c628ab2}}
-{{ebb463415e07e583-9fe6b1406dd90877}}
-{{ebb463415e07e583-909c0f97135e6d44}}
+{{1ced2bb7e7c41629-309680283c628ab2}}
+{{1ced2bb7e7c41629-9fe6b1406dd90877}}
+{{1ced2bb7e7c41629-1767d8303c4271f0}}
 '''
 
 [[block]]
-key = "ebb463415e07e583-309680283c628ab2"
+key = "1ced2bb7e7c41629-309680283c628ab2"
 type = "listItem"
 composite = true
 origin = '''
-- {{ebb463415e07e583-309680283c628ab2-c18038590b8e0631}}
+- {{1ced2bb7e7c41629-309680283c628ab2-c18038590b8e0631}}
 '''
 translate = '''
-- {{ebb463415e07e583-309680283c628ab2-c18038590b8e0631}}
+- {{1ced2bb7e7c41629-309680283c628ab2-c18038590b8e0631}}
 '''
 
 [[block]]
-key = "ebb463415e07e583-309680283c628ab2-c18038590b8e0631"
+key = "1ced2bb7e7c41629-309680283c628ab2-c18038590b8e0631"
 type = "paragraph"
 origin = '''
 升级独立 C++ 原生几何引擎 `lumina-svg-core`，修复正交旋转（90° / 180° / 270°）下的浮点残差导致复杂矢量路径过度细分与内存暴涨的问题，旋转后的 SVG 在导出时直接复用预览阶段的精确配色结果。
@@ -329,18 +329,18 @@ Upgraded the standalone C++ geometry engine `lumina-svg-core`, eliminating float
 '''
 
 [[block]]
-key = "ebb463415e07e583-9fe6b1406dd90877"
+key = "1ced2bb7e7c41629-9fe6b1406dd90877"
 type = "listItem"
 composite = true
 origin = '''
-- {{ebb463415e07e583-9fe6b1406dd90877-faaedf2034ae78f8}}
+- {{1ced2bb7e7c41629-9fe6b1406dd90877-faaedf2034ae78f8}}
 '''
 translate = '''
-- {{ebb463415e07e583-9fe6b1406dd90877-faaedf2034ae78f8}}
+- {{1ced2bb7e7c41629-9fe6b1406dd90877-faaedf2034ae78f8}}
 '''
 
 [[block]]
-key = "ebb463415e07e583-9fe6b1406dd90877-faaedf2034ae78f8"
+key = "1ced2bb7e7c41629-9fe6b1406dd90877-faaedf2034ae78f8"
 type = "paragraph"
 origin = '''
 原生 SVG 导出完整识别颜色工作站标记的自由色槽位，修复矢量浮雕外轮廓朝向与主体不一致的问题，并让外轮廓与挂件环共用同一套矢量结构规划。
@@ -350,24 +350,24 @@ Native SVG exports now honor free-color slots marked in Color Adjustment, align 
 '''
 
 [[block]]
-key = "ebb463415e07e583-909c0f97135e6d44"
+key = "1ced2bb7e7c41629-1767d8303c4271f0"
 type = "listItem"
 composite = true
 origin = '''
-- {{ebb463415e07e583-909c0f97135e6d44-c8eb493923fbd9c8}}
+- {{1ced2bb7e7c41629-1767d8303c4271f0-ab46d030621e2376}}
 '''
 translate = '''
-- {{ebb463415e07e583-909c0f97135e6d44-c8eb493923fbd9c8}}
+- {{1ced2bb7e7c41629-1767d8303c4271f0-ab46d030621e2376}}
 '''
 
 [[block]]
-key = "ebb463415e07e583-909c0f97135e6d44-c8eb493923fbd9c8"
+key = "1ced2bb7e7c41629-1767d8303c4271f0-ab46d030621e2376"
 type = "paragraph"
 origin = '''
-系统设置新增[平滑 SVG 轻量预览](../reference/settings-import-export/smooth-vector-preview/smooth-vector-preview.mdx)开关，默认基于 SVG 原始路径构建浏览器轻量 3D 预览，排障时可随时切回像素分段预览而不影响 2D 预览与导出的 3MF。
+系统设置新增[平滑 SVG 轻量预览](../reference/settings-import-export/smooth-vector-preview/smooth-vector-preview.mdx)开关，默认基于 SVG 原始路径构建浏览器轻量 3D 预览，消除曲线与斜边的像素台阶感并大幅缩减前端 3D 网格体积；排障时可随时切回像素分段预览而不影响 2D 预览与导出的 3MF。
 '''
 translate = '''
-Added [Smooth Lightweight SVG Preview](../reference/settings-import-export/smooth-vector-preview/smooth-vector-preview.mdx) in Settings to extrude browser 3D preview geometry directly from SVG contours by default, with a live fallback toggle to pixel-segmented meshes that leaves 2D previews and exported 3MF files untouched.
+Added [Smooth Lightweight SVG Preview](../reference/settings-import-export/smooth-vector-preview/smooth-vector-preview.mdx) in Settings to extrude browser 3D preview geometry directly from SVG contours by default—eliminating pixel stair-stepping while keeping frontend 3D meshes much lighter—with a live fallback toggle to pixel-segmented meshes that leaves 2D previews and exported 3MF files untouched.
 '''
 
 [[block]]

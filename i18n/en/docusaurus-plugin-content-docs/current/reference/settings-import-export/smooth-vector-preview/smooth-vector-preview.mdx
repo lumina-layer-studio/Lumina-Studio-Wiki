@@ -6,7 +6,7 @@ sidebar_position: 5.5
 
 # Smooth Lightweight SVG Preview
 
-Under **Settings → Conversion & Quality**, **Smooth lightweight SVG preview** is enabled by default. When turned on, single-artwork previews in **Vector** mode extrude lightweight browser 3D geometry directly from parsed SVG contours, reducing pixel stair-stepping along curves and diagonals. Turn it off to use pixel-segmented preview meshes instead.
+Under **Settings → Conversion & Quality**, **Smooth lightweight SVG preview** is enabled by default. When turned on, single-artwork previews in **Vector** mode extrude browser 3D geometry directly from parsed SVG contours—eliminating pixel stair-stepping along curves and diagonals while skipping per-pixel mesh subdivision so frontend 3D GLBs stay much smaller and orbit/zoom smoothly. Turn it off to fall back to pixel-segmented preview meshes.
 
 <img
   src={require('./assets/01-smooth-vector-preview.webp').default}
