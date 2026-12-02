@@ -1,6 +1,6 @@
 [metadata]
 migration_layout = "preserved English structure; root blocks retain grouped or omitted source sections"
-reviewed_source = "931429c6e5747c10824fcd0c2495247b6f39ac244b69b22578e7f15b6f9c7898"
+reviewed_source = "c0c342774464c522b6119ca4609763c710cc76c4b9136c1f426295e3daee7790"
 
 [[block]]
 key = "931089c1f5857f15"
@@ -35,43 +35,68 @@ For the complete current FAQ, switch the site language to Simplified Chinese.
 '''
 
 [[block]]
-key = "81ec7e596421486c"
+key = "919c239373a8d849"
 type = "list"
 composite = true
 origin = '''
-{{81ec7e596421486c-ff5db9c78cd0de95}}
+{{919c239373a8d849-ff5db9c78cd0de95}}
 
-{{81ec7e596421486c-2191a219b246e652}}
+{{919c239373a8d849-2191a219b246e652}}
 
-{{81ec7e596421486c-fb66eb597e4f3f36}}
+{{919c239373a8d849-fb66eb597e4f3f36}}
 
-{{81ec7e596421486c-e7f7b79b70e9a126}}
+{{919c239373a8d849-e7f7b79b70e9a126}}
 
-{{81ec7e596421486c-b76bb369d2c049da}}
+{{919c239373a8d849-b76bb369d2c049da}}
 
-{{81ec7e596421486c-d223c653fd9600cf}}
+{{919c239373a8d849-d223c653fd9600cf}}
 
-{{81ec7e596421486c-158b7c64e4743847}}
+{{919c239373a8d849-158b7c64e4743847}}
 
-{{81ec7e596421486c-2adb28e9295f152e}}
+{{919c239373a8d849-2adb28e9295f152e}}
 
-{{81ec7e596421486c-a3b6a30716ac2819}}
+{{919c239373a8d849-45e1922be29b6445}}
+
+{{919c239373a8d849-636abe88aa6d56de}}
+
+{{919c239373a8d849-f9ebdfbb5243d2d9}}
 '''
 translate = '''
+{{919c239373a8d849-ff5db9c78cd0de95}}
+
+{{919c239373a8d849-2191a219b246e652}}
+
+{{919c239373a8d849-fb66eb597e4f3f36}}
+
+{{919c239373a8d849-e7f7b79b70e9a126}}
+
+{{919c239373a8d849-b76bb369d2c049da}}
+
+{{919c239373a8d849-d223c653fd9600cf}}
+
+{{919c239373a8d849-158b7c64e4743847}}
+
+{{919c239373a8d849-2adb28e9295f152e}}
+
+{{919c239373a8d849-45e1922be29b6445}}
+
+{{919c239373a8d849-636abe88aa6d56de}}
+
+{{919c239373a8d849-f9ebdfbb5243d2d9}}
 '''
 
 [[block]]
-key = "81ec7e596421486c-ff5db9c78cd0de95"
+key = "919c239373a8d849-ff5db9c78cd0de95"
 type = "listItem"
 composite = true
 origin = '''
-1. {{81ec7e596421486c-ff5db9c78cd0de95-4569053ec834b210}}
+1. {{919c239373a8d849-ff5db9c78cd0de95-4569053ec834b210}}
 '''
 translate = '''
 '''
 
 [[block]]
-key = "81ec7e596421486c-ff5db9c78cd0de95-4569053ec834b210"
+key = "919c239373a8d849-ff5db9c78cd0de95-4569053ec834b210"
 type = "paragraph"
 origin = '''
 **哪些打印机可以使用 Lumina Studio？**
@@ -81,17 +106,17 @@ translate = '''
 '''
 
 [[block]]
-key = "81ec7e596421486c-2191a219b246e652"
+key = "919c239373a8d849-2191a219b246e652"
 type = "listItem"
 composite = true
 origin = '''
-2. {{81ec7e596421486c-2191a219b246e652-ec6075c82b145ca5}}
+2. {{919c239373a8d849-2191a219b246e652-ec6075c82b145ca5}}
 '''
 translate = '''
 '''
 
 [[block]]
-key = "81ec7e596421486c-2191a219b246e652-ec6075c82b145ca5"
+key = "919c239373a8d849-2191a219b246e652-ec6075c82b145ca5"
 type = "paragraph"
 origin = '''
 **叠色版画和浮雕打印会产生很多废料吗？**
@@ -101,17 +126,17 @@ translate = '''
 '''
 
 [[block]]
-key = "81ec7e596421486c-fb66eb597e4f3f36"
+key = "919c239373a8d849-fb66eb597e4f3f36"
 type = "listItem"
 composite = true
 origin = '''
-3. {{81ec7e596421486c-fb66eb597e4f3f36-76529c3e945784ea}}
+3. {{919c239373a8d849-fb66eb597e4f3f36-76529c3e945784ea}}
 '''
 translate = '''
 '''
 
 [[block]]
-key = "81ec7e596421486c-fb66eb597e4f3f36-76529c3e945784ea"
+key = "919c239373a8d849-fb66eb597e4f3f36-76529c3e945784ea"
 type = "paragraph"
 origin = '''
 **Lumina 叠色方案的核心价值是什么？**
@@ -121,17 +146,17 @@ translate = '''
 '''
 
 [[block]]
-key = "81ec7e596421486c-e7f7b79b70e9a126"
+key = "919c239373a8d849-e7f7b79b70e9a126"
 type = "listItem"
 composite = true
 origin = '''
-4. {{81ec7e596421486c-e7f7b79b70e9a126-b775c2514c6537da}}
+4. {{919c239373a8d849-e7f7b79b70e9a126-b775c2514c6537da}}
 '''
 translate = '''
 '''
 
 [[block]]
-key = "81ec7e596421486c-e7f7b79b70e9a126-b775c2514c6537da"
+key = "919c239373a8d849-e7f7b79b70e9a126-b775c2514c6537da"
 type = "paragraph"
 origin = '''
 **项目是开源的吗？使用需要付费吗？**
@@ -141,17 +166,17 @@ translate = '''
 '''
 
 [[block]]
-key = "81ec7e596421486c-b76bb369d2c049da"
+key = "919c239373a8d849-b76bb369d2c049da"
 type = "listItem"
 composite = true
 origin = '''
-5. {{81ec7e596421486c-b76bb369d2c049da-e03b85340013f4d4}}
+5. {{919c239373a8d849-b76bb369d2c049da-e03b85340013f4d4}}
 '''
 translate = '''
 '''
 
 [[block]]
-key = "81ec7e596421486c-b76bb369d2c049da-e03b85340013f4d4"
+key = "919c239373a8d849-b76bb369d2c049da-e03b85340013f4d4"
 type = "paragraph"
 origin = '''
 **Lumina 1.x 和 2.x 有什么区别？**
@@ -161,18 +186,18 @@ translate = '''
 '''
 
 [[block]]
-key = "81ec7e596421486c-d223c653fd9600cf"
+key = "919c239373a8d849-d223c653fd9600cf"
 type = "listItem"
 composite = true
 origin = '''
-6. {{81ec7e596421486c-d223c653fd9600cf-23e2ffc38a7a32a1}}
-   {{81ec7e596421486c-d223c653fd9600cf-8cf650c8cb46bf7a}}
+6. {{919c239373a8d849-d223c653fd9600cf-23e2ffc38a7a32a1}}
+   {{919c239373a8d849-d223c653fd9600cf-8cf650c8cb46bf7a}}
 '''
 translate = '''
 '''
 
 [[block]]
-key = "81ec7e596421486c-d223c653fd9600cf-23e2ffc38a7a32a1"
+key = "919c239373a8d849-d223c653fd9600cf-23e2ffc38a7a32a1"
 type = "paragraph"
 origin = '''
 **高保真、像素艺术、矢量（SVG）三种模式有什么区别？**
@@ -181,29 +206,30 @@ translate = '''
 '''
 
 [[block]]
-key = "81ec7e596421486c-d223c653fd9600cf-8cf650c8cb46bf7a"
+key = "919c239373a8d849-d223c653fd9600cf-8cf650c8cb46bf7a"
 type = "list"
 composite = true
 origin = '''
-{{81ec7e596421486c-d223c653fd9600cf-8cf650c8cb46bf7a-54f90e9cbd5033ca}}
-{{81ec7e596421486c-d223c653fd9600cf-8cf650c8cb46bf7a-ccf8e3f8633c3116}}
-{{81ec7e596421486c-d223c653fd9600cf-8cf650c8cb46bf7a-427acfba31f5b7cb}}
+{{919c239373a8d849-d223c653fd9600cf-8cf650c8cb46bf7a-54f90e9cbd5033ca}}
+{{919c239373a8d849-d223c653fd9600cf-8cf650c8cb46bf7a-ccf8e3f8633c3116}}
+{{919c239373a8d849-d223c653fd9600cf-8cf650c8cb46bf7a-427acfba31f5b7cb}}
 '''
 translate = '''
 '''
 
 [[block]]
-key = "81ec7e596421486c-d223c653fd9600cf-8cf650c8cb46bf7a-54f90e9cbd5033ca"
+key = "919c239373a8d849-d223c653fd9600cf-8cf650c8cb46bf7a-54f90e9cbd5033ca"
 type = "listItem"
 composite = true
 origin = '''
-- {{81ec7e596421486c-d223c653fd9600cf-8cf650c8cb46bf7a-54f90e9cbd5033ca-a8a8d1ee7ae22be4}}
+- {{919c239373a8d849-d223c653fd9600cf-8cf650c8cb46bf7a-54f90e9cbd5033ca-a8a8d1ee7ae22be4}}
 '''
 translate = '''
+- {{919c239373a8d849-d223c653fd9600cf-8cf650c8cb46bf7a-54f90e9cbd5033ca-a8a8d1ee7ae22be4}}
 '''
 
 [[block]]
-key = "81ec7e596421486c-d223c653fd9600cf-8cf650c8cb46bf7a-54f90e9cbd5033ca-a8a8d1ee7ae22be4"
+key = "919c239373a8d849-d223c653fd9600cf-8cf650c8cb46bf7a-54f90e9cbd5033ca-a8a8d1ee7ae22be4"
 type = "paragraph"
 origin = '''
 **高保真模式**：按精细网格还原位图细节并生成水密无缝模型，通用性最强，适合照片、插画与渐变图；原图若有压缩噪点或杂边也会一并体现，建议用清晰原图输入。
@@ -212,17 +238,18 @@ translate = '''
 '''
 
 [[block]]
-key = "81ec7e596421486c-d223c653fd9600cf-8cf650c8cb46bf7a-ccf8e3f8633c3116"
+key = "919c239373a8d849-d223c653fd9600cf-8cf650c8cb46bf7a-ccf8e3f8633c3116"
 type = "listItem"
 composite = true
 origin = '''
-- {{81ec7e596421486c-d223c653fd9600cf-8cf650c8cb46bf7a-ccf8e3f8633c3116-ab965f484754ab74}}
+- {{919c239373a8d849-d223c653fd9600cf-8cf650c8cb46bf7a-ccf8e3f8633c3116-ab965f484754ab74}}
 '''
 translate = '''
+- {{919c239373a8d849-d223c653fd9600cf-8cf650c8cb46bf7a-ccf8e3f8633c3116-ab965f484754ab74}}
 '''
 
 [[block]]
-key = "81ec7e596421486c-d223c653fd9600cf-8cf650c8cb46bf7a-ccf8e3f8633c3116-ab965f484754ab74"
+key = "919c239373a8d849-d223c653fd9600cf-8cf650c8cb46bf7a-ccf8e3f8633c3116-ab965f484754ab74"
 type = "paragraph"
 origin = '''
 **像素艺术模式**：按喷嘴线宽对齐像素格并保留硬朗边缘，专为像素画设计。
@@ -231,17 +258,18 @@ translate = '''
 '''
 
 [[block]]
-key = "81ec7e596421486c-d223c653fd9600cf-8cf650c8cb46bf7a-427acfba31f5b7cb"
+key = "919c239373a8d849-d223c653fd9600cf-8cf650c8cb46bf7a-427acfba31f5b7cb"
 type = "listItem"
 composite = true
 origin = '''
-- {{81ec7e596421486c-d223c653fd9600cf-8cf650c8cb46bf7a-427acfba31f5b7cb-89f724e3d43ceabc}}
+- {{919c239373a8d849-d223c653fd9600cf-8cf650c8cb46bf7a-427acfba31f5b7cb-89f724e3d43ceabc}}
 '''
 translate = '''
+- {{919c239373a8d849-d223c653fd9600cf-8cf650c8cb46bf7a-427acfba31f5b7cb-89f724e3d43ceabc}}
 '''
 
 [[block]]
-key = "81ec7e596421486c-d223c653fd9600cf-8cf650c8cb46bf7a-427acfba31f5b7cb-89f724e3d43ceabc"
+key = "919c239373a8d849-d223c653fd9600cf-8cf650c8cb46bf7a-427acfba31f5b7cb-89f724e3d43ceabc"
 type = "paragraph"
 origin = '''
 **矢量模式（SVG）**：直接解析 SVG 矢量路径建模，边缘最干净锐利，适合提前整理好路径的 Logo、徽章与扁平图形。
@@ -250,17 +278,17 @@ translate = '''
 '''
 
 [[block]]
-key = "81ec7e596421486c-158b7c64e4743847"
+key = "919c239373a8d849-158b7c64e4743847"
 type = "listItem"
 composite = true
 origin = '''
-7. {{81ec7e596421486c-158b7c64e4743847-043fd81fa64272ed}}
+7. {{919c239373a8d849-158b7c64e4743847-043fd81fa64272ed}}
 '''
 translate = '''
 '''
 
 [[block]]
-key = "81ec7e596421486c-158b7c64e4743847-043fd81fa64272ed"
+key = "919c239373a8d849-158b7c64e4743847-043fd81fa64272ed"
 type = "paragraph"
 origin = '''
 **用 Lumina 生成的模型和打印品可以商用盈利吗？**
@@ -270,17 +298,17 @@ translate = '''
 '''
 
 [[block]]
-key = "81ec7e596421486c-2adb28e9295f152e"
+key = "919c239373a8d849-2adb28e9295f152e"
 type = "listItem"
 composite = true
 origin = '''
-8. {{81ec7e596421486c-2adb28e9295f152e-1cae57f5ab24b416}}
+8. {{919c239373a8d849-2adb28e9295f152e-1cae57f5ab24b416}}
 '''
 translate = '''
 '''
 
 [[block]]
-key = "81ec7e596421486c-2adb28e9295f152e-1cae57f5ab24b416"
+key = "919c239373a8d849-2adb28e9295f152e-1cae57f5ab24b416"
 type = "paragraph"
 origin = '''
 **校准色卡数据（`.npy`）和耗材档案可以自己制作吗？**
@@ -290,22 +318,71 @@ translate = '''
 '''
 
 [[block]]
-key = "81ec7e596421486c-a3b6a30716ac2819"
+key = "919c239373a8d849-45e1922be29b6445"
 type = "listItem"
 composite = true
 origin = '''
-9. {{81ec7e596421486c-a3b6a30716ac2819-3af1312e9224ac8b}}
+9. {{919c239373a8d849-45e1922be29b6445-3066523dafb2e950}}
 '''
 translate = '''
 '''
 
 [[block]]
-key = "81ec7e596421486c-a3b6a30716ac2819-3af1312e9224ac8b"
+key = "919c239373a8d849-45e1922be29b6445-3066523dafb2e950"
 type = "paragraph"
 origin = '''
 **有推荐的耗材品牌或材质吗？**
-   Lumina 不捆绑销售任何耗材，也不要求厂商定制专用线材。我们仅为提供样品支持的品牌制作实拍精校预设；部分视频推广链接产生的少量佣金公开用于社区抽奖与项目开发。
+   Lumina 不捆绑销售任何耗材，也不要求厂商定制专用线材。我仅为提供样品支持的品牌制作实拍精校预设；部分视频推广链接产生的少量佣金公开用于社区抽奖与项目开发。
    日常打印推荐使用 **PLA** 或 **PETG**，优先挑选具有一定透光率（TD 值适中或偏高）的常规耗材，避免使用遮盖力过强的哑光或高填充不透光耗材。使用 PETG 时注意烘干防潮以减少拉丝起球；使用 PLA 时注意打印仓散热，避免高温软化堵头。
 '''
 translate = '''
+**Are there recommended filament brands or materials?**
+   Lumina does not bundle or sell any filament, nor does it require vendor-specific spools. I only build calibrated presets for brands that supply test samples; any small affiliate commissions from video links go publicly toward community giveaways and project development.
+   For everyday prints, use **PLA** or **PETG** with moderate-to-high translucency (TD), and avoid heavily filled or matte opaque filaments that block light too aggressively. Dry PETG before printing to reduce stringing, and keep adequate cooling when printing PLA to avoid heat creep and clogs.
+'''
+
+[[block]]
+key = "919c239373a8d849-636abe88aa6d56de"
+type = "listItem"
+composite = true
+origin = '''
+10. {{919c239373a8d849-636abe88aa6d56de-c6535ad71376fe65}}
+'''
+translate = '''
+10. {{919c239373a8d849-636abe88aa6d56de-c6535ad71376fe65}}
+'''
+
+[[block]]
+key = "919c239373a8d849-636abe88aa6d56de-c6535ad71376fe65"
+type = "paragraph"
+origin = '''
+**耗材库里找不到刚更新的耗材怎么办？**
+    云端耗材目录、本地同步缓存和用户自己创建的个人耗材是分开管理的。先确认当前选中的色彩数据来源是“耗材档案”还是“经典 LUT”（两者的列表互不通用），再检查网络连接并在耗材库中执行一次手动刷新同步；若是本地刚校准导入的个人耗材，核对是否已保存并处于启用状态。
+'''
+translate = '''
+**What if I cannot find a newly added filament in the library?**
+    The cloud filament catalog, local sync cache, and personal calibrated profiles are managed separately. Confirm whether your active color source is set to **Material Profiles** or **Classic LUT** (their lists are independent), check your network connection, and run a manual refresh in the Material Library. For newly imported personal profiles, verify the entry is saved and enabled.
+'''
+
+[[block]]
+key = "919c239373a8d849-f9ebdfbb5243d2d9"
+type = "listItem"
+composite = true
+origin = '''
+11. {{919c239373a8d849-f9ebdfbb5243d2d9-382fbcd8c38e97f1}}
+'''
+translate = '''
+11. {{919c239373a8d849-f9ebdfbb5243d2d9-382fbcd8c38e97f1}}
+'''
+
+[[block]]
+key = "919c239373a8d849-f9ebdfbb5243d2d9-382fbcd8c38e97f1"
+type = "paragraph"
+origin = '''
+**能不能从我手头已有的几卷耗材里，自动挑出最适合当前图片的组合？**
+    在当前公开发布的版本中，可以通过“耗材档案”与“配方查询”对比手头耗材的实际叠色色域，再按主色系挑选搭配；从用户自选耗材池中自动反选最优组合的功能目前仍在独立开发验证中，完成后会随后续版本一并上线。
+'''
+translate = '''
+**Can Lumina automatically pick the best filament combination for an image from the spools I already own?**
+    In current public builds, you can inspect the achievable gamut of your spools through **Material Profiles** and **Recipe Query** and choose a matching palette manually. Automatic subset selection from a user-defined spool pool is currently in standalone R&D and will ship in a future release.
 '''

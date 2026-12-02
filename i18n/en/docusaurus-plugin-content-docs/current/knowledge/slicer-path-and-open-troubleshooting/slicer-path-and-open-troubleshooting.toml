@@ -1,6 +1,6 @@
 [metadata]
 migration_layout = "preserved English structure; root blocks retain grouped or omitted source sections"
-reviewed_source = "81bfdd10244142b389afe0541742398827a4fc520d5ca6cde7b0e47435981767"
+reviewed_source = "7d41e8cf1d43a4733f02baabf486d74eeefce312a6bbdfc15a161a323b27210a"
 
 [[block]]
 key = "9fa2aa0f24217234"
@@ -1633,6 +1633,161 @@ origin = '''
 '''
 translate = '''
 No—generated files live in temporary session storage and expire automatically over time. Run Generate again and save the `.3mf` to a local folder.
+'''
+
+[[block]]
+key = "0fce590f1c0473d5"
+type = "heading"
+origin = '''
+### 预览正常，但点击导出 3MF 报错，如何区分是依赖问题还是当前模型问题？
+'''
+translate = '''
+### Preview succeeds, but 3MF export fails. How do I tell a dependency issue from a model issue?
+'''
+
+[[block]]
+key = "f883000c8ad10733"
+type = "paragraph"
+origin = '''
+用一张简单的小尺寸纯色 PNG，在相同的目标切片软件与默认参数下尝试导出一次：
+'''
+translate = '''
+Try exporting a small, solid-color PNG using the same target slicer and default parameters:
+'''
+
+[[block]]
+key = "ad68177dc5eb982e"
+type = "list"
+composite = true
+origin = '''
+{{ad68177dc5eb982e-7dc22fce09acab98}}
+{{ad68177dc5eb982e-c5a78162b142399e}}
+'''
+translate = '''
+{{ad68177dc5eb982e-7dc22fce09acab98}}
+{{ad68177dc5eb982e-c5a78162b142399e}}
+'''
+
+[[block]]
+key = "ad68177dc5eb982e-7dc22fce09acab98"
+type = "listItem"
+composite = true
+origin = '''
+- {{ad68177dc5eb982e-7dc22fce09acab98-6103099b59c26ab4}}
+'''
+translate = '''
+- {{ad68177dc5eb982e-7dc22fce09acab98-6103099b59c26ab4}}
+'''
+
+[[block]]
+key = "ad68177dc5eb982e-7dc22fce09acab98-6103099b59c26ab4"
+type = "paragraph"
+origin = '''
+若最简小样同样报原生模块或元数据写入错误，说明是运行环境或打包依赖问题：桌面版请核对是否安装了与本机芯片架构一致的成品包（如 Apple Silicon 与 Windows x64），源码运行请核对 `fatcat-metadata` 与 `neroued-3mf` 是否已安装到当前虚拟环境；
+'''
+translate = '''
+If the minimal sample also raises a native-module or metadata write error, the issue is in your runtime environment: on desktop builds, verify the package matches your CPU architecture (Apple Silicon vs. Windows x64); when running from source, verify `fatcat-metadata` and `neroued-3mf` are installed in the active virtual environment.
+'''
+
+[[block]]
+key = "ad68177dc5eb982e-c5a78162b142399e"
+type = "listItem"
+composite = true
+origin = '''
+- {{ad68177dc5eb982e-c5a78162b142399e-d7fe22d5bedbf633}}
+'''
+translate = '''
+- {{ad68177dc5eb982e-c5a78162b142399e-d7fe22d5bedbf633}}
+'''
+
+[[block]]
+key = "ad68177dc5eb982e-c5a78162b142399e-d7fe22d5bedbf633"
+type = "paragraph"
+origin = '''
+若最简小样能够正常导出，说明问题出在原模型的参数组合、自定义模板或耗材映射，优先结合报错详情逐项还原排查。
+'''
+translate = '''
+If the minimal sample exports cleanly, the issue lies in the original model's parameters, custom template, or filament slot mapping—use the error details to narrow down each option.
+'''
+
+[[block]]
+key = "04c87d45cd4901fe"
+type = "heading"
+origin = '''
+### 3MF 导入切片软件后，层高或透明区域层厚和 Lumina 设置不一致怎么查？
+'''
+translate = '''
+### Why do layer height or transparent-area layer thicknesses differ in the slicer from what I set in Lumina?
+'''
+
+[[block]]
+key = "8d1e8ed436287203"
+type = "paragraph"
+origin = '''
+先确认是通过切片软件菜单栏的“文件 → 打开项目”载入（而非仅导入纯几何体），否则工艺参数不会被读入；随后核对切片软件里是否手动切换了另一份打印机或工艺预设覆盖了层高，并在切片预览里逐层核对显色层与透明区域的实际层厚。
+'''
+translate = '''
+Confirm you opened the file via **File → Open Project** (not geometry-only import) so process parameters are loaded. Next, check whether a different printer or process preset was switched manually inside the slicer and inspect color and transparent layers in slice preview.
+'''
+
+[[block]]
+key = "b8378c721baf1548"
+type = "heading"
+origin = '''
+### 本地切片软件能正常打开 3MF，但上传 MakerWorld 报错怎么办？
+'''
+translate = '''
+### The 3MF opens fine in my local slicer, so why does MakerWorld reject the upload?
+'''
+
+[[block]]
+key = "765bd0a37cd376a3"
+type = "paragraph"
+origin = '''
+MakerWorld 在解析上传配置时会额外校验盘面俯视图、拾取预览图以及单模型摆放元数据。请更新至包含 3MF 元数据补齐的版本（`2.0.1-nightly.20261202152232` 及后续版本），按目标机型重新导出 `.3mf`，在本地切片软件以完整项目核验无误后直接上传原始文件，不要手动解压重打包。
+'''
+translate = '''
+MakerWorld runs stricter validation on top-down plate thumbnails, pick images, and single-assembly placement metadata. Update to a build that includes the 3MF metadata alignment (`2.0.1-nightly.20261202152232` or newer), re-export the `.3mf` for your target printer, confirm it opens cleanly as a full project locally, and upload that original file directly without repacking it.
+'''
+
+[[block]]
+key = "d81fdb6b10ba41ce"
+type = "heading"
+origin = '''
+### 怎么在 Lumina 里导出 Bambu Lab P3C 的可切片 3MF 工程？
+'''
+translate = '''
+### How do I export a sliceable 3MF project for the Bambu Lab P3C?
+'''
+
+[[block]]
+key = "7612fe3b6881a6c9"
+type = "paragraph"
+origin = '''
+更新至 `2.0.1-nightly.20261202152232` 及后续版本（源码运行请拉取最新主线并升级 `fatcat-metadata>=0.1.12`），在“设置”中将切片软件选为 **BambuStudio**、机型选为 **Bambu Lab P3C**，并按实际安装选择 `0.2 / 0.4 / 0.6 / 0.8 mm` 喷嘴。导出时会按 Bambu Studio 原厂规则校验最多 7 把物理热端槽位，生成的 3MF 可直接作为项目导入切片。
+'''
+translate = '''
+Update to `2.0.1-nightly.20261202152232` or newer (from source, pull the latest `main` and upgrade to `fatcat-metadata>=0.1.12`). In **Settings**, choose **BambuStudio**, select **Bambu Lab P3C**, and pick your installed nozzle (`0.2 / 0.4 / 0.6 / 0.8 mm`). Export validates up to 7 physical hotend slots under Bambu Studio rules so the generated 3MF opens directly as a ready project.
+'''
+
+[[block]]
+key = "0f0f414ee47f75b5"
+type = "heading"
+origin = '''
+### 使用 OrcaSlicer 自定义多色 3MF 模板时列表为空或切片报参数不匹配怎么办？
+'''
+translate = '''
+### My OrcaSlicer custom multi-color 3MF template list is empty or fails to slice with mismatched settings. What should I check?
+'''
+
+[[block]]
+key = "030e6dd634fa551a"
+type = "paragraph"
+origin = '''
+先区分两个概念：Lumina 里上传或内置的“3MF 模板”与 OrcaSlicer 本地软件里的“用户预设”是两套配置。如果你使用 OrcaSlicer `2.5.1`–`2.5.3` 导出的自定义多色 3MF 模板，在旧版中可能因空兼容机型列表或 PETG 预设修改项被覆盖而报错；更新到 `2.0.1-nightly.20261202152232` 及后续版本后重新导出即可保留所选耗材槽位、PETG 预设修改项与兼容列表。
+'''
+translate = '''
+Keep two things separate: 3MF templates bundled or uploaded inside Lumina are distinct from local user presets stored inside OrcaSlicer. Older builds could fail on custom multi-color 3MF templates exported from OrcaSlicer `2.5.1`–`2.5.3` when the printer compatibility list was empty or PETG overrides were stripped. Update to `2.0.1-nightly.20261202152232` or newer and re-export to preserve selected filament slots, PETG preset overrides, and compatibility lists.
 '''
 
 [[block]]

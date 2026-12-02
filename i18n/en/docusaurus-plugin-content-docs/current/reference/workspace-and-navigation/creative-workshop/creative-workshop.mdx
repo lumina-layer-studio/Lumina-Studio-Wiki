@@ -44,6 +44,20 @@ Some modules run local compute tasks on your machine. When you open one for the 
 - **Multi-mirror downloads:** Automatically selects fast verified mirrors (including regional PyPI and official checksum-verified mirrors), falls back across alternate endpoints if a connection stalls, and preserves completed installation stages;
 - **Automatic task cleanup:** Retained source copies and intermediate task artifacts are purged automatically 14 days after completion, or anytime manually from **Storage**.
 
+## Troubleshooting
+
+### Why does a local `.lumina-workshop` package fail to load or return 403?
+
+Verify you are importing it from **Creative Workshop → Developer** in the **desktop app** (the web version runs in a stricter sandbox that only allows bundled and signed official frontend-only modules, not community packages or local Python backends). After installing or upgrading a module, accept any newly requested permissions in the confirmation dialog; if 403 or validation errors persist, check the package's declared capabilities and version compatibility.
+
+### A module stays stuck on "Preparing", fails to download, or its backend will not start. What should I check?
+
+Modules with a managed local backend prepare in four stages: **Python runtime → Python packages → model weights → local process startup**. Expand the module's preparation progress to see which stage stopped:
+
+- Completed stages remain cached, so retry directly at the failed stage without redownloading everything.
+- If a single mirror stalls due to network conditions, wait for automatic fallback to a secondary mirror and retry.
+- If disk space is low or an environment is corrupted, open **Storage** to remove stale task caches or rebuild that module's environment.
+
 ## Related pages
 
 - [Navigation, Language, Theme, and Connection Status](../navigation-and-status/navigation-and-status.mdx)

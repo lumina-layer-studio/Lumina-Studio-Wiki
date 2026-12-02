@@ -38,7 +38,7 @@ If the browser shows an error page, a blank screen, or never renders the Lumina 
 3. Test the same URL from another network (such as a mobile hotspot) or a second device at the same time.
 4. Note the time, region, and connection type.
 
-When only a single device fails, check browser extensions, VPN/proxy rules, or local firewall settings on that machine; when multiple devices and networks fail simultaneously, retry shortly or report a service outage.
+If only one device fails to load, inspect browser extensions, system proxies, or local network settings on that machine; if multiple devices on different networks fail at the same time, it is usually a temporary server or routing issue—retry later or submit a bug report.
 
 ### Step 2: Check the backend status in the top bar
 
@@ -165,3 +165,28 @@ Preview and generation outputs live inside a temporary session; refreshing the t
 ### Do I have to attach my private artwork when reporting a bug?
 
 Not at all. Recreate the issue with a simple geometric PNG or SVG that shares the same file format and settings, attach that safe reproduction file, and note any differences from your original piece.
+
+### How should I read and report structured error details (such as `native_material_selection_required`)?
+
+Newer builds display a readable cause, error code, and suggested next step whenever export, filament checks, or background jobs fail instead of a generic server error:
+
+- `native_material_selection_required`: verify valid filaments are selected for the active export path.
+- `template_material_mapping`: verify the chosen printer template and filament slot mapping are complete.
+
+When reporting an issue, copy or screenshot the full error code, exact steps, and software version (remove any personal paths or account credentials first).
+
+### Windows desktop startup reports a port 8000 conflict or backend timeout. How do I resolve it?
+
+Close any duplicate Lumina Studio windows first. If another local service is listening on `0.0.0.0:8000`, update to a desktop build with automatic loopback fallback (`2.0.1-nightly.20261202152232` or newer): Lumina detects that port `8000` is occupied and automatically falls back to a free port such as `127.0.0.1:8001` without forcing you to stop your existing service.
+
+### After updating on macOS, startup hangs on a Keychain password prompt. How do I fix it?
+
+Older builds probed macOS Keychain synchronously before showing the main window, which could trigger a blocking `SecurityAgent` prompt when the app signature changed after an update. Updating to `2.0.1-nightly.20261202152232` or newer skips unnecessary Keychain probes during startup—you do not need to delete existing login Keychain entries.
+
+### When running from source on macOS, the frontend opens but `localhost` cannot reach the backend. Why?
+
+On macOS, `localhost` can resolve to IPv6 `::1` while the local backend binds to IPv4 `127.0.0.1`. Check the actual bind address printed in your terminal, open the backend via `127.0.0.1`, and make sure any local proxy tool bypasses loopback addresses.
+
+### Running from GitHub source reports missing Python packages. How do I launch with `uv`?
+
+The main branch now supports managing the Python environment with `uv`. After pulling the latest code, sync Python dependencies with `uv` at the repository root, install frontend dependencies with `pnpm` inside `frontend`, and verify your launch script invokes the Python interpreter from that same virtual environment rather than a global system Python.
