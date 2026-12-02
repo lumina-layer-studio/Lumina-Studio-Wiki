@@ -1,5 +1,5 @@
 [metadata]
-reviewed_source = "8a6eae4052d5db2c13deb3c815ca6f74e1f5b4c749de8deda862805e204ce949"
+reviewed_source = "cc6af19a17f9888a70d98e37864c42f10233569ed3261fb57426ff5579f1a4de"
 
 [[block]]
 key = "4938421e702150b9"
@@ -345,6 +345,134 @@ origin = '''
 '''
 translate = '''
 **Automatic task cleanup:** Retained source copies and intermediate task artifacts are purged automatically 14 days after completion, or anytime manually from **Storage**.
+'''
+
+[[block]]
+key = "a37fc4f850b65dfb"
+type = "heading"
+origin = '''
+## 常见问题与排障
+'''
+translate = '''
+## Troubleshooting
+'''
+
+[[block]]
+key = "c928032c0b89916c"
+type = "heading"
+origin = '''
+### 本地 `.lumina-workshop` 模块包导入后无法加载或提示 403 怎么办？
+'''
+translate = '''
+### Why does a local `.lumina-workshop` package fail to load or return 403?
+'''
+
+[[block]]
+key = "58a7de3bec2ab734"
+type = "paragraph"
+origin = '''
+请先确认是在**桌面版**的“创意工坊 → 开发者”视图中导入（网页版受沙箱限制，仅支持预装与签名目录中的官方纯前端模块，不运行社区包或本机 Python 后端模块）。安装或升级版本时，若模块声明了新的敏感权限，必须在权限确认弹窗中同意后才会生效；如仍报 403 或校验失败，请核对模块包声明的能力列表及与当前 Lumina 版本的兼容性。
+'''
+translate = '''
+Verify you are importing it from **Creative Workshop → Developer** in the **desktop app** (the web version runs in a stricter sandbox that only allows bundled and signed official frontend-only modules, not community packages or local Python backends). After installing or upgrading a module, accept any newly requested permissions in the confirmation dialog; if 403 or validation errors persist, check the package's declared capabilities and version compatibility.
+'''
+
+[[block]]
+key = "4ad0954f0316bc89"
+type = "heading"
+origin = '''
+### 模块一直停在“准备中”、下载失败或后端起不来怎么排查？
+'''
+translate = '''
+### A module stays stuck on "Preparing", fails to download, or its backend will not start. What should I check?
+'''
+
+[[block]]
+key = "e5a97df4b5a71b42"
+type = "paragraph"
+origin = '''
+带本机计算的工坊模块启动分为四个阶段：**准备 Python 解释器 → 安装依赖包 → 下载模型文件 → 启动本地计算进程**。点击展开当前模块的准备进度详情，直接看清卡在哪一阶段：
+'''
+translate = '''
+Modules with a managed local backend prepare in four stages: **Python runtime → Python packages → model weights → local process startup**. Expand the module's preparation progress to see which stage stopped:
+'''
+
+[[block]]
+key = "8231265ba3de0226"
+type = "list"
+composite = true
+origin = '''
+{{8231265ba3de0226-4571c63458ab0015}}
+{{8231265ba3de0226-524f5779476baca9}}
+{{8231265ba3de0226-3ccbb65f8558fdba}}
+'''
+translate = '''
+{{8231265ba3de0226-4571c63458ab0015}}
+{{8231265ba3de0226-524f5779476baca9}}
+{{8231265ba3de0226-3ccbb65f8558fdba}}
+'''
+
+[[block]]
+key = "8231265ba3de0226-4571c63458ab0015"
+type = "listItem"
+composite = true
+origin = '''
+- {{8231265ba3de0226-4571c63458ab0015-ab7280800a2226ca}}
+'''
+translate = '''
+- {{8231265ba3de0226-4571c63458ab0015-ab7280800a2226ca}}
+'''
+
+[[block]]
+key = "8231265ba3de0226-4571c63458ab0015-ab7280800a2226ca"
+type = "paragraph"
+origin = '''
+已完成的阶段会自动保留缓存，在当前阶段点击重试即可，无需整套重下；
+'''
+translate = '''
+Completed stages remain cached, so retry directly at the failed stage without redownloading everything.
+'''
+
+[[block]]
+key = "8231265ba3de0226-524f5779476baca9"
+type = "listItem"
+composite = true
+origin = '''
+- {{8231265ba3de0226-524f5779476baca9-971a344b8643f08e}}
+'''
+translate = '''
+- {{8231265ba3de0226-524f5779476baca9-971a344b8643f08e}}
+'''
+
+[[block]]
+key = "8231265ba3de0226-524f5779476baca9-971a344b8643f08e"
+type = "paragraph"
+origin = '''
+如单一下载源受网络影响失败，可等待自动切换备用高速源后重试；
+'''
+translate = '''
+If a single mirror stalls due to network conditions, wait for automatic fallback to a secondary mirror and retry.
+'''
+
+[[block]]
+key = "8231265ba3de0226-3ccbb65f8558fdba"
+type = "listItem"
+composite = true
+origin = '''
+- {{8231265ba3de0226-3ccbb65f8558fdba-aa06c200100d6937}}
+'''
+translate = '''
+- {{8231265ba3de0226-3ccbb65f8558fdba-aa06c200100d6937}}
+'''
+
+[[block]]
+key = "8231265ba3de0226-3ccbb65f8558fdba-aa06c200100d6937"
+type = "paragraph"
+origin = '''
+如提示磁盘空间不足或环境损坏，可前往“存储”视图清理不再使用的旧任务缓存或重建对应环境。
+'''
+translate = '''
+If disk space is low or an environment is corrupted, open **Storage** to remove stale task caches or rebuild that module's environment.
 '''
 
 [[block]]

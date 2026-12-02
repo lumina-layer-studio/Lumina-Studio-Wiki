@@ -198,6 +198,39 @@ On a slow cold start, the slicer may finish initializing before picking up the f
 
 No—generated files live in temporary session storage and expire automatically over time. Run Generate again and save the `.3mf` to a local folder.
 
+### Preview succeeds, but 3MF export fails. How do I tell a dependency issue from a model issue?
+
+Try exporting a small, solid-color PNG using the same target slicer and default parameters:
+
+- If the minimal sample also raises a native-module or metadata write error, the issue is in your runtime environment: on desktop builds, verify the package matches your CPU architecture (Apple Silicon vs. Windows x64); when running from source, verify `fatcat-metadata` and `neroued-3mf` are installed in the active virtual environment.
+- If the minimal sample exports cleanly, the issue lies in the original model's parameters, custom template, or filament slot mapping—use the error details to narrow down each option.
+
+### Why do layer height or transparent-area layer thicknesses differ in the slicer from what I set in Lumina?
+
+Confirm you opened the file via **File → Open Project** (not geometry-only import) so process parameters are loaded. Next, check whether a different printer or process preset was switched manually inside the slicer and inspect color and transparent layers in slice preview.
+
+### The 3MF opens fine in my local slicer, so why does MakerWorld reject the upload?
+
+MakerWorld runs stricter validation on top-down plate thumbnails, pick images, and single-assembly placement metadata. Update to a build that includes the 3MF metadata alignment (`2.0.1-nightly.20261202152232` or newer), re-export the `.3mf` for your target printer, confirm it opens cleanly as a full project locally, and upload that original file directly without repacking it.
+
+### How do I export a sliceable 3MF project for the Bambu Lab P3C?
+
+Update to `2.0.1-nightly.20261202152232` or newer (from source, pull the latest `main` and upgrade to `fatcat-metadata>=0.1.12`). Under **Settings → Printer & Slicer**, choose **BambuStudio**, select **Bambu Lab P3C**, and pick the available `0.2 mm` or `0.4 mm` nozzle option. Export writes metadata for up to 7 physical hotend slots under Bambu Studio rules so the generated 3MF opens directly as a ready project.
+
+<img
+  src={require('./assets/p3c-printer-selector-en.webp').default}
+  alt="Select BambuStudio, Bambu Lab P3C, and nozzle size in Settings"
+/>
+
+### My OrcaSlicer custom multi-color 3MF template list is empty or fails to slice with mismatched settings. What should I check?
+
+Keep two things separate: 3MF templates bundled or uploaded inside Lumina are distinct from local user presets stored inside OrcaSlicer. Under **Settings → Printer & Slicer**, you can switch between **Use built-in settings** and **Choose 3MF file** at any time. Older builds could fail on custom multi-color 3MF templates exported from OrcaSlicer `2.5.1`–`2.5.3` when the printer compatibility list was empty or PETG overrides were stripped. Update to `2.0.1-nightly.20261202152232` or newer and re-export to preserve selected filament slots, PETG preset overrides, and compatibility lists.
+
+<img
+  src={require('./assets/3mf-project-template-en.webp').default}
+  alt="Switch between built-in settings and a custom 3MF project template in Printer & Slicer settings"
+/>
+
 ### Double-clicking a `.3mf` opens the wrong program on my computer. Why?
 
 File double-click behavior is controlled by your operating system's default file associations rather than Lumina. Either launch your target slicer first and use **File → Open Project**, or change the default app for `.3mf` files in Finder or Windows Settings.

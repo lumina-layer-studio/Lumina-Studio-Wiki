@@ -144,3 +144,19 @@ Verify the thumbnail and 2D Preview in Lumina first, then check **Structure Mode
 ### What if no thumbnail appears at all after uploading?
 
 Test with a small, standard JPG or PNG first. If that also fails to load, follow [The Page Will Not Open, Keeps Spinning, or Generation Fails](pathname:///en/docs/knowledge/web-generation-troubleshooting/) to troubleshoot network connectivity, file integrity, and service status.
+
+### Phone HEIC photos fail to import, or saving reports that RGBA cannot be written as JPEG. How do I fix it?
+
+JPEG only supports three-channel RGB images without transparency and cannot store four-channel RGBA data. Phone-exported HEIC / HEIF files with incomplete encoding—or files whose extension was manually renamed—can also fail decoding. Try the following:
+
+1. To preserve transparency, export as a standard PNG instead of JPG / JPEG.
+2. If you need JPG / JPEG, flatten the image onto a solid background and convert it to RGB before exporting.
+3. Do not rename `.heic` or `.webp` files to `.png` directly—re-save them properly through an image viewer or editor before uploading.
+
+### Why does a transparent PNG show a background fill in preview, or turn blank in transparent areas after export?
+
+First verify the source PNG contains a real alpha channel rather than a painted checkerboard pattern, then test with a small transparent PNG across three stages:
+
+1. Check the source thumbnail and transparency options on the left to confirm background fill is not enabled by mistake.
+2. Check the 2D conversion preview to verify transparent boundaries match your source.
+3. Export the 3MF and inspect it layer by layer in your slicer to check base and color-layer thickness in transparent regions. If discrepancies only appear inside the slicer, see [Slicer Not Detected or 3MF Will Not Open](pathname:///en/docs/knowledge/slicer-path-and-open-troubleshooting/).

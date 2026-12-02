@@ -120,6 +120,14 @@ Keep the launcher online and wait a moment for verification to finish. If it rem
 
 Click **Check for updates** to refresh the release list. If the launcher reports that activation was saved but the version list could not refresh, simply retry later—you do not need to activate again.
 
+### Activation succeeded, so why is a specific Nightly build missing from the list?
+
+Device activation and release-channel entitlements are checked separately: public stable releases are available to every activated license, whereas the Nightly (`beta`) channel only appears for tiers that include beta/nightly access. If a specific Nightly build does not show up, verify the selected channel, your platform architecture (Windows x64 / macOS Apple Silicon), and your tier's channel coverage, then click **Check for updates**.
+
+### The launcher opens, but says the previous runtime install folder is unavailable. What should I do?
+
+Lumina Launcher, your device activation record, and the Lumina Studio runtime directory are independent. If you moved the runtime folder, changed drive letters, or unplugged an external drive, reconnect the drive and check the path first. You can also select a new local directory inside the launcher and reinstall the runtime—doing so does not consume an extra activation seat, and your saved filament profiles and user settings stay intact.
+
 ### Missing "Activate with Patreon", or startup fails in a custom install folder
 
 Update Lumina Launcher to version `0.1.19` or newer. Current builds include browser-based Patreon sign-in and automatically repair Windows runtime sandbox permissions in custom installation folders or directories previously created under administrator privileges, while preserving your local materials and settings.

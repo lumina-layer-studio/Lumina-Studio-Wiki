@@ -1,5 +1,5 @@
 [metadata]
-reviewed_source = "48f39bb6670fc8093a58a50ec1b3b10555f6532e72f4cce5262997916995a06b"
+reviewed_source = "c1b4c1e1896ec7b41d17358b0cf972932e2291396e4376b4cad7d6df86c0d6bb"
 
 [[block]]
 key = "e8197d61012e725c"
@@ -324,13 +324,13 @@ Note the time, region, and connection type.
 '''
 
 [[block]]
-key = "f20cc2b3638ad039"
+key = "bd65ab07e1d7b2c1"
 type = "paragraph"
 origin = '''
-仅单台设备无法打开时，优先检查该设备的浏览器扩展、系统代理或本地网络；多台设备与不同网络同时无法访问时，多为服务端或线路波动，稍后重试或反馈维护团队即可。
+仅单台设备无法打开时，优先检查该设备的浏览器扩展、系统代理或本地网络；多台设备与不同网络同时无法访问时，多为服务端或线路波动，稍后重试或提交问题反馈即可。
 '''
 translate = '''
-When only a single device fails, check browser extensions, VPN/proxy rules, or local firewall settings on that machine; when multiple devices and networks fail simultaneously, retry shortly or report a service outage.
+If only one device fails to load, inspect browser extensions, system proxies, or local network settings on that machine; if multiple devices on different networks fail at the same time, it is usually a temporary server or routing issue—retry later or submit a bug report.
 '''
 
 [[block]]
@@ -1602,4 +1602,169 @@ origin = '''
 '''
 translate = '''
 Not at all. Recreate the issue with a simple geometric PNG or SVG that shares the same file format and settings, attach that safe reproduction file, and note any differences from your original piece.
+'''
+
+[[block]]
+key = "e7974d1b08018a18"
+type = "heading"
+origin = '''
+### 报错弹窗里出现结构化错误详情（例如 `native_material_selection_required`），怎么看、怎么抄？
+'''
+translate = '''
+### How should I read and report structured error details (such as `native_material_selection_required`)?
+'''
+
+[[block]]
+key = "334e0cbdac0eb75c"
+type = "paragraph"
+origin = '''
+较新版本会在导出、耗材检查或任务失败时直接展示可读原因、错误码与建议动作，而不再只显示笼统的服务器错误：
+'''
+translate = '''
+Newer builds display a readable cause, error code, and suggested next step whenever export, filament checks, or background jobs fail instead of a generic server error:
+'''
+
+[[block]]
+key = "1ea2cd4ccc17732c"
+type = "list"
+composite = true
+origin = '''
+{{1ea2cd4ccc17732c-348775a7d961c218}}
+{{1ea2cd4ccc17732c-d63fa1ef1b31a0dd}}
+'''
+translate = '''
+{{1ea2cd4ccc17732c-348775a7d961c218}}
+{{1ea2cd4ccc17732c-d63fa1ef1b31a0dd}}
+'''
+
+[[block]]
+key = "1ea2cd4ccc17732c-348775a7d961c218"
+type = "listItem"
+composite = true
+origin = '''
+- {{1ea2cd4ccc17732c-348775a7d961c218-69ece162a6b10c4f}}
+'''
+translate = '''
+- {{1ea2cd4ccc17732c-348775a7d961c218-69ece162a6b10c4f}}
+'''
+
+[[block]]
+key = "1ea2cd4ccc17732c-348775a7d961c218-69ece162a6b10c4f"
+type = "paragraph"
+origin = '''
+看到 `native_material_selection_required`：检查当前导出路径下是否已选齐有效耗材；
+'''
+translate = '''
+`native_material_selection_required`: verify valid filaments are selected for the active export path.
+'''
+
+[[block]]
+key = "1ea2cd4ccc17732c-d63fa1ef1b31a0dd"
+type = "listItem"
+composite = true
+origin = '''
+- {{1ea2cd4ccc17732c-d63fa1ef1b31a0dd-2858e37a72eabaf0}}
+'''
+translate = '''
+- {{1ea2cd4ccc17732c-d63fa1ef1b31a0dd-2858e37a72eabaf0}}
+'''
+
+[[block]]
+key = "1ea2cd4ccc17732c-d63fa1ef1b31a0dd-2858e37a72eabaf0"
+type = "paragraph"
+origin = '''
+看到 `template_material_mapping`：检查所选设备模板与耗材料槽映射是否完整。
+'''
+translate = '''
+`template_material_mapping`: verify the chosen printer template and filament slot mapping are complete.
+'''
+
+[[block]]
+key = "b08939e7a84c2714"
+type = "paragraph"
+origin = '''
+提交反馈时，直接抄下或截取完整的错误码、具体触发步骤与版本号即可（提交前请先删去本机路径与个人账号信息）。
+'''
+translate = '''
+When reporting an issue, copy or screenshot the full error code, exact steps, and software version (remove any personal paths or account credentials first).
+'''
+
+[[block]]
+key = "716cc21ebe1bcf64"
+type = "heading"
+origin = '''
+### Windows 桌面版启动提示 8000 端口冲突或后端超时怎么办？
+'''
+translate = '''
+### Windows desktop startup reports a port 8000 conflict or backend timeout. How do I resolve it?
+'''
+
+[[block]]
+key = "70ddfe65949657bb"
+type = "paragraph"
+origin = '''
+先关闭已打开的重复 Lumina Studio 窗口。如果本机还有其他常驻服务占用了 `0.0.0.0:8000`，请更新到包含端口回退修复的桌面版本（`2.0.1-nightly.20261202152232` 及后续版本）：软件会自动侦测本机 `8000` 端口占用并回退到 `127.0.0.1:8001` 等空闲端口启动，无需强杀你原有的本地服务。
+'''
+translate = '''
+Close any duplicate Lumina Studio windows first. If another local service is listening on `0.0.0.0:8000`, update to a desktop build with automatic loopback fallback (`2.0.1-nightly.20261202152232` or newer): Lumina detects that port `8000` is occupied and automatically falls back to a free port such as `127.0.0.1:8001` without forcing you to stop your existing service.
+'''
+
+[[block]]
+key = "911c85a40236ec88"
+type = "heading"
+origin = '''
+### macOS 升级覆盖安装后，启动卡在系统钥匙串密码弹窗怎么办？
+'''
+translate = '''
+### After updating on macOS, startup hangs on a Keychain password prompt. How do I fix it?
+'''
+
+[[block]]
+key = "cab123943edd0f1a"
+type = "paragraph"
+origin = '''
+旧版会在主界面渲染前同步检查系统钥匙串，更新签名变化后可能弹出 `SecurityAgent` 密码框阻塞启动。升级到 `2.0.1-nightly.20261202152232` 及后续版本即可在正常启动时跳过不必要的钥匙串探测，无需手动删除登录钥匙串中的旧记录。
+'''
+translate = '''
+Older builds probed macOS Keychain synchronously before showing the main window, which could trigger a blocking `SecurityAgent` prompt when the app signature changed after an update. Updating to `2.0.1-nightly.20261202152232` or newer skips unnecessary Keychain probes during startup—you do not need to delete existing login Keychain entries.
+'''
+
+[[block]]
+key = "165bb82d96efef35"
+type = "heading"
+origin = '''
+### macOS 源码运行前端能打开，但 `localhost` 连不上本地后端怎么办？
+'''
+translate = '''
+### When running from source on macOS, the frontend opens but `localhost` cannot reach the backend. Why?
+'''
+
+[[block]]
+key = "a55a3d0a57c1f75f"
+type = "paragraph"
+origin = '''
+在 macOS 上，`localhost` 有时会优先解析为 IPv6 的 `::1`，而本地后端默认绑定 IPv4 的 `127.0.0.1`。请先查看启动终端打印的实际监听地址，优先通过 `127.0.0.1` 访问，并检查系统代理软件是否把本地回环地址也纳入了代理规则。
+'''
+translate = '''
+On macOS, `localhost` can resolve to IPv6 `::1` while the local backend binds to IPv4 `127.0.0.1`. Check the actual bind address printed in your terminal, open the backend via `127.0.0.1`, and make sure any local proxy tool bypasses loopback addresses.
+'''
+
+[[block]]
+key = "14959e28c6124ec6"
+type = "heading"
+origin = '''
+### 从 GitHub 源码运行时提示缺少 Python 依赖，怎么用 `uv` 启动？
+'''
+translate = '''
+### Running from GitHub source reports missing Python packages. How do I launch with `uv`?
+'''
+
+[[block]]
+key = "e85c7cf49bcca51f"
+type = "paragraph"
+origin = '''
+仓库主线现已原生支持使用 `uv` 管理 Python 环境。拉取最新代码后，在仓库根目录使用 `uv` 同步 Python 依赖、在 `frontend` 目录使用 `pnpm` 安装前端依赖，并确保启动脚本调用的是同一个虚拟环境内的 Python 解释器，避免系统全局 Python 与项目虚拟环境混用。
+'''
+translate = '''
+The main branch now supports managing the Python environment with `uv`. After pulling the latest code, sync Python dependencies with `uv` at the repository root, install frontend dependencies with `pnpm` inside `frontend`, and verify your launch script invokes the Python interpreter from that same virtual environment rather than a global system Python.
 '''

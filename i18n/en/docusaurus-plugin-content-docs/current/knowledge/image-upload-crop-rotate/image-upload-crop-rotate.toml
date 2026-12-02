@@ -1,6 +1,6 @@
 [metadata]
 migration_layout = "preserved English structure; root blocks retain grouped or omitted source sections"
-reviewed_source = "c4f25083ef75568a07f9cc44e47fab003cf01c20b6e0256a9252661483d1e8c2"
+reviewed_source = "396ed204795102b387d3fbc8b81e65b28087cfba0ddc1a7ef5f299d121051e25"
 
 [[block]]
 key = "7f43dd72adadcff4"
@@ -1010,4 +1010,200 @@ origin = '''
 '''
 translate = '''
 Test with a small, standard JPG or PNG first. If that also fails to load, follow [The Page Will Not Open, Keeps Spinning, or Generation Fails](pathname:///en/docs/knowledge/web-generation-troubleshooting/) to troubleshoot network connectivity, file integrity, and service status.
+'''
+
+[[block]]
+key = "6851dd38aa94c55e"
+type = "heading"
+origin = '''
+### 手机 HEIC 照片导入报错，或保存时提示无法将 RGBA 写入 JPEG 怎么办？
+'''
+translate = '''
+### Phone HEIC photos fail to import, or saving reports that RGBA cannot be written as JPEG. How do I fix it?
+'''
+
+[[block]]
+key = "43badd4f819970c2"
+type = "paragraph"
+origin = '''
+JPEG 格式只支持不带透明通道的三通道 RGB 图像，无法直接保存含透明通道的 RGBA 画面；部分手机导出的 HEIC / HEIF 文件在编码不完整或仅手动修改后缀名时也会触发解码失败。排查方法如下：
+'''
+translate = '''
+JPEG only supports three-channel RGB images without transparency and cannot store four-channel RGBA data. Phone-exported HEIC / HEIF files with incomplete encoding—or files whose extension was manually renamed—can also fail decoding. Try the following:
+'''
+
+[[block]]
+key = "5eb8cf4f7ad9ec45"
+type = "list"
+composite = true
+origin = '''
+{{5eb8cf4f7ad9ec45-860fc2ecec649e5b}}
+{{5eb8cf4f7ad9ec45-c27006cfbbcce616}}
+{{5eb8cf4f7ad9ec45-47a90e0504566aab}}
+'''
+translate = '''
+{{5eb8cf4f7ad9ec45-860fc2ecec649e5b}}
+{{5eb8cf4f7ad9ec45-c27006cfbbcce616}}
+{{5eb8cf4f7ad9ec45-47a90e0504566aab}}
+'''
+
+[[block]]
+key = "5eb8cf4f7ad9ec45-860fc2ecec649e5b"
+type = "listItem"
+composite = true
+origin = '''
+1. {{5eb8cf4f7ad9ec45-860fc2ecec649e5b-074789affe421e98}}
+'''
+translate = '''
+1. {{5eb8cf4f7ad9ec45-860fc2ecec649e5b-074789affe421e98}}
+'''
+
+[[block]]
+key = "5eb8cf4f7ad9ec45-860fc2ecec649e5b-074789affe421e98"
+type = "paragraph"
+origin = '''
+需要保留透明背景时，请直接导出为标准 PNG，不要保存为 JPG / JPEG；
+'''
+translate = '''
+To preserve transparency, export as a standard PNG instead of JPG / JPEG.
+'''
+
+[[block]]
+key = "5eb8cf4f7ad9ec45-c27006cfbbcce616"
+type = "listItem"
+composite = true
+origin = '''
+2. {{5eb8cf4f7ad9ec45-c27006cfbbcce616-0ee39876d60847ff}}
+'''
+translate = '''
+2. {{5eb8cf4f7ad9ec45-c27006cfbbcce616-0ee39876d60847ff}}
+'''
+
+[[block]]
+key = "5eb8cf4f7ad9ec45-c27006cfbbcce616-0ee39876d60847ff"
+type = "paragraph"
+origin = '''
+需要使用 JPG / JPEG 时，先在修图软件中铺好纯色背景并转为 RGB 模式再导出；
+'''
+translate = '''
+If you need JPG / JPEG, flatten the image onto a solid background and convert it to RGB before exporting.
+'''
+
+[[block]]
+key = "5eb8cf4f7ad9ec45-47a90e0504566aab"
+type = "listItem"
+composite = true
+origin = '''
+3. {{5eb8cf4f7ad9ec45-47a90e0504566aab-35f576e8add5dafd}}
+'''
+translate = '''
+3. {{5eb8cf4f7ad9ec45-47a90e0504566aab-35f576e8add5dafd}}
+'''
+
+[[block]]
+key = "5eb8cf4f7ad9ec45-47a90e0504566aab-35f576e8add5dafd"
+type = "paragraph"
+origin = '''
+不要把 `.heic` 或 `.webp` 直接改名为 `.png`，应通过系统看图工具或设计软件真正另存为目标格式后再上传测试。
+'''
+translate = '''
+Do not rename `.heic` or `.webp` files to `.png` directly—re-save them properly through an image viewer or editor before uploading.
+'''
+
+[[block]]
+key = "64e1c799ff7d6f85"
+type = "heading"
+origin = '''
+### 透明 PNG 预览出现底色，或导出后透明区域变空白怎么排查？
+'''
+translate = '''
+### Why does a transparent PNG show a background fill in preview, or turn blank in transparent areas after export?
+'''
+
+[[block]]
+key = "07464202492b8c0a"
+type = "paragraph"
+origin = '''
+先确认原图确实包含真实的 Alpha 透明通道（而不是画面本身自带的灰白棋盘格底纹），再用一张简单的带透明小 PNG 按三个环节分段对照：
+'''
+translate = '''
+First verify the source PNG contains a real alpha channel rather than a painted checkerboard pattern, then test with a small transparent PNG across three stages:
+'''
+
+[[block]]
+key = "8e6ec0b437ecca9e"
+type = "list"
+composite = true
+origin = '''
+{{8e6ec0b437ecca9e-c6832b32c5343ab4}}
+{{8e6ec0b437ecca9e-9e22605ffc074a41}}
+{{8e6ec0b437ecca9e-4695ee3e83570300}}
+'''
+translate = '''
+{{8e6ec0b437ecca9e-c6832b32c5343ab4}}
+{{8e6ec0b437ecca9e-9e22605ffc074a41}}
+{{8e6ec0b437ecca9e-4695ee3e83570300}}
+'''
+
+[[block]]
+key = "8e6ec0b437ecca9e-c6832b32c5343ab4"
+type = "listItem"
+composite = true
+origin = '''
+1. {{8e6ec0b437ecca9e-c6832b32c5343ab4-cf762e0f9aab2a46}}
+'''
+translate = '''
+1. {{8e6ec0b437ecca9e-c6832b32c5343ab4-cf762e0f9aab2a46}}
+'''
+
+[[block]]
+key = "8e6ec0b437ecca9e-c6832b32c5343ab4-cf762e0f9aab2a46"
+type = "paragraph"
+origin = '''
+查看左侧原图缩略图与透明处理选项（确认未误开自动铺底）；
+'''
+translate = '''
+Check the source thumbnail and transparency options on the left to confirm background fill is not enabled by mistake.
+'''
+
+[[block]]
+key = "8e6ec0b437ecca9e-9e22605ffc074a41"
+type = "listItem"
+composite = true
+origin = '''
+2. {{8e6ec0b437ecca9e-9e22605ffc074a41-8ff64d0c56c47fd0}}
+'''
+translate = '''
+2. {{8e6ec0b437ecca9e-9e22605ffc074a41-8ff64d0c56c47fd0}}
+'''
+
+[[block]]
+key = "8e6ec0b437ecca9e-9e22605ffc074a41-8ff64d0c56c47fd0"
+type = "paragraph"
+origin = '''
+查看转换后的 2D 预览，确认透明区域边界是否符合预期；
+'''
+translate = '''
+Check the 2D conversion preview to verify transparent boundaries match your source.
+'''
+
+[[block]]
+key = "8e6ec0b437ecca9e-4695ee3e83570300"
+type = "listItem"
+composite = true
+origin = '''
+3. {{8e6ec0b437ecca9e-4695ee3e83570300-97f9296b7708d48a}}
+'''
+translate = '''
+3. {{8e6ec0b437ecca9e-4695ee3e83570300-97f9296b7708d48a}}
+'''
+
+[[block]]
+key = "8e6ec0b437ecca9e-4695ee3e83570300-97f9296b7708d48a"
+type = "paragraph"
+origin = '''
+导出 3MF 后在切片软件中逐层预览，核对透明区对应的底板与显色层厚是否按设置生效。若只有到切片阶段才出现厚度或底色差异，可继续对照[切片器与 3MF 排查指南](pathname:///zh/docs/knowledge/slicer-path-and-open-troubleshooting/)。
+'''
+translate = '''
+Export the 3MF and inspect it layer by layer in your slicer to check base and color-layer thickness in transparent regions. If discrepancies only appear inside the slicer, see [Slicer Not Detected or 3MF Will Not Open](pathname:///en/docs/knowledge/slicer-path-and-open-troubleshooting/).
 '''

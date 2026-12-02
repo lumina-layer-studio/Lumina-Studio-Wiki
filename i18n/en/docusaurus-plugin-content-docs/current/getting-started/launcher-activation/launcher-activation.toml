@@ -1,5 +1,5 @@
 [metadata]
-reviewed_source = "f27dbdfa55664b29914b72d1e5e1ba3f6d23600b8e1929ac2e23a6375e29bfad"
+reviewed_source = "1b6a88a666f697625786cac2d12e34f14dad24c0585b88d92d30f37133faf319"
 
 [[block]]
 key = "1316211cf949a56a"
@@ -1145,6 +1145,46 @@ origin = '''
 '''
 translate = '''
 Click **Check for updates** to refresh the release list. If the launcher reports that activation was saved but the version list could not refresh, simply retry later—you do not need to activate again.
+'''
+
+[[block]]
+key = "ad86b091451e2f4a"
+type = "heading"
+origin = '''
+### 已经激活成功，为什么版本列表里看不到某个 Nightly 内测版本？
+'''
+translate = '''
+### Activation succeeded, so why is a specific Nightly build missing from the list?
+'''
+
+[[block]]
+key = "495b803b426b0dd2"
+type = "paragraph"
+origin = '''
+设备激活状态与可访问的发布频道是两套独立校验：公开正式版面向所有已激活用户开放，而 Nightly 内测频道（`beta`）仅向具备内测权益的档位展示。如某条特定 Nightly 版本未出现在列表中，请先核对启动器当前选中的频道、本机系统架构（Windows x64 / macOS Apple Silicon）与所购档位对应的频道范围，再点击“检查更新”刷新。
+'''
+translate = '''
+Device activation and release-channel entitlements are checked separately: public stable releases are available to every activated license, whereas the Nightly (`beta`) channel only appears for tiers that include beta/nightly access. If a specific Nightly build does not show up, verify the selected channel, your platform architecture (Windows x64 / macOS Apple Silicon), and your tier's channel coverage, then click **Check for updates**.
+'''
+
+[[block]]
+key = "723c075c6728ff88"
+type = "heading"
+origin = '''
+### 启动器本身能打开，但提示原来的本体安装目录不可用怎么办？
+'''
+translate = '''
+### The launcher opens, but says the previous runtime install folder is unavailable. What should I do?
+'''
+
+[[block]]
+key = "17d3f579848aee54"
+type = "paragraph"
+origin = '''
+Lumina Launcher、设备激活记录与 Lumina Studio 本体目录相互独立。如果你移动过本体文件夹、更改过盘符或拔掉了外接硬盘，先重新接回对应磁盘并核对路径；也可以在启动器中重新指定一个可用的本地目录并重装本体。该操作不会消耗额外激活名额，原有保存在用户目录中的耗材档案与配置也会保留。
+'''
+translate = '''
+Lumina Launcher, your device activation record, and the Lumina Studio runtime directory are independent. If you moved the runtime folder, changed drive letters, or unplugged an external drive, reconnect the drive and check the path first. You can also select a new local directory inside the launcher and reinstall the runtime—doing so does not consume an extra activation seat, and your saved filament profiles and user settings stay intact.
 '''
 
 [[block]]
