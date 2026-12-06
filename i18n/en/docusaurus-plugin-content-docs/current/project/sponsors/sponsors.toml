@@ -1,6 +1,6 @@
 [metadata]
 migration_layout = "preserved English structure; root blocks retain grouped or omitted source sections"
-reviewed_source = "1cda4be41baad895ec0f21cba989bd470796bd2feb73b03eb855eac490e022a0"
+reviewed_source = "568e48a6cb4bc436dd0f2a0d478e82b1be6e6c6e157f8b0b881922a3a12bc976"
 
 [[block]]
 key = "869174a7d0d2af8b"
@@ -51,10 +51,10 @@ The English sponsor and support directory is being reviewed. It is hidden from E
 '''
 
 [[block]]
-key = "d7dd509441b6a5cd"
+key = "01f7e5fddacb23c6"
 type = "paragraph"
 origin = '''
-如果您代表耗材品牌、打印机厂商、配件厂商或高校机构，希望提供耗材样品、硬件或色卡合作支持，欢迎通过社交平台或 QQ 联系开发组：
+如果您代表耗材品牌、打印机厂商、配件厂商或高校机构，希望提供耗材样品、硬件或色卡合作支持，欢迎通过社交平台或 QQ 联系我。
 '''
 translate = '''
 For the complete current directory, switch the site language to Simplified Chinese.
@@ -166,28 +166,28 @@ translate = '''
 '''
 
 [[block]]
-key = "ec02c860ae2a3b35"
+key = "266af1da2f7b5096"
 type = "blockquote"
 composite = true
 origin = '''
-> {{ec02c860ae2a3b35-871c6d4e1abf486e}}
+> {{266af1da2f7b5096-641be316ffc94d1e}}
 >
-> {{ec02c860ae2a3b35-7ea4e92003e3a318}}
+> {{266af1da2f7b5096-7ea4e92003e3a318}}
 '''
 translate = '''
 '''
 
 [[block]]
-key = "ec02c860ae2a3b35-871c6d4e1abf486e"
+key = "266af1da2f7b5096-641be316ffc94d1e"
 type = "paragraph"
 origin = '''
-以下为向 Lumina 开发组提供耗材样品、色卡或其他非资金支持的企业、高校与工作室。
+感谢以下企业、高校与工作室为我提供耗材样品、色卡或其他非资金支持。
 '''
 translate = '''
 '''
 
 [[block]]
-key = "ec02c860ae2a3b35-7ea4e92003e3a318"
+key = "266af1da2f7b5096-7ea4e92003e3a318"
 type = "paragraph"
 origin = '''
 页面展示的品牌 Logo 均已获品牌方授权（显示 `—` 表示暂未获授或仍在沟通）。品牌 Logo 仅表示耗材适配与实际提供的支持，不代表品牌方对软件整体或打印效果的认证或保证。
