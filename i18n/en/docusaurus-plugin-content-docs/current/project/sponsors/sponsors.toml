@@ -1,6 +1,6 @@
 [metadata]
 migration_layout = "preserved English structure; root blocks retain grouped or omitted source sections"
-reviewed_source = "7e2a59ce87977da2a26c443c9aae26e4abcdcac39b90f5292e4e570317540b8c"
+reviewed_source = "1cda4be41baad895ec0f21cba989bd470796bd2feb73b03eb855eac490e022a0"
 
 [[block]]
 key = "869174a7d0d2af8b"
@@ -41,10 +41,10 @@ translate = '''
 '''
 
 [[block]]
-key = "768b5be0913113cc"
+key = "824d39d0ed25cbef"
 type = "paragraph"
 origin = '''
-如果您希望通过资金支持开源项目的持续开发，欢迎自愿通过[爱发电](https://ifdian.net/a/MMMINNN)或 [Patreon](https://www.patreon.com/cw/Lumina_studio) 赞助我们。
+如果您希望通过资金支持开源项目的持续开发，欢迎自愿通过[爱发电](https://ifdian.net/a/MMMINNN)或 [Patreon](https://www.patreon.com/cw/Lumina_studio) 赞助 Lumina Studio。
 '''
 translate = '''
 The English sponsor and support directory is being reviewed. It is hidden from English navigation until company names, trademarks, and disclosures have been checked.
@@ -196,7 +196,7 @@ translate = '''
 '''
 
 [[block]]
-key = "e4723a667e01b451"
+key = "0e42288781447eb2"
 type = "table"
 origin = '''
 | LOGO | 品牌名称 | 适配状态 | 适配类型 | 适配模式<br />（传统LUT） | 品牌颜色说明 |
@@ -211,6 +211,7 @@ origin = '''
 | <img src={require('./assets/inslogic.jpg').default} height="100" alt="Inslogic" /> | Inslogic | 已适配 | PLA | 2色4色6色 | PLA:红/黄/蓝/白/绿/黑 |
 | <img src={require('./assets/精亮.png').default} height="100" alt="CHING LEUNG" /> | 精亮/CHING LEUNG<br />(提供色卡） | 已适配 | PLA | 8色 | PLA:红/黄/蓝/白/绿/黑/品红/青 |
 | <img src={require('./assets/kynix.png').default} height="100" alt="KYNIX" /> | KYNIX | 已适配 | PETG | 4色 | PETG：红/黄/蓝/白 |
+| <img src={require('./assets/liushuo.jpg').default} height="100" alt="Liushuo" /> | 六朔 / Liushuo | 已适配 | PLA | — | Basic PLA（8 色） |
 | <img src={require('./assets/魔创.png').default} height="100" alt="魔创" /> | 魔创 | 已适配 | PETG | 2色4色6色8色 | PETG:黑/白/草绿/品红/黄/红/青碧/蓝 |
 | <img src={require('./assets/瑞贝思.png').default} height="100" alt="REBIRTH3D" /> | 瑞贝思 / REBIRTH3D | 已适配 | PLA | 2色4色6色（RYBWGK） | PLA:红/黄/钴蓝/白/绿/黑 |
 | <img src={require('./assets/saina.png').default} height="100" alt="Sailner" /> | 赛纳 / Sailner | 已适配 | PLA | 2色4色6色8色 | PLA:深红 /黄/深蓝/白/绿/黑/品红/青色 |
