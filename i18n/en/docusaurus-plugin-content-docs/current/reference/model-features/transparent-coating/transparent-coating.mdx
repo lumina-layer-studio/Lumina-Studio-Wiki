@@ -1,6 +1,6 @@
 ---
 title: "Transparent Coating"
-description: "The Coating object, effective layer-height rounding, bed placement, and transparent filament assignment."
+description: "Where to find Transparent Coating in Creative Center, panel recovery, whole-layer rounding, bed placement, and filament-swap workflows."
 sidebar_position: 4
 ---
 
@@ -8,23 +8,59 @@ sidebar_position: 4
 
 Transparent Coating generates a separate **Coating** object across the outer display face. After importing the 3MF into your slicer, assign **Coating** to a transparent filament to print a clear protective surface layer.
 
+## Where to find it
+
+Navigation path: **Converter → Creative Center → Transparent Coating** (the **Transparent Coating Settings** panel in the right dock).
+
+If the panel is not visible on the right after switching to **Creative Center**, open **Panel Controls** in the top-right bar and re-enable **Transparent Coating Settings**, or click **Reset Layout** to restore default docked positions (see [Panel Visibility, Collapse, Dragging, and Reset](../../workspace-and-navigation/panel-layout/panel-layout.mdx)).
+
+<img
+  src={require('./assets/02-creative-center-entry.webp').default}
+  alt="Finding Transparent Coating Settings in Converter > Creative Center and Panel Controls in the top bar"
+/>
+
 <img
   src={require('./assets/01-transparent-coating-settings.webp').default}
   alt="Transparent Coating Settings in Lumina Studio"
 />
 
-## Coating height
+## Coating height and whole-layer rounding
 
-Available heights are **0.04, 0.08, and 0.12 mm** (default **0.08 mm**). Because prints build in whole layers, Lumina divides the selected coating height by the active model layer height, rounds to the nearest whole number (minimum one layer), and outputs an effective thickness of `complete layers × model layer height`.
+The slider runs from **0.04 to 0.12 mm** in **0.02 mm** steps, defaulting to **0.08 mm**. Because prints build in whole layers, Lumina divides the chosen coating height by the active model layer height, rounds to the nearest whole number (minimum 1 layer), and outputs an effective thickness of **complete layers × model layer height**.
 
-For example, with a 0.08 mm model layer height, selecting 0.04 mm produces one 0.08 mm layer, while selecting 0.12 mm produces two layers (0.16 mm). Choose an exact multiple of the active layer height when you want a specific physical thickness.
+- For example, with a `0.08 mm` model layer height, selecting `0.04 mm` prints `1` layer (`0.08 mm` actual), whereas selecting `0.12 mm` prints `2` layers (`0.16 mm` actual).
+- When you need a specific layer count or thickness, pick an exact multiple of the active model layer height and verify the actual layer count in slicer preview.
 
 **Coating** follows the model silhouette and expands across the border as well when Outline is enabled.
 
 ## If the coating disappears after slicing
 
-Because **Coating** is generated outside the model's bottom face, it can import slightly below the build plate—visible in the object list, yet omitted from sliced toolpaths.
+Coating placement follows the viewing-face orientation of the print:
 
-Select the complete model assembly, run **Place on Bed** or **Auto Arrange**, and slice again. Then check Layer 1 to verify that the transparent-filament toolpath is present.
+- **Viewing face down (default)**: **Coating** sits outside the bottom surface and may initially appear below the build plate when imported—the object list shows `Coating`, but the slicer ignores geometry below the bed. Select the **entire assembly**, run **Place on Face** or **Auto Arrange**, re-slice, and confirm clear filament toolpaths appear on the first layer(s).
+- **Viewing face up**: **Coating** sits on top of the final color layers. Slicers display this slot in light gray by default—load transparent filament into that mapped slot and verify top-layer coverage in preview.
 
-Materials such as transparent PETG are a popular choice; print a small test sample first to dial in temperatures and verify interlayer adhesion with your color filaments.
+## Loading and filament-swap workflows by supply setup
+
+After placing the full assembly on the build plate and mapping **Coating** to a transparent filament, slice and scrub through the layer preview to **confirm the exact final Coating layer number**, then follow the workflow matching your printer setup:
+
+<img
+  src={require('./assets/03-coating-swap-workflow.webp').default}
+  alt="Explanatory diagram comparing single-nozzle manual pause, dual-extruder mapping, and automatic AMS supply for transparent coating"
+/>
+
+### 1. Single nozzle + external clear spool (e.g., 4-slot AMS plus one external clear roll)
+
+1. Confirm first whether your exact printer model and firmware support pausing mid-print to switch between an external spool and a multi-material unit (such as AMS).
+2. Step through sliced preview layer by layer to note the exact boundary between the **last Coating layer** and the **first color layer**—do not assume coating is only layer 1 (for example, `0.12 mm` coating at `0.08 mm` layer height occupies 2 layers).
+3. Once your printer and firmware pause rules are verified, insert a pause right after the final Coating layer, start with the external transparent spool, then unload and switch back to the multi-material unit at the pause to finish the color layers.
+
+### 2. Independent dual-extruder / multi-toolhead nozzle
+
+Load transparent filament onto the dedicated secondary nozzle and assign the **Coating** object directly to that extruder. Confirm nozzle temperatures and first-layer height in sliced preview—no manual pause is required.
+
+### 3. Automated multi-material system (AMS, etc.)
+
+Load transparent and color spools into auto-fed slots, map **Coating** to the clear physical slot, and verify layer transition and flushing settings in sliced preview.
+
+Clear PLA and clear PETG are common choices. Because print temperatures and interlayer adhesion vary across materials (especially when mixing polymer types), run a small test sample before committing to a full-size print.

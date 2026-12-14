@@ -30,7 +30,7 @@ Although both files end in `.zip`, they hold different data for different stages
 
 
 
-Open **Material Management → Material Library**.
+The Material Library groups profiles by brand and collapses them by default; the number beside each brand shows how many profiles belong to that group. The top toolbar provides search, expand/collapse controls, **Select materials** (which enables **Select All** and **Export Selected**), **Import Material ZIP**, and **Refresh Library**.
 
 <img
   src={require('./assets/01-library-overview.webp').default}
@@ -43,6 +43,11 @@ The header bar shows your current selection count alongside total installed arch
 - **Import Material ZIP:** Installs one or more exported Lumina archive ZIP packages.
 - **Export Selected:** Downloads all checked archives together in a single ZIP file.
 - **Refresh:** Reloads the library after importing or external file updates.
+
+<img
+  src={require('./assets/07-selection-mode-actions.webp').default}
+  alt="Material Library toolbar in selection mode showing Done selecting, Select All, Import Material ZIP, and Export Selected"
+/>
 
 Expand a brand group to inspect individual cards rather than relying on color names alone—similar names can belong to different product lines, finishes, or layer heights.
 
@@ -135,9 +140,12 @@ Only merge runs printed from the same filament product and Layer Height so the a
 
 ## Step 6: Export a ZIP backup before major changes
 
+1. Click **Select materials** in the top toolbar to enter multi-select mode, then check one or more material cards (click **Select All** to back up the entire library);
+2. 
+3. 
+4. 
 
-
-Check one or more archive cards and click **Export Selected**:
+Whether you select one profile or many, Lumina packages them into a standard material archive ZIP for backups, syncing across computers, or sharing (it cannot be opened in a slicer as a 3MF model).
 
 <img
   src={require('./assets/06-import-export.webp').default}
@@ -168,19 +176,24 @@ After importing, expand the brand group and verify:
 
 Always import the intact `.zip` package directly rather than unzipping and repacking internal JSON files by hand.
 
-## Recommended local backup layout
+## Step 8: Safely delete unneeded profiles (vs. batch export and cache clearing)
 
-Keeping dated backups alongside brief calibration notes makes long-term library maintenance effortless:
+In the current public release, **Select materials** multi-select mode **is for batch ZIP export only and does not offer one-click batch deletion**. Local material profiles are deleted one at a time from each card's detail actions (**Delete Material**) with a confirmation prompt to prevent accidental mass data loss. (If a different release channel or future update adds a batch-delete action, follow the buttons shown in your installed build.)
 
-```text
-material-archives/
-  YYYY-MM-DD/
-    exported-materials.zip
-    verification-notes.txt
-    reference-photos/
-```
+Keep these three actions distinct:
 
+| Action | Where to find it | Deletes local material profiles? |
+| --- | --- | --- |
+| Batch export backup | Material Library toolbar: **Select materials → Export Selected** | No; saves a backup ZIP copy only |
+| Delete local profile | Single card details: **Delete Material** | **Yes (permanent and cannot be undone)** |
+| Clear runtime or solver cache | **Settings → Storage & Maintenance → Clear Cache** or **Material Management → Solver Cache** | No; clears temporary previews or combination caches only |
 
+Before deleting a single profile, check each item in order:
+
+1. 
+2. Enter **Select materials** and run **Export Selected** first so a backup ZIP is saved on disk;
+3. 
+4. 
 
 Record the exact filament line, batch code, Layer Height, nozzle size, and lighting setup in your notes, and strip any personal machine paths or account details before sharing archives publicly.
 
@@ -205,6 +218,10 @@ Fit error is a helpful comparison metric when lighting, camera exposure, and car
 ### Is it safe to rename an archive?
 
 Yes. **Edit Details** updates the visible name and brand while keeping the internal directory ID unchanged. Avoid giving multiple distinct archives identical display names so they remain easy to tell apart in conversion pickers.
+
+### Can I batch-delete materials? Why does multi-select only show Export?
+
+In the current public release, **Select materials** pairs with **Select All** and **Export Selected** for batch backups, while deletion stays on each individual card's detail panel with confirmation so measured optical data is not wiped by mistake. Export a backup ZIP first, then remove unneeded profiles card by card. If your goal is freeing disk space, check [Cache Maintenance](../../reference/settings-import-export/cache-maintenance/cache-maintenance.mdx) and [Solver Cache](../../reference/materials-and-recipes/material-solver-cache/material-solver-cache.mdx) before deleting local material profiles.
 
 ### Can I use a Material Archive shared by another maker right away?
 

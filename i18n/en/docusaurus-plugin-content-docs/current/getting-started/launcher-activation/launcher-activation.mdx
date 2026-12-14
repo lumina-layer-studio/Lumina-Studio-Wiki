@@ -132,6 +132,19 @@ Lumina Launcher, your device activation record, and the Lumina Studio runtime di
 
 Update Lumina Launcher to version `0.1.19` or newer. Current builds include browser-based Patreon sign-in and automatically repair Windows runtime sandbox permissions in custom installation folders or directories previously created under administrator privileges, while preserving your local materials and settings.
 
+### Lumina Launcher will not open on macOS—what should I check first?
+
+When startup fails on macOS, first separate whether Lumina Launcher itself fails to open or whether the Launcher opens while the main Lumina Studio app fails to start. Check these 6 items in order—**do not use third-party commands or scripts that bypass macOS security checks**:
+
+1. **Chip architecture**: confirm the Mac uses Apple Silicon (M-series). Current packaged macOS builds target Apple Silicon and do not run on Intel Macs;
+2. **macOS version**: confirm the operating system meets current build requirements (current builds require **macOS 15 or newer**);
+3. **Installer source and install folder**: confirm the package came from an official download channel and was dragged into the `Applications` folder rather than launched directly from a mounted `.dmg` image;
+4. **Exact system dialog text**: take a full screenshot showing every line of the macOS prompt instead of summarizing it as "won't open";
+5. **Whether the Launcher opens**: check whether double-clicking Lumina Launcher reaches the Launcher home screen, does nothing, or exits immediately with an error;
+6. **Whether the main app launches**: if the Launcher opens normally, note whether clicking **Launch Lumina** triggers an error, crashes, or hangs.
+
+If the first three checks pass and startup still fails, include all 6 details and a full screenshot of any macOS dialog when contacting support.
+
 ### Contacting support
 
 Include your payment channel, launcher version, and a screenshot of any error message. Send order numbers or payment receipts only through private official support channels, never in public comments or group chats.

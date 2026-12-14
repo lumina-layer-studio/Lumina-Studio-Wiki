@@ -1,5 +1,5 @@
 [metadata]
-reviewed_source = "5e5b9953e474bb250ac1d6c523edee295590e3ea4644e53980e98b5b9114fe34"
+reviewed_source = "d356d3ab8716aaab19f60a94e237e5221f731204a10ccbdd08010278bf9577e9"
 
 [[block]]
 key = "f1b4e79e26027656"
@@ -197,13 +197,13 @@ Printing and photography instructions
 '''
 
 [[block]]
-key = "5e93d3090265fd22"
+key = "9491e803614e8b3a"
 type = "paragraph"
 origin = '''
-生成完成后请及时下载并保存该 ZIP 文件。即使直接下载 MakerWorld 上的同款在线 3MF 模型进行打印，后续在提取页面仍需上传此处生成的 Kit ZIP 配置包。
+生成完成后请及时下载并保存该原始 Kit ZIP 文件。即使直接下载 MakerWorld 上的同款在线 3MF 模型，或者在切片软件里复制黑底、排盘、换槽后另存了新的打印 3MF，后续在提取页面仍需上传此处生成的**原始 Kit ZIP**，不需要把改好的 3MF 塞回压缩包。
 '''
 translate = '''
-Download and keep the generated ZIP file. Even if you print the identical gradient card model downloaded from MakerWorld, you still need this Kit ZIP when running extraction.
+Download and keep this original Kit ZIP archive. Even if you print from the matching MakerWorld model or save a modified print 3MF after duplicating the black base, arranging plates, or changing slots, upload this **original Kit ZIP** during extraction—do not replace the 3MF inside the archive.
 '''
 
 [[block]]
@@ -347,11 +347,11 @@ translate = '''
 '''
 
 [[block]]
-key = "ceb40bb8149dac1d"
+key = "3ce36a897ca64eed"
 type = "paragraph"
 origin = '''
-打印并拍摄完成后，前往[梯度卡提取](../gradient-card-extraction/gradient-card-extraction.mdx)拟合并保存档案；保存后的耗材会显示在[耗材库](../material-library/material-library.mdx)中。
+打印并拍摄完成后，前往[梯度卡提取](../gradient-card-extraction/gradient-card-extraction.mdx)拟合并保存档案；保存后的耗材会显示在[耗材库](../material-library/material-library.mdx)中。如果你使用的是 Lumina Box 光学测色盒，请改阅[Lumina Box 测量梯度条与核对规范](../../../tutorials/box-measurement/box-measurement.mdx)，不要把本页生成的 `3×6` 拍照梯度卡直接放进盒子通道。
 '''
 translate = '''
-After printing and photographing both cards, proceed to [Gradient Card Extraction](../gradient-card-extraction/gradient-card-extraction.mdx). Saved archives appear in the [Material Library](../material-library/material-library.mdx).
+After printing and photographing both cards, open [Gradient Card Extraction](../gradient-card-extraction/gradient-card-extraction.mdx) to fit and save the profile; saved entries appear in the [Material Library](../material-library/material-library.mdx). If you use a Lumina Box optical calibration device, follow [Lumina Box Gradient Strip Specifications & Verification](../../../tutorials/box-measurement/box-measurement.mdx) instead of inserting this `3×6` camera card into the box slot.
 '''

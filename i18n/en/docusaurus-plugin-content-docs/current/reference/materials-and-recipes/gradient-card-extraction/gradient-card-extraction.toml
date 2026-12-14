@@ -1,5 +1,5 @@
 [metadata]
-reviewed_source = "896060845fecb734e6b3ba056d9bb25f70ed161fb5ecac1dd514947d40c80df9"
+reviewed_source = "efcaa20517c5b7b9b94b66f8b165ed2c5e19bac441e12b38e6ee0b5cdf7aad5c"
 
 [[block]]
 key = "53a4dd6d8e6dc20e"
@@ -76,54 +76,54 @@ Prepare three inputs before starting:
 '''
 
 [[block]]
-key = "9dde344afd3628d9"
+key = "b3f8749e2ce67fd2"
 type = "list"
 composite = true
 origin = '''
-{{9dde344afd3628d9-cc85fb9015bc564e}}
-{{9dde344afd3628d9-d45539c4c3ec57a4}}
-{{9dde344afd3628d9-29e0e5438292929e}}
+{{b3f8749e2ce67fd2-9ba298a514647a99}}
+{{b3f8749e2ce67fd2-d45539c4c3ec57a4}}
+{{b3f8749e2ce67fd2-29e0e5438292929e}}
 '''
 translate = '''
-{{9dde344afd3628d9-cc85fb9015bc564e}}
-{{9dde344afd3628d9-d45539c4c3ec57a4}}
-{{9dde344afd3628d9-29e0e5438292929e}}
+{{b3f8749e2ce67fd2-9ba298a514647a99}}
+{{b3f8749e2ce67fd2-d45539c4c3ec57a4}}
+{{b3f8749e2ce67fd2-29e0e5438292929e}}
 '''
 
 [[block]]
-key = "9dde344afd3628d9-cc85fb9015bc564e"
+key = "b3f8749e2ce67fd2-9ba298a514647a99"
 type = "listItem"
 composite = true
 origin = '''
-1. {{9dde344afd3628d9-cc85fb9015bc564e-97c38423c3226e15}}
+1. {{b3f8749e2ce67fd2-9ba298a514647a99-247c351df8d95ac5}}
 '''
 translate = '''
-1. {{9dde344afd3628d9-cc85fb9015bc564e-97c38423c3226e15}}
+1. {{b3f8749e2ce67fd2-9ba298a514647a99-247c351df8d95ac5}}
 '''
 
 [[block]]
-key = "9dde344afd3628d9-cc85fb9015bc564e-97c38423c3226e15"
+key = "b3f8749e2ce67fd2-9ba298a514647a99-247c351df8d95ac5"
 type = "paragraph"
 origin = '''
-在[梯度卡生成](../gradient-card-generation/gradient-card-generation.mdx)页面下载的 Kit ZIP 配置包；
+在[梯度卡生成](../gradient-card-generation/gradient-card-generation.mdx)页面下载的原始 Kit ZIP 配置包（在切片器复制黑底或改排盘后另存的打印 3MF 无需塞回 ZIP）；
 '''
 translate = '''
-The Kit ZIP downloaded from [Gradient Card Generation](../gradient-card-generation/gradient-card-generation.mdx).
+The original Kit ZIP downloaded from [Gradient Card Generation](../gradient-card-generation/gradient-card-generation.mdx) (do not repack modified slicer print 3MFs into the ZIP);
 '''
 
 [[block]]
-key = "9dde344afd3628d9-d45539c4c3ec57a4"
+key = "b3f8749e2ce67fd2-d45539c4c3ec57a4"
 type = "listItem"
 composite = true
 origin = '''
-2. {{9dde344afd3628d9-d45539c4c3ec57a4-cdf9acc1233a37b2}}
+2. {{b3f8749e2ce67fd2-d45539c4c3ec57a4-cdf9acc1233a37b2}}
 '''
 translate = '''
-2. {{9dde344afd3628d9-d45539c4c3ec57a4-cdf9acc1233a37b2}}
+2. {{b3f8749e2ce67fd2-d45539c4c3ec57a4-cdf9acc1233a37b2}}
 '''
 
 [[block]]
-key = "9dde344afd3628d9-d45539c4c3ec57a4-cdf9acc1233a37b2"
+key = "b3f8749e2ce67fd2-d45539c4c3ec57a4-cdf9acc1233a37b2"
 type = "paragraph"
 origin = '''
 白色基底梯度卡的完整实拍照片；
@@ -133,18 +133,18 @@ A complete photo of the white-substrate gradient card.
 '''
 
 [[block]]
-key = "9dde344afd3628d9-29e0e5438292929e"
+key = "b3f8749e2ce67fd2-29e0e5438292929e"
 type = "listItem"
 composite = true
 origin = '''
-3. {{9dde344afd3628d9-29e0e5438292929e-d6a0a5ce6c34aac7}}
+3. {{b3f8749e2ce67fd2-29e0e5438292929e-d6a0a5ce6c34aac7}}
 '''
 translate = '''
-3. {{9dde344afd3628d9-29e0e5438292929e-d6a0a5ce6c34aac7}}
+3. {{b3f8749e2ce67fd2-29e0e5438292929e-d6a0a5ce6c34aac7}}
 '''
 
 [[block]]
-key = "9dde344afd3628d9-29e0e5438292929e-d6a0a5ce6c34aac7"
+key = "b3f8749e2ce67fd2-29e0e5438292929e-d6a0a5ce6c34aac7"
 type = "paragraph"
 origin = '''
 黑色基底梯度卡的完整实拍照片。
@@ -632,11 +632,11 @@ translate = '''
 '''
 
 [[block]]
-key = "6d97bc61327e1127"
+key = "a931690382e01bc4"
 type = "paragraph"
 origin = '''
-保存完成后，可在[耗材库](../material-library/material-library.mdx)中查看档案，并前往[耗材配方查询](../material-recipe-query/material-recipe-query.mdx)验证叠层混色预测效果。
+保存完成后，可在[耗材库](../material-library/material-library.mdx)中查看档案，并前往[耗材配方查询](../material-recipe-query/material-recipe-query.mdx)验证叠层混色预测效果。如果你使用 Lumina Box 测色硬件而非拍照提取，请参阅[Lumina Box 测量梯度条与核对规范](../../../tutorials/box-measurement/box-measurement.mdx)。
 '''
 translate = '''
-Once saved, inspect the archive in the [Material Library](../material-library/material-library.mdx) and test its stack predictions in [Material Recipe Query](../material-recipe-query/material-recipe-query.mdx).
+After saving, view the profile in the [Material Library](../material-library/material-library.mdx) and test multi-layer color predictions in [Recipe Query](../material-recipe-query/material-recipe-query.mdx). If you measure filament using a Lumina Box optical reader instead of camera photos, see [Lumina Box Gradient Strip Specifications & Verification](../../../tutorials/box-measurement/box-measurement.mdx).
 '''

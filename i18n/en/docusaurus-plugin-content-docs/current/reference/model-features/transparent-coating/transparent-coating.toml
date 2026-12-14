@@ -1,20 +1,20 @@
 [metadata]
-reviewed_source = "7a0aa3f23c151d7618801ab860bff664f10d8664e30e056470c7ee5224d10910"
+reviewed_source = "ed7555da844ece8e90471b789f29b92dfd13b22f00c83dafed7eebd14b95cd92"
 
 [[block]]
-key = "85165661c7bc0dd0"
+key = "189fc3c53c34e1a9"
 type = "yaml"
 origin = '''
 ---
 title: "透明镀层"
-description: "透明镀层对象（Coating）、有效层高取整规则、热床贴合放置与透明耗材映射。"
+description: "透明镀层新入口、面板找回、整层取整规则、热床贴合与单喷头/双头/多料仓换料核对。"
 sidebar_position: 4
 ---
 '''
 translate = '''
 ---
 title: "Transparent Coating"
-description: "The Coating object, effective layer-height rounding, bed placement, and transparent filament assignment."
+description: "Where to find Transparent Coating in Creative Center, panel recovery, whole-layer rounding, bed placement, and filament-swap workflows."
 sidebar_position: 4
 ---
 '''
@@ -40,6 +40,52 @@ Transparent Coating generates a separate **Coating** object across the outer dis
 '''
 
 [[block]]
+key = "88d4faffed140c97"
+type = "heading"
+origin = '''
+## 在哪里打开
+'''
+translate = '''
+## Where to find it
+'''
+
+[[block]]
+key = "5b746560355038b2"
+type = "paragraph"
+origin = '''
+入口路径：**图像转换 → 创意中心 → 透明镀层**（右侧停靠栏中的“透明镀层设置”面板）。
+'''
+translate = '''
+Navigation path: **Converter → Creative Center → Transparent Coating** (the **Transparent Coating Settings** panel in the right dock).
+'''
+
+[[block]]
+key = "97bb7c010a83cffb"
+type = "paragraph"
+origin = '''
+如果切到“创意中心”后右侧没有看到该面板，点击顶栏右上角的**面板控件**，重新勾选**透明镀层设置**，或点击**重置布局**恢复默认面板位置（详见[面板显示、折叠、拖动与重置](../../workspace-and-navigation/panel-layout/panel-layout.mdx)）。
+'''
+translate = '''
+If the panel is not visible on the right after switching to **Creative Center**, open **Panel Controls** in the top-right bar and re-enable **Transparent Coating Settings**, or click **Reset Layout** to restore default docked positions (see [Panel Visibility, Collapse, Dragging, and Reset](../../workspace-and-navigation/panel-layout/panel-layout.mdx)).
+'''
+
+[[block]]
+key = "e01e716cef04b29c"
+type = "mdxJsxFlowElement"
+origin = '''
+<img
+  src={require('./assets/02-creative-center-entry.webp').default}
+  alt="在图像转换的创意中心右侧找到透明镀层设置面板，以及顶栏的面板控件入口"
+/>
+'''
+translate = '''
+<img
+  src={require('./assets/02-creative-center-entry.webp').default}
+  alt="Finding Transparent Coating Settings in Converter > Creative Center and Panel Controls in the top bar"
+/>
+'''
+
+[[block]]
 key = "d45479cedb5b6e3d"
 type = "mdxJsxFlowElement"
 origin = '''
@@ -56,33 +102,78 @@ translate = '''
 '''
 
 [[block]]
-key = "52497ea27b2a0962"
+key = "645c685a98c5de35"
 type = "heading"
 origin = '''
-## 镀层高度
+## 镀层高度与整层计算
 '''
 translate = '''
-## Coating height
+## Coating height and whole-layer rounding
 '''
 
 [[block]]
-key = "7be94a9a22450f54"
+key = "97371c68232142d0"
 type = "paragraph"
 origin = '''
-可选高度为 **0.04、0.08、0.12 mm**，默认值为 **0.08 mm**。由于打印按整层堆叠，软件会将“镀层高度 ÷ 当前模型层高”四舍五入并至少保留 1 层，最终物理厚度等于**完整层数 × 当前模型层高**。
+滑块范围为 **0.04–0.12 mm**，步进 **0.02 mm**，默认值为 **0.08 mm**。由于打印按整层堆叠，软件会将“镀层高度 ÷ 当前模型层高”四舍五入并至少保留 1 层，最终物理厚度等于**完整层数 × 当前模型层高**。
 '''
 translate = '''
-Available heights are **0.04, 0.08, and 0.12 mm** (default **0.08 mm**). Because prints build in whole layers, Lumina divides the selected coating height by the active model layer height, rounds to the nearest whole number (minimum one layer), and outputs an effective thickness of `complete layers × model layer height`.
+The slider runs from **0.04 to 0.12 mm** in **0.02 mm** steps, defaulting to **0.08 mm**. Because prints build in whole layers, Lumina divides the chosen coating height by the active model layer height, rounds to the nearest whole number (minimum 1 layer), and outputs an effective thickness of **complete layers × model layer height**.
 '''
 
 [[block]]
-key = "5f4def6900bb7fee"
-type = "paragraph"
+key = "a507655659ce9e21"
+type = "list"
+composite = true
 origin = '''
-例如当模型层高为 0.08 mm 时，选择 0.04 mm 会生成 1 层（实际 0.08 mm），选择 0.12 mm 会生成 2 层（实际 0.16 mm）。需要精确控制物理厚度时，建议选择当前层高的整数倍。
+{{a507655659ce9e21-4b0e8e26821d00c7}}
+{{a507655659ce9e21-e6dedcb8916bc007}}
 '''
 translate = '''
-For example, with a 0.08 mm model layer height, selecting 0.04 mm produces one 0.08 mm layer, while selecting 0.12 mm produces two layers (0.16 mm). Choose an exact multiple of the active layer height when you want a specific physical thickness.
+{{a507655659ce9e21-4b0e8e26821d00c7}}
+{{a507655659ce9e21-e6dedcb8916bc007}}
+'''
+
+[[block]]
+key = "a507655659ce9e21-4b0e8e26821d00c7"
+type = "listItem"
+composite = true
+origin = '''
+- {{a507655659ce9e21-4b0e8e26821d00c7-8cd1be120efd9ecb}}
+'''
+translate = '''
+- {{a507655659ce9e21-4b0e8e26821d00c7-8cd1be120efd9ecb}}
+'''
+
+[[block]]
+key = "a507655659ce9e21-4b0e8e26821d00c7-8cd1be120efd9ecb"
+type = "paragraph"
+origin = '''
+例如模型层高为 `0.08 mm` 时，选择 `0.04 mm` 会生成 `1` 层（实际 `0.08 mm`），选择 `0.12 mm` 会生成 `2` 层（实际 `0.16 mm`）。
+'''
+translate = '''
+For example, with a `0.08 mm` model layer height, selecting `0.04 mm` prints `1` layer (`0.08 mm` actual), whereas selecting `0.12 mm` prints `2` layers (`0.16 mm` actual).
+'''
+
+[[block]]
+key = "a507655659ce9e21-e6dedcb8916bc007"
+type = "listItem"
+composite = true
+origin = '''
+- {{a507655659ce9e21-e6dedcb8916bc007-be20a6759736c56f}}
+'''
+translate = '''
+- {{a507655659ce9e21-e6dedcb8916bc007-be20a6759736c56f}}
+'''
+
+[[block]]
+key = "a507655659ce9e21-e6dedcb8916bc007-be20a6759736c56f"
+type = "paragraph"
+origin = '''
+需要精确控制层数和厚度时，建议直接设为当前模型层高的整数倍，并始终在切片预览里核对实际生成的层数。
+'''
+translate = '''
+When you need a specific layer count or thickness, pick an exact multiple of the active model layer height and verify the actual layer count in slicer preview.
 '''
 
 [[block]]
@@ -106,31 +197,240 @@ translate = '''
 '''
 
 [[block]]
-key = "3f0a8ff34b03cdf3"
+key = "7bce2202767ee3c3"
 type = "paragraph"
 origin = '''
-**Coating** 生成在模型底面外侧，刚导入切片软件时可能位于打印板平面下方——此时对象列表中虽能看到该对象，但切片器会忽略热床以下的部分。
+透明镀层的位置跟随作品显色面朝向：
 '''
 translate = '''
-Because **Coating** is generated outside the model's bottom face, it can import slightly below the build plate—visible in the object list, yet omitted from sliced toolpaths.
+Coating placement follows the viewing-face orientation of the print:
 '''
 
 [[block]]
-key = "698b06b64d0f141b"
-type = "paragraph"
+key = "889554a64e8cb81f"
+type = "list"
+composite = true
 origin = '''
-导入后请选中整个模型组合，执行“放置到热床”或“自动摆放”再重新切片，随后在首层预览中确认透明耗材走线已正常生成。
+{{889554a64e8cb81f-de0eb5dd19bf3a7f}}
+{{889554a64e8cb81f-b88cb62cd273e5ca}}
 '''
 translate = '''
-Select the complete model assembly, run **Place on Bed** or **Auto Arrange**, and slice again. Then check Layer 1 to verify that the transparent-filament toolpath is present.
+{{889554a64e8cb81f-de0eb5dd19bf3a7f}}
+{{889554a64e8cb81f-b88cb62cd273e5ca}}
 '''
 
 [[block]]
-key = "44cb93fde9a04fc5"
-type = "paragraph"
+key = "889554a64e8cb81f-de0eb5dd19bf3a7f"
+type = "listItem"
+composite = true
 origin = '''
-日常打印常搭配透明 PETG 等耗材。不同材料组合的打印温度与层间结合力存在差异，正式打印前建议先打小样验证结合效果。
+- {{889554a64e8cb81f-de0eb5dd19bf3a7f-01fbeca9be216039}}
 '''
 translate = '''
-Materials such as transparent PETG are a popular choice; print a small test sample first to dial in temperatures and verify interlayer adhesion with your color filaments.
+- {{889554a64e8cb81f-de0eb5dd19bf3a7f-01fbeca9be216039}}
+'''
+
+[[block]]
+key = "889554a64e8cb81f-de0eb5dd19bf3a7f-01fbeca9be216039"
+type = "paragraph"
+origin = '''
+**观赏面朝下（默认）**：**Coating** 生成在模型底面外侧，刚导入切片软件时可能位于打印板平面下方——对象列表里能看到 `Coating`，但切片器会忽略热床以下的部分。导入后请**选中整个模型组合**，执行“放置到热床”或“自动摆放”再重新切片，随后在首层预览中确认透明耗材走线已正常生成。
+'''
+translate = '''
+**Viewing face down (default)**: **Coating** sits outside the bottom surface and may initially appear below the build plate when imported—the object list shows `Coating`, but the slicer ignores geometry below the bed. Select the **entire assembly**, run **Place on Face** or **Auto Arrange**, re-slice, and confirm clear filament toolpaths appear on the first layer(s).
+'''
+
+[[block]]
+key = "889554a64e8cb81f-b88cb62cd273e5ca"
+type = "listItem"
+composite = true
+origin = '''
+- {{889554a64e8cb81f-b88cb62cd273e5ca-4f67411bac265185}}
+'''
+translate = '''
+- {{889554a64e8cb81f-b88cb62cd273e5ca-4f67411bac265185}}
+'''
+
+[[block]]
+key = "889554a64e8cb81f-b88cb62cd273e5ca-4f67411bac265185"
+type = "paragraph"
+origin = '''
+**观赏面朝上**：**Coating** 生成在最顶层显色面外侧。切片软件里通常用浅灰色示意该透明耗材槽位，按实际槽位装入透明耗材，并在顶层切片预览中核对覆盖范围即可。
+'''
+translate = '''
+**Viewing face up**: **Coating** sits on top of the final color layers. Slicers display this slot in light gray by default—load transparent filament into that mapped slot and verify top-layer coverage in preview.
+'''
+
+[[block]]
+key = "4beeec21eee3cad9"
+type = "heading"
+origin = '''
+## 不同供料方式的上料与换料步骤
+'''
+translate = '''
+## Loading and filament-swap workflows by supply setup
+'''
+
+[[block]]
+key = "42b1b35ac487aa95"
+type = "paragraph"
+origin = '''
+在切片器里把整个模型组合放到热床上、并将 **Coating** 映射到透明耗材后，先点击切片并拖动层滑块，**逐层确认最后一层 Coating 的实际层号**，再按机器供料方式准备换料：
+'''
+translate = '''
+After placing the full assembly on the build plate and mapping **Coating** to a transparent filament, slice and scrub through the layer preview to **confirm the exact final Coating layer number**, then follow the workflow matching your printer setup:
+'''
+
+[[block]]
+key = "1f0b4ae393a62f43"
+type = "mdxJsxFlowElement"
+origin = '''
+<img
+  src={require('./assets/03-coating-swap-workflow.webp').default}
+  alt="说明示意图：单喷头外挂手换、独立副头与自动多料仓三种透明镀层上料方式及层高分界核对"
+/>
+'''
+translate = '''
+<img
+  src={require('./assets/03-coating-swap-workflow.webp').default}
+  alt="Explanatory diagram comparing single-nozzle manual pause, dual-extruder mapping, and automatic AMS supply for transparent coating"
+/>
+'''
+
+[[block]]
+key = "4bdbf57e65539a2a"
+type = "heading"
+origin = '''
+### 1. 单喷头 + 外挂单卷手换（如四槽多料仓外加一卷透明料）
+'''
+translate = '''
+### 1. Single nozzle + external clear spool (e.g., 4-slot AMS plus one external clear roll)
+'''
+
+[[block]]
+key = "14d937ec8f3a9c10"
+type = "list"
+composite = true
+origin = '''
+{{14d937ec8f3a9c10-be67ca81896ace68}}
+{{14d937ec8f3a9c10-6be89986e3749c67}}
+{{14d937ec8f3a9c10-768cd9fb25458702}}
+'''
+translate = '''
+{{14d937ec8f3a9c10-be67ca81896ace68}}
+{{14d937ec8f3a9c10-6be89986e3749c67}}
+{{14d937ec8f3a9c10-768cd9fb25458702}}
+'''
+
+[[block]]
+key = "14d937ec8f3a9c10-be67ca81896ace68"
+type = "listItem"
+composite = true
+origin = '''
+1. {{14d937ec8f3a9c10-be67ca81896ace68-5da72a5fc86d3fe1}}
+'''
+translate = '''
+1. {{14d937ec8f3a9c10-be67ca81896ace68-5da72a5fc86d3fe1}}
+'''
+
+[[block]]
+key = "14d937ec8f3a9c10-be67ca81896ace68-5da72a5fc86d3fe1"
+type = "paragraph"
+origin = '''
+先核对当前机型与固件是否支持外挂单卷与多料仓（如 AMS）之间的中途暂停换料。
+'''
+translate = '''
+Confirm first whether your exact printer model and firmware support pausing mid-print to switch between an external spool and a multi-material unit (such as AMS).
+'''
+
+[[block]]
+key = "14d937ec8f3a9c10-6be89986e3749c67"
+type = "listItem"
+composite = true
+origin = '''
+2. {{14d937ec8f3a9c10-6be89986e3749c67-2f33c6cfe313fa59}}
+'''
+translate = '''
+2. {{14d937ec8f3a9c10-6be89986e3749c67-2f33c6cfe313fa59}}
+'''
+
+[[block]]
+key = "14d937ec8f3a9c10-6be89986e3749c67-2f33c6cfe313fa59"
+type = "paragraph"
+origin = '''
+切片后逐层查看预览，记下**最后一层 Coating** 与**第一层彩色显色层**的分界层号——不要默认镀层只占第 1 层（例如 `0.08 mm` 层高配 `0.12 mm` 镀层实际会占 2 层）。
+'''
+translate = '''
+Step through sliced preview layer by layer to note the exact boundary between the **last Coating layer** and the **first color layer**—do not assume coating is only layer 1 (for example, `0.12 mm` coating at `0.08 mm` layer height occupies 2 layers).
+'''
+
+[[block]]
+key = "14d937ec8f3a9c10-768cd9fb25458702"
+type = "listItem"
+composite = true
+origin = '''
+3. {{14d937ec8f3a9c10-768cd9fb25458702-7fa7146404692ea7}}
+'''
+translate = '''
+3. {{14d937ec8f3a9c10-768cd9fb25458702-7fa7146404692ea7}}
+'''
+
+[[block]]
+key = "14d937ec8f3a9c10-768cd9fb25458702-7fa7146404692ea7"
+type = "paragraph"
+origin = '''
+核实机型与固件的暂停规则后，在镀层结束后插入暂停，开打时先由外挂料架送入透明料，暂停后按机身提示退料并切回多料仓继续打印彩色层。
+'''
+translate = '''
+Once your printer and firmware pause rules are verified, insert a pause right after the final Coating layer, start with the external transparent spool, then unload and switch back to the multi-material unit at the pause to finish the color layers.
+'''
+
+[[block]]
+key = "e8905a2834634d04"
+type = "heading"
+origin = '''
+### 2. 独立双头 / 多头副喷头
+'''
+translate = '''
+### 2. Independent dual-extruder / multi-toolhead nozzle
+'''
+
+[[block]]
+key = "cd807d674de887c4"
+type = "paragraph"
+origin = '''
+将透明耗材单独装入副喷头或独立热端，直接在对象列表中把 **Coating** 映射到该喷头对应的项目耗材。切片预览中确认主副喷头温度与首层高度一致即可，无需中途手动暂停。
+'''
+translate = '''
+Load transparent filament onto the dedicated secondary nozzle and assign the **Coating** object directly to that extruder. Confirm nozzle temperatures and first-layer height in sliced preview—no manual pause is required.
+'''
+
+[[block]]
+key = "d31ef3412ecdfbb2"
+type = "heading"
+origin = '''
+### 3. 全自动多料仓（AMS 等）
+'''
+translate = '''
+### 3. Automated multi-material system (AMS, etc.)
+'''
+
+[[block]]
+key = "a954c1bbe3afb9cd"
+type = "paragraph"
+origin = '''
+将透明耗材与彩色耗材一并装入自动多料仓，把 **Coating** 映射到装有透明料的物理槽位，切片后逐层检查镀层与显色层的切换位置与冲刷设置即可。
+'''
+translate = '''
+Load transparent and color spools into auto-fed slots, map **Coating** to the clear physical slot, and verify layer transition and flushing settings in sliced preview.
+'''
+
+[[block]]
+key = "d27b8401071546d1"
+type = "paragraph"
+origin = '''
+日常打印常搭配透明 PLA 或透明 PETG 等耗材。不同材料组合（尤其是跨材质搭配）的打印温度与层间结合力存在差异，正式打印前建议先打小样验证结合效果。
+'''
+translate = '''
+Clear PLA and clear PETG are common choices. Because print temperatures and interlayer adhesion vary across materials (especially when mixing polymer types), run a small test sample before committing to a full-size print.
 '''

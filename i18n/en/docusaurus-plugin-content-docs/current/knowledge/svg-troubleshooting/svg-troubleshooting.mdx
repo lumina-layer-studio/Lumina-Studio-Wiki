@@ -132,6 +132,43 @@ Processing time scales with anchor-point and path count rather than file size—
 5. Rasterize photographic or heavily textured backdrops.
 6. Confirm a clean preview at standard size before enabling Large Format Mode or Batch processing.
 
+## Symptom 7: Source art looks clean in High-Fidelity, but Vector slicing leaves tiny dots or pinholes on the base
+
+If the same artwork looks fine in High-Fidelity mode, yet switching to Vector mode produces scattered tiny dots, pinholes, or hairline gaps on the base after slicing, do not jump straight to word-of-mouth tweaks. Run a three-stage comparison under fixed conditions first:
+
+### 1. Lock three variables and compare source SVG, preview, and sliced toolpaths
+
+Keep the **final physical size, exact layer number, and filament palette** identical, then inspect in order:
+
+1. **Source SVG file**: zoom into the exact spot in a vector editor to see whether adjacent paths leave hairline gaps, unmerged overlapping edges, or tiny stray fragments;
+2. **Lumina conversion preview**: check whether the dots or pinholes are already visible in Lumina's 2D preview;
+3. **Slicer toolpath preview**: verify whether the slicer is extruding isolated stray color dots or leaving tiny empty holes where the backing shows through.
+
+### 2. Handle stray isolated color blocks separately from enclosed pinholes
+
+- **Stray isolated color blocks**: if tiny foreign-colored fragments exist inside the source SVG, delete those fragments or union adjacent same-color paths in your vector editor; hole compensation will not remove separate painted blocks;
+- **Enclosed pinholes or hairline gaps**: if tiny enclosed voids between adjacent paths expose the backing during slicing, test **SVG hole compensation**.
+
+### 3. Enable SVG hole compensation and check for sealed intentional holes
+
+Location: **Settings → Conversion & Quality → SVG hole compensation** (off by default). The switch is enabled only when **Vector** mode is active, every input file is an SVG, and Cloisonné is turned off.
+
+<img
+  src={require('./assets/svg-hole-compensation-setting.webp').default}
+  alt="SVG hole compensation toggle under Settings > Conversion & Quality with Maximum hole area and Maximum thin-gap width inputs"
+/>
+
+When turned on, two physical-size thresholds control which enclosed internal gaps are filled:
+
+- **Maximum hole area (mm²)** (default `0.5`): fills enclosed interior holes at or below this area; set to `0` to disable area filtering.
+- **Maximum thin-gap width (mm)** (default `0.1`): estimates width from hole area and perimeter to close long, narrow enclosed gaps; set to `0` to disable thin-gap filtering.
+
+Any enclosed void meeting either criterion is filled using neighboring colors. Outer silhouettes are not expanded and the original SVG file is not modified.
+
+:::warning[Inspect text counters, hanging holes, and narrow slits after enabling]
+SVG hole compensation closes enclosed voids purely by physical geometry thresholds—it is not an automatic fix for every artifact. After turning it on, re-run preview and inspect sliced toolpaths closely to verify that **letter counters (`O`, `A`, `B`, `e`), hanging holes, cutouts, and intentional narrow slits** were not sealed by mistake. If needed, lower the thresholds or turn the toggle off and repair the paths directly in your vector editor.
+:::
+
 ## Isolating the culprit with a minimal SVG
 
 <img

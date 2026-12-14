@@ -1,5 +1,5 @@
 [metadata]
-reviewed_source = "cc6af19a17f9888a70d98e37864c42f10233569ed3261fb57426ff5579f1a4de"
+reviewed_source = "3a537cd7943c791475405c477f5ab1635374c1c2b5cd31e31bcd79d2d2dbb035"
 
 [[block]]
 key = "4938421e702150b9"
@@ -348,6 +348,132 @@ translate = '''
 '''
 
 [[block]]
+key = "e598427a58a478c9"
+type = "heading"
+origin = '''
+## 三类转 SVG 入口怎么区分（找不到截图参数时先看这里）
+'''
+translate = '''
+## Comparing the three image-to-SVG entries (missing options in screenshots)
+'''
+
+[[block]]
+key = "448f5f951f0e35c1"
+type = "paragraph"
+origin = '''
+社区里常同时讨论三种位图转 SVG 的方式：**内置“图像转矢量”**、**创意工坊扩展**（例如社区模块 `community.img2svg` 等）以及**群机器人**。三者的选项面板和发布节奏相互独立：
+'''
+translate = '''
+Community discussions often mix screenshots from three separate image-to-SVG tools: the **built-in Vectorizer**, **Creative Workshop extensions** (such as community module `community.img2svg`), and the **community group bot**. Their controls and release schedules are independent:
+'''
+
+[[block]]
+key = "d1aae62729b4c69b"
+type = "table"
+origin = '''
+| 入口类型 | 运行平台 | 版本与准备状态 | 处理位置 | 输出去向 |
+| --- | --- | --- | --- | --- |
+| 内置[图像转矢量](../../vector-and-extraction/vectorizer-overview/vectorizer-overview.mdx) | 桌面版 / 网页版 | 随主程序版本更新，打开即用 | 本机或对应后端 | 下载 SVG 或一键送入“图像转换” |
+| 创意工坊扩展（本页） | 社区与本机后端模块需桌面版 | 取决于主程序版本、模块版本号及四阶段环境准备状态 | 本机托管后端 | 导出文件或授权直接送入“图像转换” |
+| 社区群机器人 | 群聊窗口 | 由群机器人服务端独立维护 | 外部上游服务 | 群内回传文件，手动下载后再导入 |
+'''
+translate = '''
+| Entry | Platform | Version & setup state | Where it runs | Output handoff |
+| --- | --- | --- | --- | --- |
+| Built-in [Vectorizer](../../vector-and-extraction/vectorizer-overview/vectorizer-overview.mdx) | Desktop / Web | Ships with main app; ready immediately | Local or backing server | Download SVG or send directly to Converter |
+| Workshop extension (this page) | Desktop required for community & local-backend modules | Depends on main app version, module version, and 4-stage backend setup | Local managed backend | Export file or hand off directly to Converter |
+| Community group bot | Group chat | Managed separately by bot server | External upstream service | Returned in chat; download and import manually |
+'''
+
+[[block]]
+key = "2ad52b20f3c43d7c"
+type = "paragraph"
+origin = '''
+如果发现别人的截图里有自己界面找不到的参数：
+'''
+translate = '''
+If someone's screenshot shows parameters missing from your screen:
+'''
+
+[[block]]
+key = "0a902445f6d58f9d"
+type = "list"
+composite = true
+origin = '''
+{{0a902445f6d58f9d-965bbfb7dfe5b8a2}}
+{{0a902445f6d58f9d-1bfecc6a3e18c7ed}}
+{{0a902445f6d58f9d-22b09529c2e3f89d}}
+'''
+translate = '''
+{{0a902445f6d58f9d-965bbfb7dfe5b8a2}}
+{{0a902445f6d58f9d-1bfecc6a3e18c7ed}}
+{{0a902445f6d58f9d-22b09529c2e3f89d}}
+'''
+
+[[block]]
+key = "0a902445f6d58f9d-965bbfb7dfe5b8a2"
+type = "listItem"
+composite = true
+origin = '''
+1. {{0a902445f6d58f9d-965bbfb7dfe5b8a2-de7593d9503238b7}}
+'''
+translate = '''
+1. {{0a902445f6d58f9d-965bbfb7dfe5b8a2-de7593d9503238b7}}
+'''
+
+[[block]]
+key = "0a902445f6d58f9d-965bbfb7dfe5b8a2-de7593d9503238b7"
+type = "paragraph"
+origin = '''
+先核对截图来自内置“图像转矢量”、某个创意工坊模块还是群机器人；
+'''
+translate = '''
+Confirm whether the screenshot came from the built-in Vectorizer, a specific Workshop module, or the group bot;
+'''
+
+[[block]]
+key = "0a902445f6d58f9d-1bfecc6a3e18c7ed"
+type = "listItem"
+composite = true
+origin = '''
+2. {{0a902445f6d58f9d-1bfecc6a3e18c7ed-2d8c4510a919ae86}}
+'''
+translate = '''
+2. {{0a902445f6d58f9d-1bfecc6a3e18c7ed-2d8c4510a919ae86}}
+'''
+
+[[block]]
+key = "0a902445f6d58f9d-1bfecc6a3e18c7ed-2d8c4510a919ae86"
+type = "paragraph"
+origin = '''
+确认自己的主程序版本与模块版本是否为已公开发布版本（仍在开发讨论中的内测参数不会出现在当前正式版中）；
+'''
+translate = '''
+Check your main app version and module version against the public release status (in-discussion or beta parameters do not appear in the current stable build);
+'''
+
+[[block]]
+key = "0a902445f6d58f9d-22b09529c2e3f89d"
+type = "listItem"
+composite = true
+origin = '''
+3. {{0a902445f6d58f9d-22b09529c2e3f89d-8e15c16afd62cc2b}}
+'''
+translate = '''
+3. {{0a902445f6d58f9d-22b09529c2e3f89d-8e15c16afd62cc2b}}
+'''
+
+[[block]]
+key = "0a902445f6d58f9d-22b09529c2e3f89d-8e15c16afd62cc2b"
+type = "paragraph"
+origin = '''
+如果只是群机器人报上游服务失败，直接改用本机内置“图像转矢量”或桌面端创意工坊模块即可，不需要重装桌面端 Lumina Studio。
+'''
+translate = '''
+If the group bot reports an upstream failure, switch to the local built-in Vectorizer or a desktop Workshop module—do not reinstall desktop Lumina Studio for a group bot error.
+'''
+
+[[block]]
 key = "a37fc4f850b65dfb"
 type = "heading"
 origin = '''
@@ -486,33 +612,56 @@ translate = '''
 '''
 
 [[block]]
-key = "10dfab05fdef66b8"
+key = "47c46357c3994ab3"
 type = "list"
 composite = true
 origin = '''
-{{10dfab05fdef66b8-7078f38eda2a88f7}}
-{{10dfab05fdef66b8-bbe6fbf38765004a}}
-{{10dfab05fdef66b8-086bf3625c3d2166}}
+{{47c46357c3994ab3-0b7efb273d7d5895}}
+{{47c46357c3994ab3-7078f38eda2a88f7}}
+{{47c46357c3994ab3-bbe6fbf38765004a}}
+{{47c46357c3994ab3-086bf3625c3d2166}}
 '''
 translate = '''
-{{10dfab05fdef66b8-7078f38eda2a88f7}}
-{{10dfab05fdef66b8-bbe6fbf38765004a}}
-{{10dfab05fdef66b8-086bf3625c3d2166}}
+{{47c46357c3994ab3-0b7efb273d7d5895}}
+{{47c46357c3994ab3-7078f38eda2a88f7}}
+{{47c46357c3994ab3-bbe6fbf38765004a}}
+{{47c46357c3994ab3-086bf3625c3d2166}}
 '''
 
 [[block]]
-key = "10dfab05fdef66b8-7078f38eda2a88f7"
+key = "47c46357c3994ab3-0b7efb273d7d5895"
 type = "listItem"
 composite = true
 origin = '''
-- {{10dfab05fdef66b8-7078f38eda2a88f7-746a9c0be78b6342}}
+- {{47c46357c3994ab3-0b7efb273d7d5895-3478a48759f22e9e}}
 '''
 translate = '''
-- {{10dfab05fdef66b8-7078f38eda2a88f7-746a9c0be78b6342}}
+- {{47c46357c3994ab3-0b7efb273d7d5895-3478a48759f22e9e}}
 '''
 
 [[block]]
-key = "10dfab05fdef66b8-7078f38eda2a88f7-746a9c0be78b6342"
+key = "47c46357c3994ab3-0b7efb273d7d5895-3478a48759f22e9e"
+type = "paragraph"
+origin = '''
+[缓存管理与磁盘空间占用](../../settings-import-export/cache-maintenance/cache-maintenance.mdx)
+'''
+translate = '''
+[Cache Maintenance & Disk Storage Overview](../../settings-import-export/cache-maintenance/cache-maintenance.mdx)
+'''
+
+[[block]]
+key = "47c46357c3994ab3-7078f38eda2a88f7"
+type = "listItem"
+composite = true
+origin = '''
+- {{47c46357c3994ab3-7078f38eda2a88f7-746a9c0be78b6342}}
+'''
+translate = '''
+- {{47c46357c3994ab3-7078f38eda2a88f7-746a9c0be78b6342}}
+'''
+
+[[block]]
+key = "47c46357c3994ab3-7078f38eda2a88f7-746a9c0be78b6342"
 type = "paragraph"
 origin = '''
 [导航、语言、主题与连接状态](../navigation-and-status/navigation-and-status.mdx)
@@ -522,18 +671,18 @@ translate = '''
 '''
 
 [[block]]
-key = "10dfab05fdef66b8-bbe6fbf38765004a"
+key = "47c46357c3994ab3-bbe6fbf38765004a"
 type = "listItem"
 composite = true
 origin = '''
-- {{10dfab05fdef66b8-bbe6fbf38765004a-fbaed8e5747d9a10}}
+- {{47c46357c3994ab3-bbe6fbf38765004a-fbaed8e5747d9a10}}
 '''
 translate = '''
-- {{10dfab05fdef66b8-bbe6fbf38765004a-fbaed8e5747d9a10}}
+- {{47c46357c3994ab3-bbe6fbf38765004a-fbaed8e5747d9a10}}
 '''
 
 [[block]]
-key = "10dfab05fdef66b8-bbe6fbf38765004a-fbaed8e5747d9a10"
+key = "47c46357c3994ab3-bbe6fbf38765004a-fbaed8e5747d9a10"
 type = "paragraph"
 origin = '''
 [保存项目与分享卡](../../../knowledge/share-card-json/share-card-json.mdx)
@@ -543,18 +692,18 @@ translate = '''
 '''
 
 [[block]]
-key = "10dfab05fdef66b8-086bf3625c3d2166"
+key = "47c46357c3994ab3-086bf3625c3d2166"
 type = "listItem"
 composite = true
 origin = '''
-- {{10dfab05fdef66b8-086bf3625c3d2166-e15381b05d633c48}}
+- {{47c46357c3994ab3-086bf3625c3d2166-e15381b05d633c48}}
 '''
 translate = '''
-- {{10dfab05fdef66b8-086bf3625c3d2166-e15381b05d633c48}}
+- {{47c46357c3994ab3-086bf3625c3d2166-e15381b05d633c48}}
 '''
 
 [[block]]
-key = "10dfab05fdef66b8-086bf3625c3d2166-e15381b05d633c48"
+key = "47c46357c3994ab3-086bf3625c3d2166-e15381b05d633c48"
 type = "paragraph"
 origin = '''
 [导入与导出耗材](../../materials-and-recipes/material-import-export/material-import-export.mdx)

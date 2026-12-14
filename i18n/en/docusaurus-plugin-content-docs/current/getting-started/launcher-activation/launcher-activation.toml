@@ -1,5 +1,5 @@
 [metadata]
-reviewed_source = "1b6a88a666f697625786cac2d12e34f14dad24c0585b88d92d30f37133faf319"
+reviewed_source = "2151bb9c6ccf10f71b36c888c2ce79e1c91a49e43dcf326b8679bd781e18ed8b"
 
 [[block]]
 key = "1316211cf949a56a"
@@ -1205,6 +1205,183 @@ origin = '''
 '''
 translate = '''
 Update Lumina Launcher to version `0.1.19` or newer. Current builds include browser-based Patreon sign-in and automatically repair Windows runtime sandbox permissions in custom installation folders or directories previously created under administrator privileges, while preserving your local materials and settings.
+'''
+
+[[block]]
+key = "2968ffe5e25de263"
+type = "heading"
+origin = '''
+### macOS 上换了几个启动器安装包还是打不开，应该先核对什么？
+'''
+translate = '''
+### Lumina Launcher will not open on macOS—what should I check first?
+'''
+
+[[block]]
+key = "9e5db8640e4b9f18"
+type = "paragraph"
+origin = '''
+macOS 端无法启动时，请先分清是“启动器本身打不开”还是“启动器能开但主程序起不来”，并按下面 6 项逐一核对。**不要使用绕过 macOS 系统安全校验的第三方命令或脚本**：
+'''
+translate = '''
+When startup fails on macOS, first separate whether Lumina Launcher itself fails to open or whether the Launcher opens while the main Lumina Studio app fails to start. Check these 6 items in order—**do not use third-party commands or scripts that bypass macOS security checks**:
+'''
+
+[[block]]
+key = "74566ec57bd5ad22"
+type = "list"
+composite = true
+origin = '''
+{{74566ec57bd5ad22-c9fc7a041edcf546}}
+{{74566ec57bd5ad22-778e495a24144165}}
+{{74566ec57bd5ad22-326b9b6a1c76af53}}
+{{74566ec57bd5ad22-f4f3bb82ec79bd27}}
+{{74566ec57bd5ad22-f027e06859abe99b}}
+{{74566ec57bd5ad22-eda5bfb00f1dab2d}}
+'''
+translate = '''
+{{74566ec57bd5ad22-c9fc7a041edcf546}}
+{{74566ec57bd5ad22-778e495a24144165}}
+{{74566ec57bd5ad22-326b9b6a1c76af53}}
+{{74566ec57bd5ad22-f4f3bb82ec79bd27}}
+{{74566ec57bd5ad22-f027e06859abe99b}}
+{{74566ec57bd5ad22-eda5bfb00f1dab2d}}
+'''
+
+[[block]]
+key = "74566ec57bd5ad22-c9fc7a041edcf546"
+type = "listItem"
+composite = true
+origin = '''
+1. {{74566ec57bd5ad22-c9fc7a041edcf546-2d184f0168a4b5f4}}
+'''
+translate = '''
+1. {{74566ec57bd5ad22-c9fc7a041edcf546-2d184f0168a4b5f4}}
+'''
+
+[[block]]
+key = "74566ec57bd5ad22-c9fc7a041edcf546-2d184f0168a4b5f4"
+type = "paragraph"
+origin = '''
+**芯片架构**：确认电脑是否为 Apple Silicon（M 系列芯片）。当前 macOS 打包版面向 Apple Silicon，Intel 芯片 Mac 不适用该架构包；
+'''
+translate = '''
+**Chip architecture**: confirm the Mac uses Apple Silicon (M-series). Current packaged macOS builds target Apple Silicon and do not run on Intel Macs;
+'''
+
+[[block]]
+key = "74566ec57bd5ad22-778e495a24144165"
+type = "listItem"
+composite = true
+origin = '''
+2. {{74566ec57bd5ad22-778e495a24144165-9ca88f8389305f38}}
+'''
+translate = '''
+2. {{74566ec57bd5ad22-778e495a24144165-9ca88f8389305f38}}
+'''
+
+[[block]]
+key = "74566ec57bd5ad22-778e495a24144165-9ca88f8389305f38"
+type = "paragraph"
+origin = '''
+**macOS 系统版本**：确认当前系统版本满足新版运行要求（现行版本要求 **macOS 15 及以上**）；
+'''
+translate = '''
+**macOS version**: confirm the operating system meets current build requirements (current builds require **macOS 15 or newer**);
+'''
+
+[[block]]
+key = "74566ec57bd5ad22-326b9b6a1c76af53"
+type = "listItem"
+composite = true
+origin = '''
+3. {{74566ec57bd5ad22-326b9b6a1c76af53-ba21ed875f6b4370}}
+'''
+translate = '''
+3. {{74566ec57bd5ad22-326b9b6a1c76af53-ba21ed875f6b4370}}
+'''
+
+[[block]]
+key = "74566ec57bd5ad22-326b9b6a1c76af53-ba21ed875f6b4370"
+type = "paragraph"
+origin = '''
+**安装包来源与安装位置**：确认从官方渠道或官方夸克网盘下载，并将应用完整拖入“应用程序”文件夹后打开，不要直接在挂载的 `.dmg` 镜像里运行；
+'''
+translate = '''
+**Installer source and install folder**: confirm the package came from an official download channel and was dragged into the `Applications` folder rather than launched directly from a mounted `.dmg` image;
+'''
+
+[[block]]
+key = "74566ec57bd5ad22-f4f3bb82ec79bd27"
+type = "listItem"
+composite = true
+origin = '''
+4. {{74566ec57bd5ad22-f4f3bb82ec79bd27-d78f66556f937ac3}}
+'''
+translate = '''
+4. {{74566ec57bd5ad22-f4f3bb82ec79bd27-d78f66556f937ac3}}
+'''
+
+[[block]]
+key = "74566ec57bd5ad22-f4f3bb82ec79bd27-d78f66556f937ac3"
+type = "paragraph"
+origin = '''
+**系统弹窗原文**：完整截取系统提示弹窗上的每一行文字，不要只口头转述“打不开”；
+'''
+translate = '''
+**Exact system dialog text**: take a full screenshot showing every line of the macOS prompt instead of summarizing it as "won't open";
+'''
+
+[[block]]
+key = "74566ec57bd5ad22-f027e06859abe99b"
+type = "listItem"
+composite = true
+origin = '''
+5. {{74566ec57bd5ad22-f027e06859abe99b-f4fb585b401a399c}}
+'''
+translate = '''
+5. {{74566ec57bd5ad22-f027e06859abe99b-f4fb585b401a399c}}
+'''
+
+[[block]]
+key = "74566ec57bd5ad22-f027e06859abe99b-f4fb585b401a399c"
+type = "paragraph"
+origin = '''
+**启动器能否打开**：确认双击 Lumina Launcher 后是否能进入启动器界面，还是完全无响应或立刻报错退出；
+'''
+translate = '''
+**Whether the Launcher opens**: check whether double-clicking Lumina Launcher reaches the Launcher home screen, does nothing, or exits immediately with an error;
+'''
+
+[[block]]
+key = "74566ec57bd5ad22-eda5bfb00f1dab2d"
+type = "listItem"
+composite = true
+origin = '''
+6. {{74566ec57bd5ad22-eda5bfb00f1dab2d-912de3e298935431}}
+'''
+translate = '''
+6. {{74566ec57bd5ad22-eda5bfb00f1dab2d-912de3e298935431}}
+'''
+
+[[block]]
+key = "74566ec57bd5ad22-eda5bfb00f1dab2d-912de3e298935431"
+type = "paragraph"
+origin = '''
+**主程序能否启动**：如果启动器本身能正常打开，再确认在启动器里点击“启动 Lumina”时是否报错、闪退或卡住。
+'''
+translate = '''
+**Whether the main app launches**: if the Launcher opens normally, note whether clicking **Launch Lumina** triggers an error, crashes, or hangs.
+'''
+
+[[block]]
+key = "3a71e95fd3393b09"
+type = "paragraph"
+origin = '''
+如果按前 3 项核对无误仍无法打开，请将上述 6 项信息与完整系统弹窗截图一并发给官方支持定位原因。
+'''
+translate = '''
+If the first three checks pass and startup still fails, include all 6 details and a full screenshot of any macOS dialog when contacting support.
 '''
 
 [[block]]

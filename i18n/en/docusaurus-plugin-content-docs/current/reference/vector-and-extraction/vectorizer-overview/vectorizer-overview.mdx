@@ -51,6 +51,21 @@ Clicking **Send to Image Converter** loads the generated SVG directly into **Ima
 
 Generated SVGs are held at a temporary download URL for 20 minutes, and navigating away from **Image Vectorizer** clears the current session preview—download any SVG you plan to keep.
 
+## Built-in Vectorizer vs. Workshop extensions vs. group bot
+
+Three different tools in the Lumina ecosystem can convert bitmaps to SVG, each with its own release cycle, execution environment, and parameter panel. If someone's screenshot shows options you do not see, check which entry it came from first:
+
+| Aspect | Built-in Vectorizer (this page) | Creative Workshop extensions (e.g., `community.img2svg`) | Community group bot |
+| --- | --- | --- | --- |
+| Entry & platform | Top nav **Vectorizer** (desktop and web) | Top nav [Creative Workshop](../../workspace-and-navigation/creative-workshop/creative-workshop.mdx) (community and local-backend modules require desktop) | Bot command in community group chats |
+| Version dependency | Updates with the main Lumina Studio build | Depends on both **main app version** and **module version** | Maintained independently by the bot service |
+| Model & runtime setup | Bundled with the app; ready immediately | Prepares Python, libraries, and model weights in staged setup on first run | No local installation needed |
+| Where processing runs | Desktop host or backing server | Isolated local backend process on desktop | External upstream bot server |
+| Output handoff | **Download SVG** or one-click **Send to Converter** | Export from module or hand off directly into **Converter** when authorized | Sent back in chat; download manually and import into Lumina |
+
+- **Missing options seen in another screenshot**: confirm whether the screenshot came from the built-in Vectorizer or a specific Workshop module, then check your main app version and module version. Experimental controls still under discussion or beta testing do not appear in the current public release.
+- **Group bot reports an upstream failure or timeout**: that reflects the external bot service only—do not reinstall desktop Lumina Studio. Retry later or switch to the built-in Vectorizer or a desktop Workshop extension locally.
+
 ## Parameter reference
 
 - [Colors, Smoothness, and Detail](../vectorizer-color-and-detail/vectorizer-color-and-detail.mdx)

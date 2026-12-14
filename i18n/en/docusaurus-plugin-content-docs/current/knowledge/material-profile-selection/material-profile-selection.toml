@@ -1,5 +1,5 @@
 [metadata]
-reviewed_source = "0dde60e99d4754bf080435bf37f5a4ffd7a27bf856562265bf70448563369a0c"
+reviewed_source = "b25d4c8bc17eb95cae587c3454156240bde75e0cb76e6634667978340d30fd30"
 
 [[block]]
 key = "85b6edfe52c9917b"
@@ -161,6 +161,366 @@ origin = '''
 '''
 translate = '''
 Each conversion uses one active Source Type at a time. Whenever you switch sources, click **Preview** again to compute fresh recipes for the new palette.
+'''
+
+[[block]]
+key = "92b2cd479b12048d"
+type = "heading"
+origin = '''
+## 实例：面对一排同名“红色”，如何从选料核对到切片槽位
+'''
+translate = '''
+## Worked example: choosing among multiple red profiles down to the slicer slot
+'''
+
+[[block]]
+key = "41ac2f0351dada02"
+type = "paragraph"
+origin = '''
+在云端或本地库里看到同品牌、名字都很接近的多份“红色”档案时，容易同时混淆“旧版固定四色模式”“不同系列的单卷档案”以及“切片器屏幕显示色”。按下面五步顺序核对即可理清：
+'''
+translate = '''
+When you see several similarly named "Red" profiles from the same brand in the cloud or local library, it is easy to mix up fixed legacy 4-color modes, single-spool material profiles from different product lines, and slicer display swatches. Check these five steps in order:
+'''
+
+[[block]]
+key = "3b2fdafb48dd97a1"
+type = "list"
+composite = true
+origin = '''
+{{3b2fdafb48dd97a1-dbce82cb841b9e05}}
+{{3b2fdafb48dd97a1-3c255de5166432d5}}
+{{3b2fdafb48dd97a1-8407eb3609bab51b}}
+{{3b2fdafb48dd97a1-a146ea501c171395}}
+{{3b2fdafb48dd97a1-2f9e0aa6b9dabe11}}
+'''
+translate = '''
+{{3b2fdafb48dd97a1-dbce82cb841b9e05}}
+{{3b2fdafb48dd97a1-3c255de5166432d5}}
+{{3b2fdafb48dd97a1-8407eb3609bab51b}}
+{{3b2fdafb48dd97a1-a146ea501c171395}}
+{{3b2fdafb48dd97a1-2f9e0aa6b9dabe11}}
+'''
+
+[[block]]
+key = "3b2fdafb48dd97a1-dbce82cb841b9e05"
+type = "listItem"
+composite = true
+origin = '''
+1. {{3b2fdafb48dd97a1-dbce82cb841b9e05-ec9d172a985c0381}}
+   {{3b2fdafb48dd97a1-dbce82cb841b9e05-db1ef8eb9911ec8f}}
+'''
+translate = '''
+1. {{3b2fdafb48dd97a1-dbce82cb841b9e05-ec9d172a985c0381}}
+   {{3b2fdafb48dd97a1-dbce82cb841b9e05-db1ef8eb9911ec8f}}
+'''
+
+[[block]]
+key = "3b2fdafb48dd97a1-dbce82cb841b9e05-ec9d172a985c0381"
+type = "paragraph"
+origin = '''
+**先分清色彩来源：经典 LUT 还是单卷耗材档案**
+'''
+translate = '''
+**Separate the color data source first: Classic LUT vs. single-spool Material Profile**
+'''
+
+[[block]]
+key = "3b2fdafb48dd97a1-dbce82cb841b9e05-db1ef8eb9911ec8f"
+type = "list"
+composite = true
+origin = '''
+{{3b2fdafb48dd97a1-dbce82cb841b9e05-db1ef8eb9911ec8f-1266baf357ff3040}}
+{{3b2fdafb48dd97a1-dbce82cb841b9e05-db1ef8eb9911ec8f-72c678e90ef1dc63}}
+'''
+translate = '''
+{{3b2fdafb48dd97a1-dbce82cb841b9e05-db1ef8eb9911ec8f-1266baf357ff3040}}
+{{3b2fdafb48dd97a1-dbce82cb841b9e05-db1ef8eb9911ec8f-72c678e90ef1dc63}}
+'''
+
+[[block]]
+key = "3b2fdafb48dd97a1-dbce82cb841b9e05-db1ef8eb9911ec8f-1266baf357ff3040"
+type = "listItem"
+composite = true
+origin = '''
+- {{3b2fdafb48dd97a1-dbce82cb841b9e05-db1ef8eb9911ec8f-1266baf357ff3040-0192d7c7d3bb32d5}}
+'''
+translate = '''
+- {{3b2fdafb48dd97a1-dbce82cb841b9e05-db1ef8eb9911ec8f-1266baf357ff3040-0192d7c7d3bb32d5}}
+'''
+
+[[block]]
+key = "3b2fdafb48dd97a1-dbce82cb841b9e05-db1ef8eb9911ec8f-1266baf357ff3040-0192d7c7d3bb32d5"
+type = "paragraph"
+origin = '''
+如果你在找早期固定的四色模式或既有的整套配方表，把色彩数据来源切到**经典 LUT**；
+'''
+translate = '''
+If you are looking for an older fixed 4-color preset or an existing multi-color lookup table, switch the color data source to **Classic LUT**;
+'''
+
+[[block]]
+key = "3b2fdafb48dd97a1-dbce82cb841b9e05-db1ef8eb9911ec8f-72c678e90ef1dc63"
+type = "listItem"
+composite = true
+origin = '''
+- {{3b2fdafb48dd97a1-dbce82cb841b9e05-db1ef8eb9911ec8f-72c678e90ef1dc63-9eb12c6b03d13332}}
+'''
+translate = '''
+- {{3b2fdafb48dd97a1-dbce82cb841b9e05-db1ef8eb9911ec8f-72c678e90ef1dc63-9eb12c6b03d13332}}
+'''
+
+[[block]]
+key = "3b2fdafb48dd97a1-dbce82cb841b9e05-db1ef8eb9911ec8f-72c678e90ef1dc63-9eb12c6b03d13332"
+type = "paragraph"
+origin = '''
+如果想按手头真实线盘自由搭配任意颜色组合，保持**耗材档案**。
+'''
+translate = '''
+If you want to combine your own individual spools freely, stay on **Material Archive**.
+'''
+
+[[block]]
+key = "3b2fdafb48dd97a1-3c255de5166432d5"
+type = "listItem"
+composite = true
+origin = '''
+2. {{3b2fdafb48dd97a1-3c255de5166432d5-4e1a8f224cbe23b8}}
+   {{3b2fdafb48dd97a1-3c255de5166432d5-053454ccfee2a154}}
+'''
+translate = '''
+2. {{3b2fdafb48dd97a1-3c255de5166432d5-4e1a8f224cbe23b8}}
+   {{3b2fdafb48dd97a1-3c255de5166432d5-053454ccfee2a154}}
+'''
+
+[[block]]
+key = "3b2fdafb48dd97a1-3c255de5166432d5-4e1a8f224cbe23b8"
+type = "paragraph"
+origin = '''
+**在云端详情页核对 6 项档案信息**
+'''
+translate = '''
+**Verify 6 fields in the cloud detail view**
+'''
+
+[[block]]
+key = "3b2fdafb48dd97a1-3c255de5166432d5-053454ccfee2a154"
+type = "list"
+composite = true
+origin = '''
+{{3b2fdafb48dd97a1-3c255de5166432d5-053454ccfee2a154-629a436c10776d57}}
+{{3b2fdafb48dd97a1-3c255de5166432d5-053454ccfee2a154-d8a723c0a86f3055}}
+'''
+translate = '''
+{{3b2fdafb48dd97a1-3c255de5166432d5-053454ccfee2a154-629a436c10776d57}}
+{{3b2fdafb48dd97a1-3c255de5166432d5-053454ccfee2a154-d8a723c0a86f3055}}
+'''
+
+[[block]]
+key = "3b2fdafb48dd97a1-3c255de5166432d5-053454ccfee2a154-629a436c10776d57"
+type = "listItem"
+composite = true
+origin = '''
+- {{3b2fdafb48dd97a1-3c255de5166432d5-053454ccfee2a154-629a436c10776d57-86f75e554c1d331c}}
+'''
+translate = '''
+- {{3b2fdafb48dd97a1-3c255de5166432d5-053454ccfee2a154-629a436c10776d57-86f75e554c1d331c}}
+'''
+
+[[block]]
+key = "3b2fdafb48dd97a1-3c255de5166432d5-053454ccfee2a154-629a436c10776d57-86f75e554c1d331c"
+type = "paragraph"
+origin = '''
+点开同名的红色条目，不要只看缩略色块，逐一核对：**具体商品系列**（例如 Basic 与哑光/丝绸的区别）、**作者**、**修订记录**、**验证次数**、**校准层高**，以及并列展示的**白底与黑底梯度卡实拍图**。
+'''
+translate = '''
+Open each similarly named red entry instead of picking by thumbnail swatch alone. Compare the **product series** (such as Basic vs. Matte or Silk), **author**, **revision history**, **verification count**, **calibrated layer height**, and the side-by-side **white-base and black-base gradient card photos**.
+'''
+
+[[block]]
+key = "3b2fdafb48dd97a1-3c255de5166432d5-053454ccfee2a154-d8a723c0a86f3055"
+type = "listItem"
+composite = true
+origin = '''
+- {{3b2fdafb48dd97a1-3c255de5166432d5-053454ccfee2a154-d8a723c0a86f3055-0c61dfa306a7ba04}}
+'''
+translate = '''
+- {{3b2fdafb48dd97a1-3c255de5166432d5-053454ccfee2a154-d8a723c0a86f3055-0c61dfa306a7ba04}}
+'''
+
+[[block]]
+key = "3b2fdafb48dd97a1-3c255de5166432d5-053454ccfee2a154-d8a723c0a86f3055-0c61dfa306a7ba04"
+type = "paragraph"
+origin = '''
+熟悉某位贡献者的测量习惯可以当作辅助线索，但 Wiki 不设默认推荐作者名单，最终仍以线材规格和试打结果为准。
+'''
+translate = '''
+Recognizing a contributor whose workflow matches yours can be a helpful clue, but this Wiki does not keep a default recommended author list—always verify against your exact filament specs and a test print.
+'''
+
+[[block]]
+key = "3b2fdafb48dd97a1-8407eb3609bab51b"
+type = "listItem"
+composite = true
+origin = '''
+3. {{3b2fdafb48dd97a1-8407eb3609bab51b-c31079f0bb75ea42}}
+   {{3b2fdafb48dd97a1-8407eb3609bab51b-cd1f4a84b87725af}}
+'''
+translate = '''
+3. {{3b2fdafb48dd97a1-8407eb3609bab51b-c31079f0bb75ea42}}
+   {{3b2fdafb48dd97a1-8407eb3609bab51b-cd1f4a84b87725af}}
+'''
+
+[[block]]
+key = "3b2fdafb48dd97a1-8407eb3609bab51b-c31079f0bb75ea42"
+type = "paragraph"
+origin = '''
+**下载后回到本地选择器勾选，确认预览没选错色系**
+'''
+translate = '''
+**Check the profile in the local picker and verify the preview hue**
+'''
+
+[[block]]
+key = "3b2fdafb48dd97a1-8407eb3609bab51b-cd1f4a84b87725af"
+type = "list"
+composite = true
+origin = '''
+{{3b2fdafb48dd97a1-8407eb3609bab51b-cd1f4a84b87725af-cd1f4a84b87725af}}
+'''
+translate = '''
+{{3b2fdafb48dd97a1-8407eb3609bab51b-cd1f4a84b87725af-cd1f4a84b87725af}}
+'''
+
+[[block]]
+key = "3b2fdafb48dd97a1-8407eb3609bab51b-cd1f4a84b87725af-cd1f4a84b87725af"
+type = "listItem"
+composite = true
+origin = '''
+- {{3b2fdafb48dd97a1-8407eb3609bab51b-cd1f4a84b87725af-cd1f4a84b87725af-61d64b911073ef9b}}
+'''
+translate = '''
+- {{3b2fdafb48dd97a1-8407eb3609bab51b-cd1f4a84b87725af-cd1f4a84b87725af-61d64b911073ef9b}}
+'''
+
+[[block]]
+key = "3b2fdafb48dd97a1-8407eb3609bab51b-cd1f4a84b87725af-cd1f4a84b87725af-61d64b911073ef9b"
+type = "paragraph"
+origin = '''
+在云端点击“下载到本地”只负责把档案装进本地库，不会自动替换当前配色；回到转换页的本地选择器勾选刚装好的红色档案，再点“预览”。如果误把正红换成品红，预览阶段就能看出色相整体跑偏。
+'''
+translate = '''
+Clicking **Download to Local** only installs the archive into your local library; it does not swap your active converter palette. Return to the Converter local picker, select the newly downloaded red profile, and click **Preview**. If red was accidentally replaced by magenta, the hue shift will already show up in preview.
+'''
+
+[[block]]
+key = "3b2fdafb48dd97a1-a146ea501c171395"
+type = "listItem"
+composite = true
+origin = '''
+4. {{3b2fdafb48dd97a1-a146ea501c171395-5dfc93a4fba6188a}}
+   {{3b2fdafb48dd97a1-a146ea501c171395-c56dbd95335e5860}}
+'''
+translate = '''
+4. {{3b2fdafb48dd97a1-a146ea501c171395-5dfc93a4fba6188a}}
+   {{3b2fdafb48dd97a1-a146ea501c171395-c56dbd95335e5860}}
+'''
+
+[[block]]
+key = "3b2fdafb48dd97a1-a146ea501c171395-5dfc93a4fba6188a"
+type = "paragraph"
+origin = '''
+**导出 3MF 后按“对象 → 项目耗材 → 实物槽位”核对**
+'''
+translate = '''
+**Verify object → project filament → physical slot in the slicer**
+'''
+
+[[block]]
+key = "3b2fdafb48dd97a1-a146ea501c171395-c56dbd95335e5860"
+type = "list"
+composite = true
+origin = '''
+{{3b2fdafb48dd97a1-a146ea501c171395-c56dbd95335e5860-c56dbd95335e5860}}
+'''
+translate = '''
+{{3b2fdafb48dd97a1-a146ea501c171395-c56dbd95335e5860-c56dbd95335e5860}}
+'''
+
+[[block]]
+key = "3b2fdafb48dd97a1-a146ea501c171395-c56dbd95335e5860-c56dbd95335e5860"
+type = "listItem"
+composite = true
+origin = '''
+- {{3b2fdafb48dd97a1-a146ea501c171395-c56dbd95335e5860-c56dbd95335e5860-c04de6d4df7700ca}}
+'''
+translate = '''
+- {{3b2fdafb48dd97a1-a146ea501c171395-c56dbd95335e5860-c56dbd95335e5860-c04de6d4df7700ca}}
+'''
+
+[[block]]
+key = "3b2fdafb48dd97a1-a146ea501c171395-c56dbd95335e5860-c56dbd95335e5860-c04de6d4df7700ca"
+type = "paragraph"
+origin = '''
+导入切片软件后，左侧耗材列表里的红色色块**只帮助界面辨认**，不代表打印出来的真实颜色。逐一确认每个红色零件指向对应项目耗材，再把该项目耗材映射到实际装有这卷红色线盘的物理料槽。
+'''
+translate = '''
+Inside the slicer, the red swatch in the project filament list is **for visual identification only** and does not represent printed color accuracy. Confirm each red part points to the intended project filament, then map that project filament to the physical slot loaded with that red spool.
+'''
+
+[[block]]
+key = "3b2fdafb48dd97a1-2f9e0aa6b9dabe11"
+type = "listItem"
+composite = true
+origin = '''
+5. {{3b2fdafb48dd97a1-2f9e0aa6b9dabe11-20ada38cd27549d8}}
+   {{3b2fdafb48dd97a1-2f9e0aa6b9dabe11-4e66f7071aefc973}}
+'''
+translate = '''
+5. {{3b2fdafb48dd97a1-2f9e0aa6b9dabe11-20ada38cd27549d8}}
+   {{3b2fdafb48dd97a1-2f9e0aa6b9dabe11-4e66f7071aefc973}}
+'''
+
+[[block]]
+key = "3b2fdafb48dd97a1-2f9e0aa6b9dabe11-20ada38cd27549d8"
+type = "paragraph"
+origin = '''
+**先打小验证块，仍偏色就为手头线盘单独建档**
+'''
+translate = '''
+**Print a small verification patch first, and calibrate your own spool if it is still off**
+'''
+
+[[block]]
+key = "3b2fdafb48dd97a1-2f9e0aa6b9dabe11-4e66f7071aefc973"
+type = "list"
+composite = true
+origin = '''
+{{3b2fdafb48dd97a1-2f9e0aa6b9dabe11-4e66f7071aefc973-4e66f7071aefc973}}
+'''
+translate = '''
+{{3b2fdafb48dd97a1-2f9e0aa6b9dabe11-4e66f7071aefc973-4e66f7071aefc973}}
+'''
+
+[[block]]
+key = "3b2fdafb48dd97a1-2f9e0aa6b9dabe11-4e66f7071aefc973-4e66f7071aefc973"
+type = "listItem"
+composite = true
+origin = '''
+- {{3b2fdafb48dd97a1-2f9e0aa6b9dabe11-4e66f7071aefc973-4e66f7071aefc973-23d4cbd6d0af8913}}
+'''
+translate = '''
+- {{3b2fdafb48dd97a1-2f9e0aa6b9dabe11-4e66f7071aefc973-4e66f7071aefc973-23d4cbd6d0af8913}}
+'''
+
+[[block]]
+key = "3b2fdafb48dd97a1-2f9e0aa6b9dabe11-4e66f7071aefc973-4e66f7071aefc973-23d4cbd6d0af8913"
+type = "paragraph"
+origin = '''
+正式打印大幅作品前，先用少量颜色打一小块验证色块（或调用软件导出标准验证色卡试打）。如果确认材质、层高和槽位全部无误但实物依然偏色，再按[生成并打印梯度色卡](../../tutorials/gradient-card-generate-print/gradient-card-generate-print.mdx)为手头这卷线盘自建档案。
+'''
+translate = '''
+Before running a full-size print, print a small verification swatch (or export the built-in verification color card from Lumina). If material type, layer height, and slot mapping are all confirmed correct yet the physical print is still noticeably off, build a dedicated profile for your spool using [Generate and Print Gradient Color Cards](../../tutorials/gradient-card-generate-print/gradient-card-generate-print.mdx).
 '''
 
 [[block]]

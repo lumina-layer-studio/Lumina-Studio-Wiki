@@ -1,5 +1,5 @@
 [metadata]
-reviewed_source = "95845f0504125dcf51f2931d1b1e760209c365321a2a5d2b3ceded60eaf6ec11"
+reviewed_source = "6c6a5573570ed6f11c6d6134bd0b7910b9da7118bf4f8cf018d6168381f8eda6"
 
 [[block]]
 key = "6ccc9df920223f01"
@@ -204,6 +204,153 @@ origin = '''
 '''
 translate = '''
 Keep the outer positioning border intact when photographing and cropping the board. During extraction, select the exact color mode and page number used to generate each board, and keep each extraction session limited to photos from the same calibration mode.
+'''
+
+[[block]]
+key = "dd6019a367a9de81"
+type = "heading"
+origin = '''
+## 多盘校准板与擦料塔重叠怎么办？
+'''
+translate = '''
+## What if a multi-plate calibration board collides with the prime tower?
+'''
+
+[[block]]
+key = "c6e89d483f697bd8"
+type = "paragraph"
+origin = '''
+五色扩展或八色模式自动拆分出的第二盘及后续打印盘往往占据较大热床面积，导入切片软件后可能与默认位置的擦料塔碰撞或重叠。**请勿直接缩放校准板来腾出空间**——缩放会同时改变色块尺寸、边框间距与层高比例，导致后续 LUT 提取定位偏移。
+'''
+translate = '''
+Plate 2 and later plates generated in 5-color extended or 8-color mode occupy a large footprint and may overlap the default prime tower position in your slicer. **Never scale down the calibration board to make room**—scaling alters patch size, spacing, and layer height ratios, which breaks LUT extraction alignment.
+'''
+
+[[block]]
+key = "a95a6defe48feb1f"
+type = "mdxJsxFlowElement"
+origin = '''
+<img
+  src={require('./assets/02-prime-tower-clearance.webp').default}
+  alt="说明示意图：多盘校准板撞擦料塔时不要缩放校准板，改为调整擦料塔或分盘"
+/>
+'''
+translate = '''
+<img
+  src={require('./assets/02-prime-tower-clearance.webp').default}
+  alt="Explanatory diagram: keep the calibration board at 100% scale and move, reshape, or split plates instead of shrinking the board"
+/>
+'''
+
+[[block]]
+key = "18e1614d3fe248f2"
+type = "paragraph"
+origin = '''
+保持校准板 100% 原始几何不变，按以下顺序处理：
+'''
+translate = '''
+Keep the calibration board at 100% original geometry and resolve clearance in this order:
+'''
+
+[[block]]
+key = "167c7d73980ce04a"
+type = "list"
+composite = true
+origin = '''
+{{167c7d73980ce04a-2e9f65066d3efa0a}}
+{{167c7d73980ce04a-521b70a222648299}}
+{{167c7d73980ce04a-1543b388d354b669}}
+{{167c7d73980ce04a-1541b18b586272ca}}
+'''
+translate = '''
+{{167c7d73980ce04a-2e9f65066d3efa0a}}
+{{167c7d73980ce04a-521b70a222648299}}
+{{167c7d73980ce04a-1543b388d354b669}}
+{{167c7d73980ce04a-1541b18b586272ca}}
+'''
+
+[[block]]
+key = "167c7d73980ce04a-2e9f65066d3efa0a"
+type = "listItem"
+composite = true
+origin = '''
+1. {{167c7d73980ce04a-2e9f65066d3efa0a-0af6980b20fdea89}}
+'''
+translate = '''
+1. {{167c7d73980ce04a-2e9f65066d3efa0a-0af6980b20fdea89}}
+'''
+
+[[block]]
+key = "167c7d73980ce04a-2e9f65066d3efa0a-0af6980b20fdea89"
+type = "paragraph"
+origin = '''
+**挪动擦料塔位置**：在切片软件的“准备”视图中，将擦料塔拖到校准板四周的空余边缘；
+'''
+translate = '''
+**Reposition the prime tower**: in the slicer's Prepare view, drag the prime tower to an open edge outside the board border;
+'''
+
+[[block]]
+key = "167c7d73980ce04a-521b70a222648299"
+type = "listItem"
+composite = true
+origin = '''
+2. {{167c7d73980ce04a-521b70a222648299-ac207a4cdbd1d7cc}}
+'''
+translate = '''
+2. {{167c7d73980ce04a-521b70a222648299-ac207a4cdbd1d7cc}}
+'''
+
+[[block]]
+key = "167c7d73980ce04a-521b70a222648299-ac207a4cdbd1d7cc"
+type = "paragraph"
+origin = '''
+**调整擦料塔长宽**：在切片设置“其他 → 擦拭塔”中关闭**斜肋外墙**并调大**宽度**，把擦料塔拉成细长窄条（操作图示见[切片教程：调整擦拭塔形状](../../../tutorials/slicer-guide/slicer-guide.mdx#8-调整擦拭塔形状)）；
+'''
+translate = '''
+**Reshape the prime tower**: under **Others → Prime tower**, turn off **Enable rib wall** and increase **Width** to flatten the tower into a slim strip (see [Slicer Guide: Reshape the prime tower](../../../tutorials/slicer-guide/slicer-guide.mdx#step-8-reshape-the-prime-tower));
+'''
+
+[[block]]
+key = "167c7d73980ce04a-1543b388d354b669"
+type = "listItem"
+composite = true
+origin = '''
+3. {{167c7d73980ce04a-1543b388d354b669-99bbc8d41ab0a386}}
+'''
+translate = '''
+3. {{167c7d73980ce04a-1543b388d354b669-99bbc8d41ab0a386}}
+'''
+
+[[block]]
+key = "167c7d73980ce04a-1543b388d354b669-99bbc8d41ab0a386"
+type = "paragraph"
+origin = '''
+**分盘或回 Lumina 重设色块尺寸**：如果单盘仍放不下，将多页对象分到不同打印盘打印；若单张校准板本身超出打印幅面，返回本页面适当调小**色块尺寸**后重新生成，不要在切片器内手动等比缩放；
+'''
+translate = '''
+**Split plates or adjust Patch Size in Lumina**: move extra pages onto separate build plates, or return to this page and reduce **Patch Size** before regenerating rather than scaling inside the slicer;
+'''
+
+[[block]]
+key = "167c7d73980ce04a-1541b18b586272ca"
+type = "listItem"
+composite = true
+origin = '''
+4. {{167c7d73980ce04a-1541b18b586272ca-258dd32dbf364bc3}}
+'''
+translate = '''
+4. {{167c7d73980ce04a-1541b18b586272ca-258dd32dbf364bc3}}
+'''
+
+[[block]]
+key = "167c7d73980ce04a-1541b18b586272ca-258dd32dbf364bc3"
+type = "paragraph"
+origin = '''
+**切片后俯视检查边界**：点击切片并在俯视预览中确认校准板四周定位边界完整、与擦料塔无重叠，且全部路径均在可打印区域内。
+'''
+translate = '''
+**Check top-down sliced preview**: after slicing, inspect the top-down view to confirm the entire calibration border clears the prime tower and stays within the printable area.
 '''
 
 [[block]]

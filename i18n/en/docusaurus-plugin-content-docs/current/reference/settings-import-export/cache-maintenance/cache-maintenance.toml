@@ -1,20 +1,20 @@
 [metadata]
-reviewed_source = "5802c612269d20cab747a8c900302cb2b9e5f04d797c63d9900569e344c656fe"
+reviewed_source = "7ada26f3d94331eec5abf40e8cf2e680c8159cbb9ae56196bc53e657a335af3f"
 
 [[block]]
-key = "34c8d749390342f4"
+key = "aea182ce4401fcbe"
 type = "yaml"
 origin = '''
 ---
 title: "缓存管理"
-description: "清除缓存清理的临时文件、转换会话范围与使用时机。"
+description: "清除缓存清理的临时文件范围，以及系统盘各类缓存、工坊环境、耗材库占用的统一查看、清理代价与路径说明。"
 sidebar_position: 6
 ---
 '''
 translate = '''
 ---
-title: "Cache Management"
-description: "Temporary files and session state removed by Clear Cache, and when to run it."
+title: "Cache Maintenance"
+description: "What Clear Cache removes, plus a unified breakdown of system-drive storage locations, cleanup costs, and path options."
 sidebar_position: 6
 ---
 '''
@@ -30,13 +30,13 @@ translate = '''
 '''
 
 [[block]]
-key = "64b39f8853a7f9c9"
+key = "c66595b58c85f569"
 type = "paragraph"
 origin = '''
-这里清理的是运行中的临时文件与转换会话。耗材组合的穷举、智能或动态层数计算结果，由[求解缓存](../../materials-and-recipes/material-solver-cache/material-solver-cache.mdx)单独管理。
+“设置 → 存储与维护 → 清除缓存”清理的是运行中的临时文件与转换会话。耗材组合的求解结果由[求解缓存](../../materials-and-recipes/material-solver-cache/material-solver-cache.mdx)管理，扩展模块环境与模型由[创意工坊 → 存储](../../workspace-and-navigation/creative-workshop/creative-workshop.mdx)管理。
 '''
 translate = '''
-This operation clears temporary runtime files and conversion sessions. Exhaustive, smart and dynamic-layer calculations for material combinations are managed separately under [Solver cache](../../materials-and-recipes/material-solver-cache/material-solver-cache.mdx).
+**Settings → Storage & Maintenance → Clear Cache** removes runtime temporary files and active conversion sessions. Prebuilt filament-combination solver results are managed under [Solver Cache](../../materials-and-recipes/material-solver-cache/material-solver-cache.mdx), and extension runtimes and models are managed under [Creative Workshop → Storage](../../workspace-and-navigation/creative-workshop/creative-workshop.mdx).
 '''
 
 [[block]]
@@ -66,55 +66,167 @@ translate = '''
 '''
 
 [[block]]
-key = "ca55ac2c43ad313a"
+key = "9bc5a042145cc38b"
 type = "heading"
 origin = '''
-## 清理范围
+## 系统盘空间占用、清理入口与代价对照
 '''
 translate = '''
-## What is cleared
+## System-drive storage overview, cleanup entries, and costs
 '''
 
 [[block]]
-key = "3e7038f1a1a2d31c"
+key = "a962469dd1f5cc49"
 type = "paragraph"
 origin = '''
-执行后，Lumina Studio 会依次清理：
+如果电脑系统盘空间吃紧，不要直接到系统目录里手工删除文件，先按数据类型到对应入口安全清理：
 '''
 translate = '''
-Lumina Studio removes:
+If your system drive is running low on space, avoid deleting internal folders manually. Clear space through the matching in-app page for each data type:
 '''
 
 [[block]]
-key = "c3fed6a2ab1ae62e"
+key = "3a137a3a92c03acc"
+type = "table"
+origin = '''
+| 数据类型 | 查看与清理入口 | 清理或重建代价 | 能否在软件内改路径 |
+| --- | --- | --- | --- |
+| 临时预览与转换会话 | **设置 → 存储与维护 → 清除缓存** | 低：当前未保存的预览与临时下载链接会失效，重新预览即可重建 | 暂不支持 |
+| 耗材组合求解缓存 | **耗材管理 → 求解缓存** | 低：仅删除该组合的预构建求解结果，不删原始耗材档案；下次用到同组合重新计算即可 | 暂不支持 |
+| 创意工坊运行环境、模型与任务数据 | **创意工坊 → 存储**（任务原图副本与中间结果完成 14 天后自动清理，也可随时手动删；卸载保留的模型可单独删除） | 中：删掉模型或运行环境后，下次打开对应模块需重新下载与准备 | 暂不支持 |
+| 用户导出的 3MF、配方卡与工程文件 | 你自己保存文件的本地目录 | 高：删除后无法由软件自动还原，删前先确认备份 | 桌面版可在**设置 → 常规 → 生成文件默认保存位置**修改保存对话框默认打开的文件夹 |
+| 本地耗材库与自测档案 | **耗材管理 → 耗材库** | **极高（不可撤销）**：删除前务必先在耗材库勾选并导出耗材 ZIP 备份 | 暂不支持 |
+'''
+translate = '''
+| Data category | Where to view and clean | Cleanup / rebuild cost | Can path be changed in-app? |
+| --- | --- | --- | --- |
+| Temporary previews and sessions | **Settings → Storage & Maintenance → Clear Cache** | Low: unsaved previews and download links expire and can be regenerated | Not currently supported |
+| Material-combination solver caches | **Material Management → Solver Cache** | Low: deletes prebuilt combination tables only, keeping source material profiles intact; recomputed on next use | Not currently supported |
+| Creative Workshop environments, models, and task data | **Creative Workshop → Storage** (task copies and outputs auto-delete 14 days after completion or can be removed manually; models kept after uninstall can be deleted separately) | Medium: removing models or environments requires re-downloading or preparing them on next launch | Not currently supported |
+| User-exported 3MFs, recipe cards, and projects | Your own chosen folders on disk | High: Lumina cannot automatically restore deleted exports; back up before deleting | Desktop builds let you set **Settings → General → Default save location** for save dialogs |
+| Local Material Library and self-calibrated profiles | **Material Management → Material Library** | **Very high (irreversible)**: export a Material ZIP backup from the library before deleting or wiping | Not currently supported |
+'''
+
+[[block]]
+key = "2bc3def2a0e738dd"
+type = "admonition"
+composite = true
+origin = '''
+:::warning[清理与备份边界]
+{{2bc3def2a0e738dd-3439d86e20851526}}
+:::
+'''
+translate = '''
+:::warning[Cleanup and path boundaries]
+{{2bc3def2a0e738dd-3439d86e20851526}}
+:::
+'''
+
+[[block]]
+key = "2bc3def2a0e738dd-3439d86e20851526"
 type = "list"
 composite = true
 origin = '''
-{{c3fed6a2ab1ae62e-8c2d591c0c29cd6a}}
-{{c3fed6a2ab1ae62e-79012c208e8e0542}}
-{{c3fed6a2ab1ae62e-9d9922173746c1ef}}
-{{c3fed6a2ab1ae62e-90d2b62ffb2136b3}}
+{{2bc3def2a0e738dd-3439d86e20851526-e22a7414c62bd793}}
+{{2bc3def2a0e738dd-3439d86e20851526-9f22a903255751c7}}
 '''
 translate = '''
-{{c3fed6a2ab1ae62e-8c2d591c0c29cd6a}}
-{{c3fed6a2ab1ae62e-79012c208e8e0542}}
-{{c3fed6a2ab1ae62e-9d9922173746c1ef}}
-{{c3fed6a2ab1ae62e-90d2b62ffb2136b3}}
+{{2bc3def2a0e738dd-3439d86e20851526-e22a7414c62bd793}}
+{{2bc3def2a0e738dd-3439d86e20851526-9f22a903255751c7}}
 '''
 
 [[block]]
-key = "c3fed6a2ab1ae62e-8c2d591c0c29cd6a"
+key = "2bc3def2a0e738dd-3439d86e20851526-e22a7414c62bd793"
 type = "listItem"
 composite = true
 origin = '''
-- {{c3fed6a2ab1ae62e-8c2d591c0c29cd6a-ceac6ff96742e08f}}
+- {{2bc3def2a0e738dd-3439d86e20851526-e22a7414c62bd793-23467f1aac7ff93b}}
 '''
 translate = '''
-- {{c3fed6a2ab1ae62e-8c2d591c0c29cd6a-ceac6ff96742e08f}}
+- {{2bc3def2a0e738dd-3439d86e20851526-e22a7414c62bd793-23467f1aac7ff93b}}
 '''
 
 [[block]]
-key = "c3fed6a2ab1ae62e-8c2d591c0c29cd6a-ceac6ff96742e08f"
+key = "2bc3def2a0e738dd-3439d86e20851526-e22a7414c62bd793-23467f1aac7ff93b"
+type = "paragraph"
+origin = '''
+做大范围清理、重装系统或更换电脑前，先到[耗材库](../../materials-and-recipes/material-library/material-library.mdx)把自测与常用耗材导出成 ZIP 备份，并妥善保存你自己的 3MF、原图和分享卡工程。
+'''
+translate = '''
+Before large cleanups, OS reinstalls, or switching computers, export your self-calibrated and favorite profiles as a ZIP backup from the [Material Library](../../materials-and-recipes/material-library/material-library.mdx) and archive your own 3MF, source artwork, and share-card files.
+'''
+
+[[block]]
+key = "2bc3def2a0e738dd-3439d86e20851526-9f22a903255751c7"
+type = "listItem"
+composite = true
+origin = '''
+- {{2bc3def2a0e738dd-3439d86e20851526-9f22a903255751c7-4f0c060d50c4b7cb}}
+'''
+translate = '''
+- {{2bc3def2a0e738dd-3439d86e20851526-9f22a903255751c7-4f0c060d50c4b7cb}}
+'''
+
+[[block]]
+key = "2bc3def2a0e738dd-3439d86e20851526-9f22a903255751c7-4f0c060d50c4b7cb"
+type = "paragraph"
+origin = '''
+当前公开版本仅支持在桌面端的“设置 → 常规 → 生成文件默认保存位置”调整保存对话框默认打开的目录，**该设置不会搬迁内部运行缓存、求解缓存、工坊环境或本地耗材库**。在未支持应用内迁移路径前，请勿自行手工搬移系统盘里的内部数据目录，以免导致环境损坏或耗材读取失败。
+'''
+translate = '''
+Current public desktop builds only allow customizing **Settings → General → Default save location** (the default folder opened by export save dialogs); **it does not relocate internal runtime caches, solver caches, Workshop environments, or the local Material Library**. Until an in-app migration option is verified and released, do not manually move internal folders on the system drive, as broken paths can corrupt environments or prevent profiles from loading.
+'''
+
+[[block]]
+key = "644a9645077d8d95"
+type = "heading"
+origin = '''
+## “清除缓存”的具体清理范围
+'''
+translate = '''
+## What Clear Cache removes
+'''
+
+[[block]]
+key = "f0e2ed92a5720603"
+type = "paragraph"
+origin = '''
+点击“设置 → 存储与维护 → 清除缓存”后，Lumina Studio 会依次清理：
+'''
+translate = '''
+Clicking **Settings → Storage & Maintenance → Clear Cache** clears the following in order:
+'''
+
+[[block]]
+key = "0279574513d42f57"
+type = "list"
+composite = true
+origin = '''
+{{0279574513d42f57-8c2d591c0c29cd6a}}
+{{0279574513d42f57-79012c208e8e0542}}
+{{0279574513d42f57-e0bf67eb9383f882}}
+{{0279574513d42f57-f982dd148500298a}}
+'''
+translate = '''
+{{0279574513d42f57-8c2d591c0c29cd6a}}
+{{0279574513d42f57-79012c208e8e0542}}
+{{0279574513d42f57-e0bf67eb9383f882}}
+{{0279574513d42f57-f982dd148500298a}}
+'''
+
+[[block]]
+key = "0279574513d42f57-8c2d591c0c29cd6a"
+type = "listItem"
+composite = true
+origin = '''
+- {{0279574513d42f57-8c2d591c0c29cd6a-ceac6ff96742e08f}}
+'''
+translate = '''
+- {{0279574513d42f57-8c2d591c0c29cd6a-ceac6ff96742e08f}}
+'''
+
+[[block]]
+key = "0279574513d42f57-8c2d591c0c29cd6a-ceac6ff96742e08f"
 type = "paragraph"
 origin = '''
 文件注册表记录的临时文件。
@@ -124,18 +236,18 @@ Temporary files tracked by the file registry.
 '''
 
 [[block]]
-key = "c3fed6a2ab1ae62e-79012c208e8e0542"
+key = "0279574513d42f57-79012c208e8e0542"
 type = "listItem"
 composite = true
 origin = '''
-- {{c3fed6a2ab1ae62e-79012c208e8e0542-efe36018ff782ff7}}
+- {{0279574513d42f57-79012c208e8e0542-efe36018ff782ff7}}
 '''
 translate = '''
-- {{c3fed6a2ab1ae62e-79012c208e8e0542-efe36018ff782ff7}}
+- {{0279574513d42f57-79012c208e8e0542-efe36018ff782ff7}}
 '''
 
 [[block]]
-key = "c3fed6a2ab1ae62e-79012c208e8e0542-efe36018ff782ff7"
+key = "0279574513d42f57-79012c208e8e0542-efe36018ff782ff7"
 type = "paragraph"
 origin = '''
 当前活动转换会话及其关联临时文件。
@@ -145,55 +257,55 @@ Active conversion sessions and their associated temporary files.
 '''
 
 [[block]]
-key = "c3fed6a2ab1ae62e-9d9922173746c1ef"
+key = "0279574513d42f57-e0bf67eb9383f882"
 type = "listItem"
 composite = true
 origin = '''
-- {{c3fed6a2ab1ae62e-9d9922173746c1ef-1121730907aeee01}}
+- {{0279574513d42f57-e0bf67eb9383f882-58fac95f86bbb829}}
 '''
 translate = '''
-- {{c3fed6a2ab1ae62e-9d9922173746c1ef-1121730907aeee01}}
+- {{0279574513d42f57-e0bf67eb9383f882-58fac95f86bbb829}}
 '''
 
 [[block]]
-key = "c3fed6a2ab1ae62e-9d9922173746c1ef-1121730907aeee01"
+key = "0279574513d42f57-e0bf67eb9383f882-58fac95f86bbb829"
 type = "paragraph"
 origin = '''
-输出目录 `temp` 与 `models` 下的运行时文件。
+运行期临时目录中的模型与中间产物文件。
 '''
 translate = '''
-Runtime files inside the output `temp` and `models` directories.
+Temporary runtime models and intermediate artifacts.
 '''
 
 [[block]]
-key = "c3fed6a2ab1ae62e-90d2b62ffb2136b3"
+key = "0279574513d42f57-f982dd148500298a"
 type = "listItem"
 composite = true
 origin = '''
-- {{c3fed6a2ab1ae62e-90d2b62ffb2136b3-c4372d71120ccf27}}
+- {{0279574513d42f57-f982dd148500298a-5556f834f3660d05}}
 '''
 translate = '''
-- {{c3fed6a2ab1ae62e-90d2b62ffb2136b3-c4372d71120ccf27}}
+- {{0279574513d42f57-f982dd148500298a-5556f834f3660d05}}
 '''
 
 [[block]]
-key = "c3fed6a2ab1ae62e-90d2b62ffb2136b3-c4372d71120ccf27"
+key = "0279574513d42f57-f982dd148500298a-5556f834f3660d05"
 type = "paragraph"
 origin = '''
-输出目录顶层可清理的 3MF、GLB、PNG、JPG 和 TXT 文件。
+输出目录顶层可清理的临时 3MF、GLB、PNG、JPG 和 TXT 文件。
 '''
 translate = '''
-Cleanable 3MF, GLB, PNG, JPG, and TXT files at the root of the output directory.
+Cleanable temporary 3MF, GLB, PNG, JPG, and TXT files in the top-level output folder.
 '''
 
 [[block]]
-key = "e90f7e3ae1ec9bbf"
+key = "ed026e0539c87786"
 type = "paragraph"
 origin = '''
-受保护的统计数据与缓存 LUT 会被保留；耗材库、导入的正式 LUT 源文件以及软件系统设置也不会被清理。
+受保护的统计数据与缓存 LUT 会被保留；耗材库、导入的正式 LUT 源文件、创意工坊运行环境以及软件系统设置也不会被此按钮清理。
 '''
 translate = '''
-Protected statistics and cached LUT data are preserved, along with your material libraries, imported source LUTs, and application settings.
+Protected statistics and cached LUTs are kept; the Material Library, imported LUT files, Creative Workshop environments, and application settings are never deleted by this button.
 '''
 
 [[block]]

@@ -23,6 +23,23 @@ In Lumina 2.0, **Color Data Source** offers **Material Archive** and **Classic L
 
 Each conversion uses one active Source Type at a time. Whenever you switch sources, click **Preview** again to compute fresh recipes for the new palette.
 
+## Worked example: choosing among multiple red profiles down to the slicer slot
+
+When you see several similarly named "Red" profiles from the same brand in the cloud or local library, it is easy to mix up fixed legacy 4-color modes, single-spool material profiles from different product lines, and slicer display swatches. Check these five steps in order:
+
+1. **Separate the color data source first: Classic LUT vs. single-spool Material Profile**
+   - If you are looking for an older fixed 4-color preset or an existing multi-color lookup table, switch the color data source to **Classic LUT**;
+   - If you want to combine your own individual spools freely, stay on **Material Archive**.
+2. **Verify 6 fields in the cloud detail view**
+   - Open each similarly named red entry instead of picking by thumbnail swatch alone. Compare the **product series** (such as Basic vs. Matte or Silk), **author**, **revision history**, **verification count**, **calibrated layer height**, and the side-by-side **white-base and black-base gradient card photos**.
+   - Recognizing a contributor whose workflow matches yours can be a helpful clue, but this Wiki does not keep a default recommended author list—always verify against your exact filament specs and a test print.
+3. **Check the profile in the local picker and verify the preview hue**
+   - Clicking **Download to Local** only installs the archive into your local library; it does not swap your active converter palette. Return to the Converter local picker, select the newly downloaded red profile, and click **Preview**. If red was accidentally replaced by magenta, the hue shift will already show up in preview.
+4. **Verify object → project filament → physical slot in the slicer**
+   - Inside the slicer, the red swatch in the project filament list is **for visual identification only** and does not represent printed color accuracy. Confirm each red part points to the intended project filament, then map that project filament to the physical slot loaded with that red spool.
+5. **Print a small verification patch first, and calibrate your own spool if it is still off**
+   - Before running a full-size print, print a small verification swatch (or export the built-in verification color card from Lumina). If material type, layer height, and slot mapping are all confirmed correct yet the physical print is still noticeably off, build a dedicated profile for your spool using [Generate and Print Gradient Color Cards](../../tutorials/gradient-card-generate-print/gradient-card-generate-print.mdx).
+
 ## Material Archive: flexible palettes for Lumina 2.0
 
 Each Material Archive captures how a single spool transmits and reflects light across printed gradient cards over white and black backings. During conversion, you pick whichever single-spool archives you want from the Material Library, then set **Color Layers**, **Layer Height**, and **Base Plate Material** for your artwork.
