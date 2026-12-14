@@ -1,5 +1,5 @@
 [metadata]
-reviewed_source = "26c3d0aa7ef2ce93d482926951e174eb3e55849daddd11028ef84ffa55c68afc"
+reviewed_source = "84258c651a938138f1589919fdb57ac3cd84298b9f57dc3f72ee1c822d0feb85"
 
 [[block]]
 key = "20bd17a0a5d625e4"
@@ -377,6 +377,103 @@ origin = '''
 '''
 translate = '''
 Generated SVGs are held at a temporary download URL for 20 minutes, and navigating away from **Image Vectorizer** clears the current session preview—download any SVG you plan to keep.
+'''
+
+[[block]]
+key = "2db89466de2eb0ce"
+type = "heading"
+origin = '''
+## 与工坊扩展、群机器人怎么区分？
+'''
+translate = '''
+## Built-in Vectorizer vs. Workshop extensions vs. group bot
+'''
+
+[[block]]
+key = "50c9f0ba91787af6"
+type = "paragraph"
+origin = '''
+Lumina 生态里有三种常见方式都能把位图转成 SVG，它们的版本来源、运行位置和参数界面各不相同。如果你在别人截图中看到了自己界面里没有的选项，先对照下表确认属于哪一个入口：
+'''
+translate = '''
+Three different tools in the Lumina ecosystem can convert bitmaps to SVG, each with its own release cycle, execution environment, and parameter panel. If someone's screenshot shows options you do not see, check which entry it came from first:
+'''
+
+[[block]]
+key = "e61b85eba913cbf0"
+type = "table"
+origin = '''
+| 对比项 | 内置“图像转矢量”（本页） | 创意工坊扩展（如 `community.img2svg` 等） | 社区群机器人 |
+| --- | --- | --- | --- |
+| 入口与平台 | 主导航“图像转矢量”（桌面版与网页版均可用） | 主导航[创意工坊](../../workspace-and-navigation/creative-workshop/creative-workshop.mdx)（需桌面版运行社区与本机后端模块） | 社群聊天窗口中的机器人指令 |
+| 版本依赖 | 随 Lumina 主程序版本同步更新 | 同时受**主程序版本**与**该模块自身版本号**影响 | 由群机器人服务端独立维护 |
+| 模型与环境准备 | 随软件内置，打开即用，无需另装运行环境 | 首次使用按阶段准备 Python 环境、依赖库与模型文件 | 无需本机安装环境 |
+| 处理位置 | 桌面本机或对应服务端后端 | 桌面本机隔离后端进程 | 群机器人上游服务器 |
+| 输出去向 | 直接“下载 SVG”或一键“发送到图像转换” | 模块界面导出，或通过授权交接直接送入“图像转换” | 在群内回传文件，需手动下载后再导入 Lumina |
+'''
+translate = '''
+| Aspect | Built-in Vectorizer (this page) | Creative Workshop extensions (e.g., `community.img2svg`) | Community group bot |
+| --- | --- | --- | --- |
+| Entry & platform | Top nav **Vectorizer** (desktop and web) | Top nav [Creative Workshop](../../workspace-and-navigation/creative-workshop/creative-workshop.mdx) (community and local-backend modules require desktop) | Bot command in community group chats |
+| Version dependency | Updates with the main Lumina Studio build | Depends on both **main app version** and **module version** | Maintained independently by the bot service |
+| Model & runtime setup | Bundled with the app; ready immediately | Prepares Python, libraries, and model weights in staged setup on first run | No local installation needed |
+| Where processing runs | Desktop host or backing server | Isolated local backend process on desktop | External upstream bot server |
+| Output handoff | **Download SVG** or one-click **Send to Converter** | Export from module or hand off directly into **Converter** when authorized | Sent back in chat; download manually and import into Lumina |
+'''
+
+[[block]]
+key = "631b6951296f16e3"
+type = "list"
+composite = true
+origin = '''
+{{631b6951296f16e3-a44d8119dc459ef5}}
+{{631b6951296f16e3-ff0a072d22ab073d}}
+'''
+translate = '''
+{{631b6951296f16e3-a44d8119dc459ef5}}
+{{631b6951296f16e3-ff0a072d22ab073d}}
+'''
+
+[[block]]
+key = "631b6951296f16e3-a44d8119dc459ef5"
+type = "listItem"
+composite = true
+origin = '''
+- {{631b6951296f16e3-a44d8119dc459ef5-be352a98d0174196}}
+'''
+translate = '''
+- {{631b6951296f16e3-a44d8119dc459ef5-be352a98d0174196}}
+'''
+
+[[block]]
+key = "631b6951296f16e3-a44d8119dc459ef5-be352a98d0174196"
+type = "paragraph"
+origin = '''
+**找不到截图里的参数**：先确认对方用的是内置“图像转矢量”还是某个工坊模块，再核对主程序版本与模块版本号；社区讨论中尚未合入正式版的测试选项不会出现在当前正式版界面中。
+'''
+translate = '''
+**Missing options seen in another screenshot**: confirm whether the screenshot came from the built-in Vectorizer or a specific Workshop module, then check your main app version and module version. Experimental controls still under discussion or beta testing do not appear in the current public release.
+'''
+
+[[block]]
+key = "631b6951296f16e3-ff0a072d22ab073d"
+type = "listItem"
+composite = true
+origin = '''
+- {{631b6951296f16e3-ff0a072d22ab073d-4fb79cecbe2abc05}}
+'''
+translate = '''
+- {{631b6951296f16e3-ff0a072d22ab073d-4fb79cecbe2abc05}}
+'''
+
+[[block]]
+key = "631b6951296f16e3-ff0a072d22ab073d-4fb79cecbe2abc05"
+type = "paragraph"
+origin = '''
+**群机器人提示上游失败或超时**：这属于群机器人外部服务状态，不需要重装桌面端 Lumina Studio；可直接改用本页内置“图像转矢量”或桌面端创意工坊扩展在本地完成转换。
+'''
+translate = '''
+**Group bot reports an upstream failure or timeout**: that reflects the external bot service only—do not reinstall desktop Lumina Studio. Retry later or switch to the built-in Vectorizer or a desktop Workshop extension locally.
 '''
 
 [[block]]

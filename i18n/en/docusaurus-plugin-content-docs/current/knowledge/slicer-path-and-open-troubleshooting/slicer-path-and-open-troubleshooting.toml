@@ -1,6 +1,6 @@
 [metadata]
 migration_layout = "preserved English structure; root blocks retain grouped or omitted source sections"
-reviewed_source = "b0e2baeff5e7f6b5ba47321f1d4a75f9658e076dcfb8c30a07ebe19b048a9edd"
+reviewed_source = "fa24b4f125312adfd0479ed210f7172ff11fef0dfd0c5a14a7e4eb59eaf6aa85"
 
 [[block]]
 key = "9fa2aa0f24217234"
@@ -1731,23 +1731,167 @@ Confirm you opened the file via **File → Open Project** (not geometry-only imp
 '''
 
 [[block]]
-key = "b8378c721baf1548"
+key = "eb3acdeaac294e02"
 type = "heading"
 origin = '''
-### 本地切片软件能正常打开 3MF，但上传 MakerWorld 报错怎么办？
+### 本地切片软件能正常切片，但上传发布平台（如 MakerWorld）报红怎么办？
 '''
 translate = '''
-### The 3MF opens fine in my local slicer, so why does MakerWorld reject the upload?
+### The 3MF slices fine locally, but fails upload validation on a publishing platform (such as MakerWorld)—what should I check?
 '''
 
 [[block]]
-key = "765bd0a37cd376a3"
+key = "3f7f6991cd168d2b"
 type = "paragraph"
 origin = '''
-MakerWorld 在解析上传配置时会额外校验盘面俯视图、拾取预览图以及单模型摆放元数据。请更新至包含 3MF 元数据补齐的版本（`2.0.1-nightly.20261202152232` 及后续版本），按目标机型重新导出 `.3mf`，在本地切片软件以完整项目核验无误后直接上传原始文件，不要手动解压重打包。
+切片软件能在本地顺利切片，不代表导出文件已通过发布平台的打印配置校验——平台在解析上传的打印配置时，会额外检查俯视图、拾取预览图、设备预设、打印板与单模型摆放元数据。
 '''
 translate = '''
-MakerWorld runs stricter validation on top-down plate thumbnails, pick images, and single-assembly placement metadata. Update to a build that includes the 3MF metadata alignment (`2.0.1-nightly.20261202152232` or newer), re-export the `.3mf` for your target printer, confirm it opens cleanly as a full project locally, and upload that original file directly without repacking it.
+Slicing cleanly in a local slicer does not guarantee that a file passes a publishing platform's print-profile checks. Platforms such as MakerWorld validate extra metadata including top-down plate previews, pick images, printer/plate presets, and single-model placement records.
+'''
+
+[[block]]
+key = "ecc0d773b24d0e0e"
+type = "paragraph"
+origin = '''
+遇到上传报红时，先按以下 5 项做校验分支排查，**在查明具体报错原因前，不要凭猜测归因于擦料塔或盲目删掉擦料塔**：
+'''
+translate = '''
+When an upload shows a red validation error, walk through these 5 checks—**do not blame or delete the prime tower before confirming the exact error reported by the platform**:
+'''
+
+[[block]]
+key = "5cc3425cd9c3736c"
+type = "list"
+composite = true
+origin = '''
+{{5cc3425cd9c3736c-8ecb5bb864c19c3b}}
+{{5cc3425cd9c3736c-69cfa05a44d009c4}}
+{{5cc3425cd9c3736c-b71716c128573073}}
+{{5cc3425cd9c3736c-31547c4d40b0d4e1}}
+{{5cc3425cd9c3736c-eb72753b39414eec}}
+'''
+translate = '''
+{{5cc3425cd9c3736c-8ecb5bb864c19c3b}}
+{{5cc3425cd9c3736c-69cfa05a44d009c4}}
+{{5cc3425cd9c3736c-b71716c128573073}}
+{{5cc3425cd9c3736c-31547c4d40b0d4e1}}
+{{5cc3425cd9c3736c-eb72753b39414eec}}
+'''
+
+[[block]]
+key = "5cc3425cd9c3736c-8ecb5bb864c19c3b"
+type = "listItem"
+composite = true
+origin = '''
+1. {{5cc3425cd9c3736c-8ecb5bb864c19c3b-8eaaa83de89734a3}}
+'''
+translate = '''
+1. {{5cc3425cd9c3736c-8ecb5bb864c19c3b-8eaaa83de89734a3}}
+'''
+
+[[block]]
+key = "5cc3425cd9c3736c-8ecb5bb864c19c3b-8eaaa83de89734a3"
+type = "paragraph"
+origin = '''
+**完整记录平台报错原文**：截图保留红字提示的具体字段或阶段，不要只记“上传失败”；
+'''
+translate = '''
+**Capture the exact platform error text**: save a screenshot of the specific red validation message and field rather than noting only "upload failed";
+'''
+
+[[block]]
+key = "5cc3425cd9c3736c-69cfa05a44d009c4"
+type = "listItem"
+composite = true
+origin = '''
+2. {{5cc3425cd9c3736c-69cfa05a44d009c4-6b841e57ebe9b41d}}
+'''
+translate = '''
+2. {{5cc3425cd9c3736c-69cfa05a44d009c4-6b841e57ebe9b41d}}
+'''
+
+[[block]]
+key = "5cc3425cd9c3736c-69cfa05a44d009c4-6b841e57ebe9b41d"
+type = "paragraph"
+origin = '''
+**核对工程来源**：区分这份 `.3mf` 是从 Lumina 直接导出的原始文件，还是在切片软件里重新排盘、改参数后另存的文件；
+'''
+translate = '''
+**Record the 3MF origin**: note whether the `.3mf` was exported directly from Lumina or modified and re-saved inside your slicer;
+'''
+
+[[block]]
+key = "5cc3425cd9c3736c-b71716c128573073"
+type = "listItem"
+composite = true
+origin = '''
+3. {{5cc3425cd9c3736c-b71716c128573073-2624ba2e982b54d3}}
+'''
+translate = '''
+3. {{5cc3425cd9c3736c-b71716c128573073-2624ba2e982b54d3}}
+'''
+
+[[block]]
+key = "5cc3425cd9c3736c-b71716c128573073-2624ba2e982b54d3"
+type = "paragraph"
+origin = '''
+**核对设备与打印板预设**：确认 `.3mf` 写入的打印机型号、打印板类型和喷嘴配置与平台上传页所选配置一致；
+'''
+translate = '''
+**Check printer, plate, and nozzle presets**: confirm the machine, build plate, and nozzle saved in the `.3mf` match what you selected on the upload page;
+'''
+
+[[block]]
+key = "5cc3425cd9c3736c-31547c4d40b0d4e1"
+type = "listItem"
+composite = true
+origin = '''
+4. {{5cc3425cd9c3736c-31547c4d40b0d4e1-90abbc1c4aaa9a23}}
+'''
+translate = '''
+4. {{5cc3425cd9c3736c-31547c4d40b0d4e1-90abbc1c4aaa9a23}}
+'''
+
+[[block]]
+key = "5cc3425cd9c3736c-31547c4d40b0d4e1-90abbc1c4aaa9a23"
+type = "paragraph"
+origin = '''
+**记录切片软件版本与 Lumina 版本**：MakerWorld 等平台对元数据完整度要求较严，请更新至包含 3MF 元数据补齐的版本（`2.0.1-nightly.20261202152232` 及后续版本）并按目标机型重新导出；
+'''
+translate = '''
+**Record both slicer and Lumina versions**: platforms like MakerWorld enforce strict metadata checks—update to a build that includes full 3MF metadata (`2.0.1-nightly.20261202152232` or newer) and re-export for your target printer;
+'''
+
+[[block]]
+key = "5cc3425cd9c3736c-eb72753b39414eec"
+type = "listItem"
+composite = true
+origin = '''
+5. {{5cc3425cd9c3736c-eb72753b39414eec-45a6b48e532e62ed}}
+'''
+translate = '''
+5. {{5cc3425cd9c3736c-eb72753b39414eec-45a6b48e532e62ed}}
+'''
+
+[[block]]
+key = "5cc3425cd9c3736c-eb72753b39414eec-45a6b48e532e62ed"
+type = "paragraph"
+origin = '''
+**用匹配切片器重新打开、切片并另存对照**：用与导出格式一致的切片软件执行“文件 → 打开项目”载入原始 `.3mf`，完成一次完整切片后另存为新 `.3mf`，对比原文件与重存文件的上传结果。
+'''
+translate = '''
+**Compare with a re-saved project from the matching slicer**: open the original `.3mf` via **File → Open Project** in the matching slicer, run a full slice, save a new copy as `.3mf`, and compare the upload result of both files.
+'''
+
+[[block]]
+key = "b1509a1654a99390"
+type = "paragraph"
+origin = '''
+无论采用原始文件还是切片器重存文件，都不要手动解压修改 `.3mf` 内部文件后再重新压缩。如果按以上 5 项仍报红，请把平台报错原文截图、工程来源、设备预设、切片器版本和对照结果一并附上反馈。
+'''
+translate = '''
+Never unzip a `.3mf` manually to edit internal files and re-pack it. If validation still fails after all 5 checks, include the screenshot of the platform error, the file origin, printer/plate preset, slicer version, and the re-save comparison when reporting the issue.
 '''
 
 [[block]]

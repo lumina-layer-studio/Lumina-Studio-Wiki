@@ -1,0 +1,79 @@
+---
+title: "Lumina Box Gradient Strip Specifications & Verification"
+description: "Select the right gradient strip template for your Lumina Box hardware revision, verify physical fit, layer height, light shielding, and dual baselines, and separate three verification stages."
+sidebar_position: 20
+---
+
+# Lumina Box Gradient Strip Specifications & Verification
+
+Lumina Box measures transmission and reflectance across filament thicknesses using a **gradient strip** fed through an optical reader slot—a separate workflow from the square `3×6` gradient card used for phone or scanner photography.
+
+:::warning[Do not insert standard 3x6 cards into a Box or batch-print unverified strips]
+Standard `3×6` camera gradient cards do not match Box channel width or patch layout. Channel tolerances, light-shielding geometry, and firmware protocols can also differ across Box models and hardware revisions, and **no cross-device strip compatibility table is published yet**. Print and verify one single test strip before batch-printing a set of spools.
+:::
+
+<img
+  src={require('./assets/01-box-strip-checklist.webp').default}
+  alt="Explanatory diagram showing the Lumina Box gradient strip verification checklist and three proof stages"
+/>
+
+## Step 1: Select a template by device and hardware revision
+
+Before slicing a strip, confirm your exact Box model, hardware revision, and matching software/firmware version, then download the template tagged with that version date:
+
+- Verify the target device model and hardware revision stated by the template;
+- Record the template version or release date so earlier test strips are not mixed with newer templates;
+- Where separate layer-height models exist (such as `0.04 mm` vs. `0.08 mm`), pick the one matching your planned calibration layer height.
+
+## Step 2: Eight checks before batch printing or measuring
+
+Print one test strip with a known filament first and verify all 8 items:
+
+| Check | What to verify | Common issues & fixes |
+| --- | --- | --- |
+| 1. Strip width | Printed width slides cleanly into your Box reader slot | Never scale the strip in your slicer; trim or calibrate first-layer elephant foot if it binds |
+| 2. Total thickness | Backing thickness and total height match the template spec | Thickness errors increase insertion drag or shift sensor optical distance |
+| 3. Step layer height | Slicer layer height matches the template (`0.04 mm` or `0.08 mm`) | Mismatched layer height skews every step thickness and invalidates optical fitting |
+| 4. Insertion orientation | Direction and feed order of the 0-layer bare end vs. thickest step | Reversed insertion inverts the thickness sequence; mark the non-sampled end |
+| 5. Light shielding | Strip seats firmly with no visible side light leak or wobble | Ambient light leaks add noise and make repeat readings drift |
+| 6. Blank / dark calibration | Complete the device's hardware white/black reference check first | Do not confuse Box hardware calibration with software backing material strips |
+| 7. Repeatability | Read the same patch 2–3 times and confirm values converge steadily | Large drift points to light leakage, incomplete seating, or unstable power |
+| 8. Export format & version | Confirm exported data matches your Lumina Studio version | Beta hardware formats evolve across builds; outdated formats may fail to import |
+
+## Keep the two calibration baselines separate
+
+Optical reader measurements rely on two independent baselines that do not overwrite each other:
+
+1. **Box hardware white / black reference**: stored on the controller to define the sensor's hardware scale; updated only with the dedicated hardware calibration targets.
+2. **Software backing material reference**: records the optical properties of a specific brand's white or black backing filament for software color prediction and **never modifies the Box's hardware calibration**.
+
+Fluorescent filaments or ultra-bright white filaments that read above `100%` relative to an older hardware white target reflect real physical behavior—do not clamp readings down to `100%`; follow the matching software workflow and cross-check with a reference profile.
+
+## Tracking verified templates across three proof stages
+
+When testing a template or documenting hardware compatibility, record three separate milestones—fitting in the slot does not automatically mean optical accuracy is verified:
+
+| Stage | Criteria | Ready for batch printing? |
+| --- | --- | --- |
+| 1. Fits slot | Slides smoothly through the reader channel without binding or side light leaks | No; confirms mechanical fit only |
+| 2. Readable | Blank/dark check passes and repeated readings across thickness steps stay consistent | Still verify fitting error on one spool first |
+| 3. Benchmarked | Fitted profile printed on a verification color card matches reference profiles cleanly | Yes, for additional spools on the same hardware and layer height |
+
+When archiving local templates, include **hardware revision + template date + layer height + verification stage** in the folder name (for example `Box-RevX_2026-12_0.08mm_benchmarked`) so revisions stay traceable.
+
+## Checking measurement source in the Cloud Material Library
+
+If the Cloud Material Library list does not yet display a dedicated measurement-device badge, check whether a public archive came from a Box by inspecting its details:
+
+1. Open **Material Management → Cloud Material Library** and click the target profile to open its detail view;
+2. Read the **original profile name, author, and description** to see whether the contributor specified a Box model, revision, layer height, or backing filament;
+3. Check the gradient card preview, calibrated layer height, and revision history together;
+4. Print a small verification swatch before committing to a full-size multi-color print.
+
+## Related pages
+
+- [Gradient Card Generation (`3×6` camera/scanner cards)](../../reference/materials-and-recipes/gradient-card-generation/gradient-card-generation.mdx)
+- [Gradient Card Extraction (camera/scanner workflow)](../../reference/materials-and-recipes/gradient-card-extraction/gradient-card-extraction.mdx)
+- [Cloud Material Library](../../reference/materials-and-recipes/cloud-material-library/cloud-material-library.mdx)
+- [Generate and Print Gradient Color Cards](../gradient-card-generate-print/gradient-card-generate-print.mdx)
+- [Photograph and Extract Gradient Cards: Create Material Profiles](../gradient-card-extract-profile/gradient-card-extract-profile.mdx)

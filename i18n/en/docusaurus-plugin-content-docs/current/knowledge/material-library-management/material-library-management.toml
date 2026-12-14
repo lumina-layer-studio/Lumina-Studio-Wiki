@@ -1,6 +1,6 @@
 [metadata]
 migration_layout = "preserved English structure; root blocks retain grouped or omitted source sections"
-reviewed_source = "d8e7c8767c062e23f96d71da047912f6fba60ea9da09fed9cec4cd0f357cb76d"
+reviewed_source = "75de66cb544cff3a2482c67d5b989d88d23bafec3f60b11472e03350bd9605d0"
 
 [[block]]
 key = "3d2061e43b0632dd"
@@ -192,13 +192,13 @@ translate = '''
 '''
 
 [[block]]
-key = "cdfbffe237ce4484"
+key = "cf65afcd27a4ac80"
 type = "paragraph"
 origin = '''
-耗材库默认按品牌折叠，品牌名称右侧的数字代表该分组下的档案总数。工具栏左侧实时统计“已选择 / 总数”，右侧依次提供全选、导入、导出与刷新按钮。
+耗材库默认按品牌折叠，品牌名称右侧的数字代表该分组下的档案总数。工具栏提供搜索框、展开/收起分组、**选择耗材**（进入多选模式后可勾选并执行“全选耗材”和“导出所选耗材”）、导入耗材 ZIP 与刷新按钮。
 '''
 translate = '''
-Open **Material Management → Material Library**.
+The Material Library groups profiles by brand and collapses them by default; the number beside each brand shows how many profiles belong to that group. The top toolbar provides search, expand/collapse controls, **Select materials** (which enables **Select All** and **Export Selected**), **Import Material ZIP**, and **Refresh Library**.
 '''
 
 [[block]]
@@ -222,6 +222,22 @@ The header bar shows your current selection count alongside total installed arch
 - **Import Material ZIP:** Installs one or more exported Lumina archive ZIP packages.
 - **Export Selected:** Downloads all checked archives together in a single ZIP file.
 - **Refresh:** Reloads the library after importing or external file updates.
+'''
+
+[[block]]
+key = "8d76a765286b4b6c"
+type = "mdxJsxFlowElement"
+origin = '''
+<img
+  src={require('./assets/07-selection-mode-actions.webp').default}
+  alt="耗材库进入选择耗材模式后的顶部操作栏，显示完成选择、全选耗材、导入耗材 ZIP 与导出所选耗材"
+/>
+'''
+translate = '''
+<img
+  src={require('./assets/07-selection-mode-actions.webp').default}
+  alt="Material Library toolbar in selection mode showing Done selecting, Select All, Import Material ZIP, and Export Selected"
+/>
 '''
 
 [[block]]
@@ -803,49 +819,56 @@ translate = '''
 '''
 
 [[block]]
-key = "2bc560c318e801b2"
+key = "ab8edee8439dc1ee"
 type = "list"
 composite = true
 origin = '''
-{{2bc560c318e801b2-548881b8a6336caa}}
-{{2bc560c318e801b2-8556c4d69ebfb03f}}
-{{2bc560c318e801b2-e46bab918ee73b55}}
-{{2bc560c318e801b2-eb857e72d747114a}}
+{{ab8edee8439dc1ee-1b3bd63af72064c7}}
+{{ab8edee8439dc1ee-8556c4d69ebfb03f}}
+{{ab8edee8439dc1ee-e46bab918ee73b55}}
+{{ab8edee8439dc1ee-eb857e72d747114a}}
 '''
 translate = '''
+{{ab8edee8439dc1ee-1b3bd63af72064c7}}
+{{ab8edee8439dc1ee-8556c4d69ebfb03f}}
+{{ab8edee8439dc1ee-e46bab918ee73b55}}
+{{ab8edee8439dc1ee-eb857e72d747114a}}
 '''
 
 [[block]]
-key = "2bc560c318e801b2-548881b8a6336caa"
+key = "ab8edee8439dc1ee-1b3bd63af72064c7"
 type = "listItem"
 composite = true
 origin = '''
-1. {{2bc560c318e801b2-548881b8a6336caa-d3be4c27ebee18bb}}
+1. {{ab8edee8439dc1ee-1b3bd63af72064c7-17003696885ac312}}
 '''
 translate = '''
+1. {{ab8edee8439dc1ee-1b3bd63af72064c7-17003696885ac312}}
 '''
 
 [[block]]
-key = "2bc560c318e801b2-548881b8a6336caa-d3be4c27ebee18bb"
+key = "ab8edee8439dc1ee-1b3bd63af72064c7-17003696885ac312"
 type = "paragraph"
 origin = '''
-勾选需要备份的一张或多张耗材卡片（备份整库可点击顶部“全选耗材”）；
+点击顶部工具栏中的“选择耗材”进入多选模式，勾选需要备份的一张或多张耗材卡片（备份整库可点击顶部“全选耗材”）；
 '''
 translate = '''
+Click **Select materials** in the top toolbar to enter multi-select mode, then check one or more material cards (click **Select All** to back up the entire library);
 '''
 
 [[block]]
-key = "2bc560c318e801b2-8556c4d69ebfb03f"
+key = "ab8edee8439dc1ee-8556c4d69ebfb03f"
 type = "listItem"
 composite = true
 origin = '''
-2. {{2bc560c318e801b2-8556c4d69ebfb03f-90764ce63e4dbf32}}
+2. {{ab8edee8439dc1ee-8556c4d69ebfb03f-90764ce63e4dbf32}}
 '''
 translate = '''
+2. {{ab8edee8439dc1ee-8556c4d69ebfb03f-90764ce63e4dbf32}}
 '''
 
 [[block]]
-key = "2bc560c318e801b2-8556c4d69ebfb03f-90764ce63e4dbf32"
+key = "ab8edee8439dc1ee-8556c4d69ebfb03f-90764ce63e4dbf32"
 type = "paragraph"
 origin = '''
 点击“导出所选耗材”；
@@ -854,17 +877,18 @@ translate = '''
 '''
 
 [[block]]
-key = "2bc560c318e801b2-e46bab918ee73b55"
+key = "ab8edee8439dc1ee-e46bab918ee73b55"
 type = "listItem"
 composite = true
 origin = '''
-3. {{2bc560c318e801b2-e46bab918ee73b55-2ae0a7287eb309f3}}
+3. {{ab8edee8439dc1ee-e46bab918ee73b55-2ae0a7287eb309f3}}
 '''
 translate = '''
+3. {{ab8edee8439dc1ee-e46bab918ee73b55-2ae0a7287eb309f3}}
 '''
 
 [[block]]
-key = "2bc560c318e801b2-e46bab918ee73b55-2ae0a7287eb309f3"
+key = "ab8edee8439dc1ee-e46bab918ee73b55-2ae0a7287eb309f3"
 type = "paragraph"
 origin = '''
 浏览器会自动下载打包好的 Lumina 耗材档案 ZIP；
@@ -873,17 +897,18 @@ translate = '''
 '''
 
 [[block]]
-key = "2bc560c318e801b2-eb857e72d747114a"
+key = "ab8edee8439dc1ee-eb857e72d747114a"
 type = "listItem"
 composite = true
 origin = '''
-4. {{2bc560c318e801b2-eb857e72d747114a-dad6bad83c486c0e}}
+4. {{ab8edee8439dc1ee-eb857e72d747114a-dad6bad83c486c0e}}
 '''
 translate = '''
+4. {{ab8edee8439dc1ee-eb857e72d747114a-dad6bad83c486c0e}}
 '''
 
 [[block]]
-key = "2bc560c318e801b2-eb857e72d747114a-dad6bad83c486c0e"
+key = "ab8edee8439dc1ee-eb857e72d747114a-dad6bad83c486c0e"
 type = "paragraph"
 origin = '''
 为 ZIP 文件备注日期与品牌范围，妥善存放在本地备份目录或网盘中。
@@ -892,13 +917,13 @@ translate = '''
 '''
 
 [[block]]
-key = "b9132cc0f88f2d37"
+key = "a8ce79305344ec4b"
 type = "paragraph"
 origin = '''
-无论勾选单份还是多份档案，系统都会统一打包为一个标准耗材档案 ZIP，专用于档案备份、多台电脑同步或团队共享（不可作为 3MF 模型直接放入切片器）。
+无论勾选单份还是多份档案，系统都会统一打包为一个标准耗材档案 ZIP，专用于档案备份、多台电脑同步或共享（不可作为 3MF 模型直接放入切片器）。
 '''
 translate = '''
-Check one or more archive cards and click **Export Selected**:
+Whether you select one profile or many, Lumina packages them into a standard material archive ZIP for backups, syncing across computers, or sharing (it cannot be opened in a slicer as a 3MF model).
 '''
 
 [[block]]
@@ -1169,58 +1194,93 @@ Always import the intact `.zip` package directly rather than unzipping and repac
 '''
 
 [[block]]
-key = "8083ff92c2db1076"
+key = "66475e9f65b9191f"
 type = "heading"
 origin = '''
-## 第八步：安全删除不再需要的档案
+## 第八步：安全删除不再需要的档案（与批量导出、清缓存的区别）
 '''
 translate = '''
-## Recommended local backup layout
+## Step 8: Safely delete unneeded profiles (vs. batch export and cache clearing)
 '''
 
 [[block]]
-key = "0af43018a3f8ca27"
+key = "d6318ed06afedb9a"
 type = "paragraph"
 origin = '''
-“删除耗材”会将所选档案从本地耗材库中永久移除，且无法直接在界面内撤销。执行删除前请按顺序确认：
+在当前公开版本中，顶部工具栏的“选择耗材”多选模式**用于批量导出 ZIP 备份，不提供一键批量删除**；删除本地耗材档案需要在单张耗材详情中点击“删除耗材”逐份确认，防止误触清空多卷实测数据。（不同发布频道或后续版本如新增多选入口，请以当前版本界面实际显示的按钮为准。）
 '''
 translate = '''
-Keeping dated backups alongside brief calibration notes makes long-term library maintenance effortless:
-
-```text
-material-archives/
-  YYYY-MM-DD/
-    exported-materials.zip
-    verification-notes.txt
-    reference-photos/
-```
+In the current public release, **Select materials** multi-select mode **is for batch ZIP export only and does not offer one-click batch deletion**. Local material profiles are deleted one at a time from each card's detail actions (**Delete Material**) with a confirmation prompt to prevent accidental mass data loss. (If a different release channel or future update adds a batch-delete action, follow the buttons shown in your installed build.)
 '''
 
 [[block]]
-key = "96e299ccc1f02783"
+key = "b64a358bb31570ba"
+type = "paragraph"
+origin = '''
+先分清三类容易混淆的操作：
+'''
+translate = '''
+Keep these three actions distinct:
+'''
+
+[[block]]
+key = "ab4d0d7f9cd09436"
+type = "table"
+origin = '''
+| 操作 | 入口位置 | 会不会删除本地耗材档案 |
+| --- | --- | --- |
+| 批量导出备份 | 耗材库顶部“选择耗材 → 导出所选耗材” | 不会，仅打包导出 ZIP 副本 |
+| 删除本地档案 | 单份耗材详情中的“删除耗材” | **会（永久删除、不可撤销）** |
+| 清理运行缓存 / 求解缓存 | “设置 → 存储与维护 → 清除缓存”或“耗材管理 → 求解缓存” | 不会，仅清理临时预览或组合计算缓存 |
+'''
+translate = '''
+| Action | Where to find it | Deletes local material profiles? |
+| --- | --- | --- |
+| Batch export backup | Material Library toolbar: **Select materials → Export Selected** | No; saves a backup ZIP copy only |
+| Delete local profile | Single card details: **Delete Material** | **Yes (permanent and cannot be undone)** |
+| Clear runtime or solver cache | **Settings → Storage & Maintenance → Clear Cache** or **Material Management → Solver Cache** | No; clears temporary previews or combination caches only |
+'''
+
+[[block]]
+key = "ed8f7b356c630efa"
+type = "paragraph"
+origin = '''
+执行单份删除前请按顺序确认：
+'''
+translate = '''
+Before deleting a single profile, check each item in order:
+'''
+
+[[block]]
+key = "fd928b43dc7eb1ab"
 type = "list"
 composite = true
 origin = '''
-{{96e299ccc1f02783-93229b8cbd14fdb2}}
-{{96e299ccc1f02783-a8dd31822557bbf4}}
-{{96e299ccc1f02783-477cabf65de7c982}}
-{{96e299ccc1f02783-ee7ab32290714133}}
+{{fd928b43dc7eb1ab-93229b8cbd14fdb2}}
+{{fd928b43dc7eb1ab-0443d79bd40ba65a}}
+{{fd928b43dc7eb1ab-477cabf65de7c982}}
+{{fd928b43dc7eb1ab-ee7ab32290714133}}
 '''
 translate = '''
+{{fd928b43dc7eb1ab-93229b8cbd14fdb2}}
+{{fd928b43dc7eb1ab-0443d79bd40ba65a}}
+{{fd928b43dc7eb1ab-477cabf65de7c982}}
+{{fd928b43dc7eb1ab-ee7ab32290714133}}
 '''
 
 [[block]]
-key = "96e299ccc1f02783-93229b8cbd14fdb2"
+key = "fd928b43dc7eb1ab-93229b8cbd14fdb2"
 type = "listItem"
 composite = true
 origin = '''
-1. {{96e299ccc1f02783-93229b8cbd14fdb2-537f1a2f1855fd62}}
+1. {{fd928b43dc7eb1ab-93229b8cbd14fdb2-537f1a2f1855fd62}}
 '''
 translate = '''
+1. {{fd928b43dc7eb1ab-93229b8cbd14fdb2-537f1a2f1855fd62}}
 '''
 
 [[block]]
-key = "96e299ccc1f02783-93229b8cbd14fdb2-537f1a2f1855fd62"
+key = "fd928b43dc7eb1ab-93229b8cbd14fdb2-537f1a2f1855fd62"
 type = "paragraph"
 origin = '''
 核对卡片目录名与更新时间，防止误删同名的有效档案；
@@ -1229,36 +1289,39 @@ translate = '''
 '''
 
 [[block]]
-key = "96e299ccc1f02783-a8dd31822557bbf4"
+key = "fd928b43dc7eb1ab-0443d79bd40ba65a"
 type = "listItem"
 composite = true
 origin = '''
-2. {{96e299ccc1f02783-a8dd31822557bbf4-4a1cfeea8cb3d9dc}}
+2. {{fd928b43dc7eb1ab-0443d79bd40ba65a-06deebcc8039ed6a}}
 '''
 translate = '''
+2. {{fd928b43dc7eb1ab-0443d79bd40ba65a-06deebcc8039ed6a}}
 '''
 
 [[block]]
-key = "96e299ccc1f02783-a8dd31822557bbf4-4a1cfeea8cb3d9dc"
+key = "fd928b43dc7eb1ab-0443d79bd40ba65a-06deebcc8039ed6a"
 type = "paragraph"
 origin = '''
-先执行一次“导出所选耗材”，确认备份 ZIP 已妥善落盘；
+先进入“选择耗材”执行一次“导出所选耗材”，确认备份 ZIP 已妥善落盘；
 '''
 translate = '''
+Enter **Select materials** and run **Export Selected** first so a backup ZIP is saved on disk;
 '''
 
 [[block]]
-key = "96e299ccc1f02783-477cabf65de7c982"
+key = "fd928b43dc7eb1ab-477cabf65de7c982"
 type = "listItem"
 composite = true
 origin = '''
-3. {{96e299ccc1f02783-477cabf65de7c982-d2b4cc78eaf11479}}
+3. {{fd928b43dc7eb1ab-477cabf65de7c982-d2b4cc78eaf11479}}
 '''
 translate = '''
+3. {{fd928b43dc7eb1ab-477cabf65de7c982-d2b4cc78eaf11479}}
 '''
 
 [[block]]
-key = "96e299ccc1f02783-477cabf65de7c982-d2b4cc78eaf11479"
+key = "fd928b43dc7eb1ab-477cabf65de7c982-d2b4cc78eaf11479"
 type = "paragraph"
 origin = '''
 确认当前没有正在使用该档案的转换任务；
@@ -1267,17 +1330,18 @@ translate = '''
 '''
 
 [[block]]
-key = "96e299ccc1f02783-ee7ab32290714133"
+key = "fd928b43dc7eb1ab-ee7ab32290714133"
 type = "listItem"
 composite = true
 origin = '''
-4. {{96e299ccc1f02783-ee7ab32290714133-80caa46e370b1666}}
+4. {{fd928b43dc7eb1ab-ee7ab32290714133-80caa46e370b1666}}
 '''
 translate = '''
+4. {{fd928b43dc7eb1ab-ee7ab32290714133-80caa46e370b1666}}
 '''
 
 [[block]]
-key = "96e299ccc1f02783-ee7ab32290714133-80caa46e370b1666"
+key = "fd928b43dc7eb1ab-ee7ab32290714133-80caa46e370b1666"
 type = "paragraph"
 origin = '''
 核对弹窗中的档案名称与目录标识后再点击确认。
@@ -1399,6 +1463,26 @@ origin = '''
 '''
 translate = '''
 Yes. **Edit Details** updates the visible name and brand while keeping the internal directory ID unchanged. Avoid giving multiple distinct archives identical display names so they remain easy to tell apart in conversion pickers.
+'''
+
+[[block]]
+key = "c9942a3514169fec"
+type = "heading"
+origin = '''
+### 耗材库能不能批量删除？为什么多选之后只能看到导出按钮？
+'''
+translate = '''
+### Can I batch-delete materials? Why does multi-select only show Export?
+'''
+
+[[block]]
+key = "ba0ead9f876dd65f"
+type = "paragraph"
+origin = '''
+在当前公开版本中，“选择耗材”多选模式仅配合“全选耗材”和“导出所选耗材”用于批量备份，删除操作故意保留在每张耗材卡片的详情中逐份确认，避免一次误删多卷实测档案。建议先多选导出整份 ZIP 备份，再按卡片逐个清理不需要的档案；如果只是想释放磁盘空间，优先检查[缓存管理](../../reference/settings-import-export/cache-maintenance/cache-maintenance.mdx)与[求解缓存](../../reference/materials-and-recipes/material-solver-cache/material-solver-cache.mdx)，不要直接去删本地耗材档案。
+'''
+translate = '''
+In the current public release, **Select materials** pairs with **Select All** and **Export Selected** for batch backups, while deletion stays on each individual card's detail panel with confirmation so measured optical data is not wiped by mistake. Export a backup ZIP first, then remove unneeded profiles card by card. If your goal is freeing disk space, check [Cache Maintenance](../../reference/settings-import-export/cache-maintenance/cache-maintenance.mdx) and [Solver Cache](../../reference/materials-and-recipes/material-solver-cache/material-solver-cache.mdx) before deleting local material profiles.
 '''
 
 [[block]]

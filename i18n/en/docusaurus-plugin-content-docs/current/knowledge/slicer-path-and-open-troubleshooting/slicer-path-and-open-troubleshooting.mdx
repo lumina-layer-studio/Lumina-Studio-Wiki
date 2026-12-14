@@ -209,9 +209,19 @@ Try exporting a small, solid-color PNG using the same target slicer and default 
 
 Confirm you opened the file via **File → Open Project** (not geometry-only import) so process parameters are loaded. Next, check whether a different printer or process preset was switched manually inside the slicer and inspect color and transparent layers in slice preview.
 
-### The 3MF opens fine in my local slicer, so why does MakerWorld reject the upload?
+### The 3MF slices fine locally, but fails upload validation on a publishing platform (such as MakerWorld)—what should I check?
 
-MakerWorld runs stricter validation on top-down plate thumbnails, pick images, and single-assembly placement metadata. Update to a build that includes the 3MF metadata alignment (`2.0.1-nightly.20261202152232` or newer), re-export the `.3mf` for your target printer, confirm it opens cleanly as a full project locally, and upload that original file directly without repacking it.
+Slicing cleanly in a local slicer does not guarantee that a file passes a publishing platform's print-profile checks. Platforms such as MakerWorld validate extra metadata including top-down plate previews, pick images, printer/plate presets, and single-model placement records.
+
+When an upload shows a red validation error, walk through these 5 checks—**do not blame or delete the prime tower before confirming the exact error reported by the platform**:
+
+1. **Capture the exact platform error text**: save a screenshot of the specific red validation message and field rather than noting only "upload failed";
+2. **Record the 3MF origin**: note whether the `.3mf` was exported directly from Lumina or modified and re-saved inside your slicer;
+3. **Check printer, plate, and nozzle presets**: confirm the machine, build plate, and nozzle saved in the `.3mf` match what you selected on the upload page;
+4. **Record both slicer and Lumina versions**: platforms like MakerWorld enforce strict metadata checks—update to a build that includes full 3MF metadata (`2.0.1-nightly.20261202152232` or newer) and re-export for your target printer;
+5. **Compare with a re-saved project from the matching slicer**: open the original `.3mf` via **File → Open Project** in the matching slicer, run a full slice, save a new copy as `.3mf`, and compare the upload result of both files.
+
+Never unzip a `.3mf` manually to edit internal files and re-pack it. If validation still fails after all 5 checks, include the screenshot of the platform error, the file origin, printer/plate preset, slicer version, and the re-save comparison when reporting the issue.
 
 ### How do I export a sliceable 3MF project for the Bambu Lab P3C?
 

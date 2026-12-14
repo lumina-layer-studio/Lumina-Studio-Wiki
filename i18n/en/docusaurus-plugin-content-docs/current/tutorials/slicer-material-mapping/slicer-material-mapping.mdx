@@ -174,6 +174,10 @@ Objects represent 3D mesh regions rather than palette entries. Disconnected isla
 
 Slicer swatches are approximate screen colors. As long as each object points to the right project filament and that project filament maps to the right physical slot, the printer will extrude the intended spool.
 
+### Slicing pauses around 15% for a long time—should I wait or edit the image?
+
+Separate whether the stall occurs during Lumina export, opening the 3MF, or toolpath slicing. If the 3MF opens cleanly but slicing drags, keep your original project and follow the [three-step small sample test](../slicer-guide/slicer-guide.mdx#slicing-stuck-around-15-three-step-small-sample-test) to compare the original bitmap, a denoised version, and a local SVG at identical nozzle and physical scale. Also, before adding manual height range modifiers in your slicer, expand the object first to check whether Lumina already wrote an automatic [Base-plate layer-height modifier](../../reference/settings-import-export/base-layer-modifier/base-layer-modifier.mdx) so ranges do not collide.
+
 ### Small text or thin lines show up in Prepare but disappear in Preview
 
 **Prepare** renders triangle meshes, whereas **Preview** renders extruded toolpaths constrained by nozzle diameter and minimum line width. Increase the overall print size, use a finer nozzle (such as `0.2 mm`), or simplify sub-nozzle details in the artwork.

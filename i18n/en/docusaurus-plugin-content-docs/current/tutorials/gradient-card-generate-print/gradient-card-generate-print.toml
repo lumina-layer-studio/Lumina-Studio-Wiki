@@ -1,6 +1,6 @@
 [metadata]
 migration_layout = "preserved English structure; root blocks retain grouped or omitted source sections"
-reviewed_source = "8fc8d0ff6d1faef7a07a380c65dd0a98d96cb3cca9e7f8003b4036bdc254b6e8"
+reviewed_source = "2471f33ddb6337cd802d90d352a0585ad1eb2876150c870c3cc8d086c17c3a07"
 
 [[block]]
 key = "fd029dc75ea01fa0"
@@ -299,13 +299,13 @@ In Lumina Studio, click **Material Management** in the top navigation bar, then 
 '''
 
 [[block]]
-key = "ed54bb726ab73650"
+key = "dd765906763dd02c"
 type = "paragraph"
 origin = '''
-每种待测试耗材都需打印白底与黑底两张色卡；缺少其中任意一张，后续提取的光学数据将不完整。
+每一种待测试耗材都需要打印白底与黑底两张色卡；缺少其中任意一张，后续提取的光学数据将不完整。如果你使用的是 Lumina Box 测色硬件，请改用对应的梯度条流程，参见[Lumina Box 测量梯度条与核对规范](../box-measurement/box-measurement.mdx)，不要把本页的 `3×6` 拍照梯度卡直接放进盒子通道。
 '''
 translate = '''
-Each test filament requires both a white-base card and a black-base card; a single card alone cannot provide complete optical data during extraction.
+Every spool under test requires both a white-base card and a black-base card; missing either card leaves the optical dataset incomplete. If you use a Lumina Box hardware reader, follow [Lumina Box Gradient Strip Specifications & Verification](../box-measurement/box-measurement.mdx) instead—do not insert this `3×6` camera card into a Box slot.
 '''
 
 [[block]]
@@ -435,6 +435,47 @@ Along with the 3MF model, the ZIP archive contains `manifest.json`, instructions
 '''
 
 [[block]]
+key = "34ed98fb91cfd6ae"
+type = "admonition"
+composite = true
+origin = '''
+:::important[原 Kit ZIP 不要改动，打印改版请另存为新 3MF]
+{{34ed98fb91cfd6ae-283bda2ce432dded}}
+:::
+'''
+translate = '''
+:::important[Keep the original Kit ZIP untouched and save plate edits as a new 3MF]
+{{34ed98fb91cfd6ae-283bda2ce432dded}}
+:::
+'''
+
+[[block]]
+key = "34ed98fb91cfd6ae-283bda2ce432dded"
+type = "paragraph"
+origin = '''
+下载的 Kit ZIP 原样保留。你在切片软件里复制黑底、排盘或更换槽位后的 3MF，直接另存为独立的打印工程即可。后续提取时只需选择**原始 Kit ZIP** 和本次实拍的白底、黑底照片，不需要把修改后的 3MF 塞回原 ZIP，也不要替换包内原文件。
+'''
+translate = '''
+Leave the downloaded Kit ZIP archive intact. After duplicating the black base, arranging plates, or changing filament slots in your slicer, save that modified layout as a separate print 3MF project. During extraction, upload the **original Kit ZIP** together with your white-base and black-base photos—never replace the 3MF inside the ZIP or repack it manually.
+'''
+
+[[block]]
+key = "556585fa95cbc781"
+type = "mdxJsxFlowElement"
+origin = '''
+<img
+  src={require('./assets/08-kit-zip-vs-print-3mf.webp').default}
+  alt="说明示意图：梯度卡原 Kit ZIP 与另存打印 3MF 的文件流向"
+/>
+'''
+translate = '''
+<img
+  src={require('./assets/08-kit-zip-vs-print-3mf.webp').default}
+  alt="Explanatory diagram showing how the original Kit ZIP stays untouched while modified slicer layouts are saved as a separate print 3MF"
+/>
+'''
+
+[[block]]
 key = "bcdb6be4f3dc9742"
 type = "paragraph"
 origin = '''
@@ -513,13 +554,13 @@ translate = '''
 '''
 
 [[block]]
-key = "4c43590ee8c2a690"
+key = "da56ea97ef3c75ee"
 type = "paragraph"
 origin = '''
-通过上述在线模型链接下载可为 Lumina 团队累积 MakerWorld 积分，相关积分将用于社区抽奖福利。
+通过上述在线模型链接下载可为 Lumina 项目累积 MakerWorld 积分，相关积分将用于社区抽奖福利。
 '''
 translate = '''
-The linked MakerWorld gradient card uses a **0.08 mm** layer height; if you chose a different layer height in Lumina, print the 3MF inside your local ZIP instead.
+Downloading via these online links earns MakerWorld points for the Lumina project, which are used for community giveaways.
 '''
 
 [[block]]
@@ -704,13 +745,13 @@ translate = '''
 '''
 
 [[block]]
-key = "cf276d856815c5f9"
+key = "d559e4c29cd388b5"
 type = "paragraph"
 origin = '''
-映射完成后检查确认：一张为白底配红阶梯层，另一张为黑底配红阶梯层。请保持模型原始尺寸与高度不变，切勿缩放模型或将底板与样本层分到同一种耗材。
+映射完成后检查确认：一张为白底配红阶梯层，另一张为黑底配红阶梯层。请保持模型原始尺寸与高度不变，切勿缩放模型或将底板与样本层分到同一种耗材。修改排盘或合并多色一起打后，直接用切片软件的“另存为项目”存成新的打印 3MF，不要覆盖或重新打包最初下载的 Kit ZIP。
 '''
 translate = '''
-Verify all four part assignments in order: **white, red, black, red** (slots **1, 3, 2, 3** in this example). Keep the original scale and Z height intact, and make sure the base and sample steps are never assigned to the same filament.
+Confirm that one card has a white base with red step patches and the second has a black base with the same red step patches. Keep the original geometry and scale unchanged—never resize the cards or assign the base and sample layers to the same filament. If you rearrange plates or combine colors on one plate, use **Save Project As** in your slicer to write a new print 3MF without overwriting or repacking the original Kit ZIP.
 '''
 
 [[block]]
@@ -760,13 +801,23 @@ In **Preview**, rotate the camera to the **Bottom** view and drag the layer slid
 '''
 
 [[block]]
-key = "8d1c859e68c3a4b8"
+key = "4511da5f8a75e509"
 type = "paragraph"
 origin = '''
-点击切片后进入“预览”，将视角翻到底面并拖动右侧层滑块逐层查看，确认白底和黑底上的红色梯度方格均完整清晰，无缺层、悬空或异常换色后再发起打印。打印完成后立即将两张色卡归拢，并标注耗材名称。
+点击切片后进入“预览”，将视角翻到底面并拖动右侧层滑块逐层查看，确认白底和黑底上的红色梯度方格均完整清晰，无缺层、悬空或异常换色后再发起打印。
 '''
 translate = '''
-Once the preview looks clean, send the print to your printer. Label both finished cards with the test filament name as soon as they come off the bed.
+Click **Slice** and open **Preview**, flip to the bottom view, and scrub the layer slider to verify that every red step square on both the white and black bases is clean, solid, and free of missing layers, overhangs, or stray color changes before starting the print.
+'''
+
+[[block]]
+key = "4a3c913177590733"
+type = "paragraph"
+origin = '''
+打印完成后，先在热床上拍照记录色卡朝向（尤其是**白色耗材打白底卡**或**黑色耗材打黑底卡**时，取件后肉眼很难分辨 0 层纯色底块在哪一角），也可在色卡背面或非采样边缘做细小标记。随后立刻将白底卡与黑底卡成对分袋保存，并标明耗材名称、具体线盘和打印层高。
+'''
+translate = '''
+Once printing finishes, photograph the card orientation while it is still on the build plate—especially for **white-on-white** or **black-on-black** prints where the 0-layer bare corner is hard to distinguish after removal—or make a tiny mark on the back outside the patch grid. Immediately bag the white-base and black-base cards together and label the filament name, spool, and layer height.
 '''
 
 [[block]]
@@ -790,32 +841,33 @@ Keep these three items together as a set:
 '''
 
 [[block]]
-key = "9c957f5301fc5def"
+key = "f58454da014aaac0"
 type = "list"
 composite = true
 origin = '''
-{{9c957f5301fc5def-4ecfabc0ecc9068b}}
-{{9c957f5301fc5def-1942e757e3eec966}}
-{{9c957f5301fc5def-396abeb98893d625}}
+{{f58454da014aaac0-4ecfabc0ecc9068b}}
+{{f58454da014aaac0-1942e757e3eec966}}
+{{f58454da014aaac0-94cd5ce249d7459d}}
 '''
 translate = '''
-1. The white-base gradient card.
-2. The black-base gradient card.
-3. The complete ZIP archive downloaded from Lumina Studio.
+{{f58454da014aaac0-4ecfabc0ecc9068b}}
+{{f58454da014aaac0-1942e757e3eec966}}
+{{f58454da014aaac0-94cd5ce249d7459d}}
 '''
 
 [[block]]
-key = "9c957f5301fc5def-4ecfabc0ecc9068b"
+key = "f58454da014aaac0-4ecfabc0ecc9068b"
 type = "listItem"
 composite = true
 origin = '''
-- {{9c957f5301fc5def-4ecfabc0ecc9068b-4e8769b1ce713623}}
+- {{f58454da014aaac0-4ecfabc0ecc9068b-4e8769b1ce713623}}
 '''
 translate = '''
+- {{f58454da014aaac0-4ecfabc0ecc9068b-4e8769b1ce713623}}
 '''
 
 [[block]]
-key = "9c957f5301fc5def-4ecfabc0ecc9068b-4e8769b1ce713623"
+key = "f58454da014aaac0-4ecfabc0ecc9068b-4e8769b1ce713623"
 type = "paragraph"
 origin = '''
 白底梯度卡；
@@ -824,17 +876,18 @@ translate = '''
 '''
 
 [[block]]
-key = "9c957f5301fc5def-1942e757e3eec966"
+key = "f58454da014aaac0-1942e757e3eec966"
 type = "listItem"
 composite = true
 origin = '''
-- {{9c957f5301fc5def-1942e757e3eec966-80477d84ff13c971}}
+- {{f58454da014aaac0-1942e757e3eec966-80477d84ff13c971}}
 '''
 translate = '''
+- {{f58454da014aaac0-1942e757e3eec966-80477d84ff13c971}}
 '''
 
 [[block]]
-key = "9c957f5301fc5def-1942e757e3eec966-80477d84ff13c971"
+key = "f58454da014aaac0-1942e757e3eec966-80477d84ff13c971"
 type = "paragraph"
 origin = '''
 黑底梯度卡；
@@ -843,32 +896,34 @@ translate = '''
 '''
 
 [[block]]
-key = "9c957f5301fc5def-396abeb98893d625"
+key = "f58454da014aaac0-94cd5ce249d7459d"
 type = "listItem"
 composite = true
 origin = '''
-- {{9c957f5301fc5def-396abeb98893d625-fd3ddd67d7d7d18e}}
+- {{f58454da014aaac0-94cd5ce249d7459d-bf86949737f63ae6}}
 '''
 translate = '''
+- {{f58454da014aaac0-94cd5ce249d7459d-bf86949737f63ae6}}
 '''
 
 [[block]]
-key = "9c957f5301fc5def-396abeb98893d625-fd3ddd67d7d7d18e"
+key = "f58454da014aaac0-94cd5ce249d7459d-bf86949737f63ae6"
 type = "paragraph"
 origin = '''
-本次从 Lumina 下载的完整 ZIP。
+本次从 Lumina 下载的原始完整 Kit ZIP。
 '''
 translate = '''
+The original complete Kit ZIP downloaded from Lumina.
 '''
 
 [[block]]
-key = "f8a7323640faff10"
+key = "49de1daed65d22cd"
 type = "paragraph"
 origin = '''
-仅保留解压出的 3MF 无法完成后续提取；请勿混放不同层高或不同批次生成的配置包，确保实物色卡与生成时的 ZIP 一一对应。
+仅保留解压出或另存的打印 3MF 无法完成后续提取；两张色卡必须使用同一卷待测耗材，并与 Kit ZIP 中的配置、层高和原始几何尺寸保持一致。如果要跨任务复用同一套 Kit ZIP 或使用第三方梯度卡模板，正式批量打印前请先用一卷已知耗材完成一次对照测试，确认提取正常后再扩大使用。
 '''
 translate = '''
-An extracted `.3mf` file alone cannot be used for profile extraction. Keep packages from different layer heights or print runs separate so each physical card pair stays matched to its own ZIP.
+Keeping only an extracted or re-saved print 3MF is not enough for extraction. Both cards must use the exact same spool and match the configuration, layer height, and unscaled geometry in the original Kit ZIP. Before reusing a Kit ZIP across different jobs or using a third-party template, run one comparison test with a known spool first.
 '''
 
 [[block]]
@@ -959,6 +1014,46 @@ origin = '''
 '''
 translate = '''
 Return to Lumina **Settings**, select your actual slicer, printer model, and nozzle diameter, and generate a fresh package.
+'''
+
+[[block]]
+key = "4e0e10937bab0fe3"
+type = "heading"
+origin = '''
+### 复制出黑底卡、拼盘或换槽之后，要把新 3MF 塞回原 ZIP 吗？
+'''
+translate = '''
+### After duplicating the black base or changing slots, do I need to pack the new 3MF back into the ZIP?
+'''
+
+[[block]]
+key = "454608173e4b6ff6"
+type = "paragraph"
+origin = '''
+不需要。原始 Kit ZIP 保留不动，切片器里改好后的工程另存为新的打印 3MF 即可。提取阶段只读取原始 Kit ZIP 中的布局和层高配置，搭配本次实拍的白底、黑底照片一起上传，无需手动替换 ZIP 里的 3MF。
+'''
+translate = '''
+No. Leave the original Kit ZIP untouched and save your modified slicer layout as a separate print 3MF. Extraction reads the layout and layer-height manifest from the original Kit ZIP together with your new white-base and black-base photos—never replace the 3MF inside the archive.
+'''
+
+[[block]]
+key = "8ee4c328aaca352a"
+type = "heading"
+origin = '''
+### 白色打白底、黑色打黑底取件后分不清方向怎么办？
+'''
+translate = '''
+### I printed white-on-white or black-on-black and forgot the card orientation—can another card's bare back stand in?
+'''
+
+[[block]]
+key = "86fe0ffe836b7e30"
+type = "paragraph"
+origin = '''
+取下打印板前先拍一张能看清摆放方向的照片，再立刻分袋标明线盘名称与层高。如果已经取下且不确定方向，先对照切片预览里的阶梯排布确认真实 0 层纯色块的位置；半透明白色或黑色样本不能拿其他色卡的空白背板替代实测。
+'''
+translate = '''
+Photograph the orientation on the build plate before removing the cards, then bag and label each spool and layer height immediately. If already removed, match the step sequence against your slicer preview to locate the real 0-layer bare corner; never substitute another card's bare back for translucent white or black samples.
 '''
 
 [[block]]

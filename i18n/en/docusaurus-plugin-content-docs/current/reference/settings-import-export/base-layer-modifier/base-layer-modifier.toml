@@ -1,20 +1,20 @@
 [metadata]
-reviewed_source = "132e68e14f8cea886c15e5fa6ed673bb1ceb9b967a8271348ed31f2d1a90ffbb"
+reviewed_source = "8e20dad229b3ab0170b4a76b6943fb4c3c88df66c3c336e19da865b9201f58f0"
 
 [[block]]
-key = "ccbde21b4a866d94"
+key = "776778e6acc02e18"
 type = "yaml"
 origin = '''
 ---
 title: "底板层高修改器"
-description: "底板层高修改器的计算与写入规则、支持的切片器及自动跳过条件。"
+description: "底板层高修改器的计算与写入规则、支持的切片器、自动跳过条件，以及与手工高度范围修改器的冲突排查。"
 sidebar_position: 2
 ---
 '''
 translate = '''
 ---
-title: "Base-plate Layer-height Modifier"
-description: "How the Base-plate Layer-height Modifier calculates variable layer ranges, where it applies, and when it is skipped."
+title: "Base-Plate Layer-Height Modifier"
+description: "How Lumina computes and writes automatic backing layer-height ranges, compatible slicers, skip conditions, and avoiding conflicts with manual height ranges."
 sidebar_position: 2
 ---
 '''
@@ -30,13 +30,13 @@ translate = '''
 '''
 
 [[block]]
-key = "e23c2264078f0584"
+key = "3613b012dc15702f"
 type = "paragraph"
 origin = '''
-开启“底板层高修改器”后，软件会在生成的 3MF 中写入可变层高配置：纯底板部分使用较粗层高以缩短打印耗时，上方的彩色图案区域仍保持原有的精细层高。
+在“设置 → 打印与切片”中开启“底板层高修改器”后，软件会在生成的 3MF 中自动写入可变层高配置：纯底板部分使用较粗层高以缩短打印耗时，显色层区域仍保持原有的精细层高。
 '''
 translate = '''
-**Base-plate Layer-height Modifier** writes variable layer-height ranges into the exported 3MF so the plain backing prints with coarser layers to save time, while the colored artwork above retains its fine layer height.
+Enabling **Base-plate layer-height modifier** under **Settings → Printer & Slicer** writes variable layer-height ranges into exported 3MF projects: pure backing layers print with a coarser layer height to save time while the color layers stay at the fine target layer height.
 '''
 
 [[block]]
@@ -66,145 +66,279 @@ translate = '''
 '''
 
 [[block]]
-key = "2c4636d167a7b967"
+key = "f546e33684c130ac"
 type = "paragraph"
 origin = '''
-底板层高取当前喷嘴直径的一半：
+生成 3MF 时，Lumina Studio 会计入固定首层高度、当前喷嘴直径和当前机型的层高上下限，从能够**精确落在底板边界**的候选中，挑选最接近 `喷嘴直径 × 0.5` 的安全粗层高（通常接近下表参考值）：
 '''
 translate = '''
-The base-plate layer height equals half the nozzle diameter:
+During 3MF export, Lumina accounts for the fixed first layer, nozzle diameter, and selected machine layer-height limits, then picks the safest coarse height closest to `nozzle × 0.5` that **lands cleanly on the backing boundary** (typical targets shown below):
 '''
 
 [[block]]
-key = "b734765e63876f10"
+key = "6013de00c0e9745c"
 type = "table"
 origin = '''
-| 喷嘴 | 底板层高 |
+| 喷嘴 | 常见目标底板层高参考 |
 | --- | --- |
-| 0.2 mm | 0.1 mm |
-| 0.4 mm | 0.2 mm |
+| 0.2 mm | 0.10 mm |
+| 0.4 mm | 0.20 mm |
 '''
 translate = '''
-| Nozzle | Base-plate layer height |
+| Nozzle | Typical target backing layer height |
 | --- | --- |
-| 0.2 mm | 0.1 mm |
-| 0.4 mm | 0.2 mm |
+| 0.2 mm | 0.10 mm |
+| 0.4 mm | 0.20 mm |
 '''
 
 [[block]]
-key = "fb97961d346bd97d"
+key = "a5b5d73e1679d7d0"
 type = "paragraph"
 origin = '''
-Lumina Studio 会将该区间写入 3MF 的 `layer_config_ranges` 配置中。切片软件读取工程后，即可在同一对象内为底板层与显色层分别应用对应层高。
+如果某个目标粗层高不能整除底板剩余厚度，软件会改选其他能精确落边界的安全层高，避免余数导致显色层少层或错层。最终计算结果会写入 3MF 的 `layer_config_ranges` 配置中，由切片软件在同一对象内自动应用。
 '''
 translate = '''
-Lumina Studio writes this range into the 3MF `layer_config_ranges` metadata, allowing compatible slicers to apply separate layer heights to the backing and color layers within the same object.
+If the nominal target height does not divide the remaining backing thickness evenly, Lumina selects another safe height that lands cleanly on the boundary so remainder rounding never drops or shifts color layers. The calculated intervals are written to `layer_config_ranges` inside the 3MF for the slicer to apply automatically.
 '''
 
 [[block]]
-key = "50281cb5584c5d6b"
+key = "0ea62ad1901d85da"
 type = "heading"
 origin = '''
-## 适用范围
+## 适用范围与自动跳过条件
 '''
 translate = '''
-## Scope
+## Compatibility and automatic skip conditions
 '''
 
 [[block]]
-key = "883082fd2e0ef44c"
+key = "1c3f6b15d4f8d7c2"
 type = "list"
 composite = true
 origin = '''
-{{883082fd2e0ef44c-2f4550f1b49e1fbf}}
-{{883082fd2e0ef44c-6c66a704e8ad1546}}
-{{883082fd2e0ef44c-4dfd460aa07fc415}}
+{{1c3f6b15d4f8d7c2-8014ddd2b4d6419e}}
+{{1c3f6b15d4f8d7c2-bbfc558840a9d836}}
+{{1c3f6b15d4f8d7c2-904ee30caec47440}}
+{{1c3f6b15d4f8d7c2-cc5c7bd47e7dedd2}}
 '''
 translate = '''
-{{883082fd2e0ef44c-2f4550f1b49e1fbf}}
-{{883082fd2e0ef44c-6c66a704e8ad1546}}
-{{883082fd2e0ef44c-4dfd460aa07fc415}}
+{{1c3f6b15d4f8d7c2-8014ddd2b4d6419e}}
+{{1c3f6b15d4f8d7c2-bbfc558840a9d836}}
+{{1c3f6b15d4f8d7c2-904ee30caec47440}}
+{{1c3f6b15d4f8d7c2-cc5c7bd47e7dedd2}}
 '''
 
 [[block]]
-key = "883082fd2e0ef44c-2f4550f1b49e1fbf"
+key = "1c3f6b15d4f8d7c2-8014ddd2b4d6419e"
 type = "listItem"
 composite = true
 origin = '''
-- {{883082fd2e0ef44c-2f4550f1b49e1fbf-c9e64ad5a7a0ab2e}}
+- {{1c3f6b15d4f8d7c2-8014ddd2b4d6419e-69b11cc6418c350e}}
 '''
 translate = '''
-- {{883082fd2e0ef44c-2f4550f1b49e1fbf-c9e64ad5a7a0ab2e}}
+- {{1c3f6b15d4f8d7c2-8014ddd2b4d6419e-69b11cc6418c350e}}
 '''
 
 [[block]]
-key = "883082fd2e0ef44c-2f4550f1b49e1fbf-c9e64ad5a7a0ab2e"
+key = "1c3f6b15d4f8d7c2-8014ddd2b4d6419e-69b11cc6418c350e"
 type = "paragraph"
 origin = '''
-目前仅支持 Bambu 系切片器导出，切换为其他切片器时该开关会自动隐藏。
+支持写入 `layer_config_ranges` 的兼容切片软件：Bambu Studio、OrcaSlicer、Snapmaker Orca、ElegooSlicer、Anycubic Slicer Next、Flash Studio Desktop、QIDI Studio 与 PrusaSlicer；切换为不支持该配置的切片软件时，此开关会自动隐藏。
 '''
 translate = '''
-Supported for Bambu-family slicer output only; hidden when another slicer is selected.
+Supported slicers that accept `layer_config_ranges`: Bambu Studio, OrcaSlicer, Snapmaker Orca, ElegooSlicer, Anycubic Slicer Next, Flash Studio Desktop, QIDI Studio, and PrusaSlicer. Switching to an unsupported slicer hides this toggle automatically.
 '''
 
 [[block]]
-key = "883082fd2e0ef44c-6c66a704e8ad1546"
+key = "1c3f6b15d4f8d7c2-bbfc558840a9d836"
 type = "listItem"
 composite = true
 origin = '''
-- {{883082fd2e0ef44c-6c66a704e8ad1546-ceeaa9932e369d36}}
+- {{1c3f6b15d4f8d7c2-bbfc558840a9d836-3eacc6e1eeded931}}
 '''
 translate = '''
-- {{883082fd2e0ef44c-6c66a704e8ad1546-ceeaa9932e369d36}}
+- {{1c3f6b15d4f8d7c2-bbfc558840a9d836-3eacc6e1eeded931}}
 '''
 
 [[block]]
-key = "883082fd2e0ef44c-6c66a704e8ad1546-ceeaa9932e369d36"
+key = "1c3f6b15d4f8d7c2-bbfc558840a9d836-3eacc6e1eeded931"
 type = "paragraph"
 origin = '''
-双面模型需要同时兼顾正反两面的结构与显色层顺序，生成时会自动跳过该修改器。
+仅对当前设置中选定的目标切片软件生效，并依据该切片软件对应的机型限制计算。
 '''
 translate = '''
-Automatically skipped on double-sided models, which require symmetric layer sequencing across both faces.
+Applies only to the compatible slicer currently chosen in Settings and uses that slicer's printer limits.
 '''
 
 [[block]]
-key = "883082fd2e0ef44c-4dfd460aa07fc415"
+key = "1c3f6b15d4f8d7c2-904ee30caec47440"
 type = "listItem"
 composite = true
 origin = '''
-- {{883082fd2e0ef44c-4dfd460aa07fc415-36953f07fd32ea9e}}
+- {{1c3f6b15d4f8d7c2-904ee30caec47440-c477eedf7ba6d83c}}
 '''
 translate = '''
-- {{883082fd2e0ef44c-4dfd460aa07fc415-36953f07fd32ea9e}}
+- {{1c3f6b15d4f8d7c2-904ee30caec47440-c477eedf7ba6d83c}}
 '''
 
 [[block]]
-key = "883082fd2e0ef44c-4dfd460aa07fc415-36953f07fd32ea9e"
+key = "1c3f6b15d4f8d7c2-904ee30caec47440-c477eedf7ba6d83c"
 type = "paragraph"
 origin = '''
-切换开关或更改喷嘴尺寸后，需重新生成 3MF。
+以下情况会自动跳过该修改器：**双面模型**、**浮雕**、**模型贴图**、**独立导出分离背板**，或当前底板厚度与机型限制下找不到安全可选层高时。
 '''
 translate = '''
-Regenerate the 3MF after toggling this option or changing the nozzle size.
+Automatically skipped for **double-sided prints**, **reliefs**, **model textures**, **separate-project backing exports**, or whenever no safe coarse layer height exists for the chosen backing thickness and printer.
 '''
 
 [[block]]
-key = "5453a9b1ac307b69"
-type = "paragraph"
+key = "1c3f6b15d4f8d7c2-cc5c7bd47e7dedd2"
+type = "listItem"
+composite = true
 origin = '''
-正式打印前，建议在切片预览中检查底板层与显色层的过渡层高及耗材匹配情况。
+- {{1c3f6b15d4f8d7c2-cc5c7bd47e7dedd2-5aa7befe3d24ce6d}}
 '''
 translate = '''
-Inspect the sliced layer-height preview before printing to confirm smooth transitions between the backing and color layers.
+- {{1c3f6b15d4f8d7c2-cc5c7bd47e7dedd2-5aa7befe3d24ce6d}}
 '''
 
 [[block]]
-key = "d205af2330b7dceb"
+key = "1c3f6b15d4f8d7c2-cc5c7bd47e7dedd2-5aa7befe3d24ce6d"
 type = "paragraph"
 origin = '''
-关于首层厚度、显色层与底板层的配合关系，参见[底色层层高为什么要匹配](../../../knowledge/base-color-layer-height/base-color-layer-height.mdx)。
+切换开关、修改切片软件或更改喷嘴尺寸后，需要重新生成 3MF 才会生效。
 '''
 translate = '''
-See [Why Base-color Layer Height Must Match](../../../knowledge/base-color-layer-height/base-color-layer-height.mdx) for details on how first layers, color layers, and backing thickness work together.
+Re-export the 3MF after changing this toggle, switching slicers, or changing nozzle sizes.
+'''
+
+[[block]]
+key = "2d4d2b423c7ef6fe"
+type = "heading"
+origin = '''
+## 已有自动可变层高时，不要再叠手工高度范围
+'''
+translate = '''
+## Do not stack manual height ranges on top of automatic ranges
+'''
+
+[[block]]
+key = "c1d9a0bc5ff4401c"
+type = "paragraph"
+origin = '''
+较新版本的 3MF 默认已经自动写入了底板层高范围。如果你参考早期切片教程（例如翻面顶打）准备在切片软件中右键“添加高度范围修改器”，请先按以下顺序排查，避免新旧高度范围冲突导致无法添加、层数错乱或显色面被粗层高吃掉：
+'''
+translate = '''
+Recent 3MF exports already include automatic backing layer-height ranges by default. If you follow an older slicing guide (such as flipping a print face-up and right-clicking **Height range modifier**), check in this order so conflicting ranges do not block edits, miscount layers, or coarsen the color face:
+'''
+
+[[block]]
+key = "c2b0c33d4a45e77a"
+type = "list"
+composite = true
+origin = '''
+{{c2b0c33d4a45e77a-d3bc921dde394476}}
+{{c2b0c33d4a45e77a-933fb7dfc984d6d1}}
+{{c2b0c33d4a45e77a-9ecca196e43e377e}}
+{{c2b0c33d4a45e77a-b3e5f009e836f818}}
+'''
+translate = '''
+{{c2b0c33d4a45e77a-d3bc921dde394476}}
+{{c2b0c33d4a45e77a-933fb7dfc984d6d1}}
+{{c2b0c33d4a45e77a-9ecca196e43e377e}}
+{{c2b0c33d4a45e77a-b3e5f009e836f818}}
+'''
+
+[[block]]
+key = "c2b0c33d4a45e77a-d3bc921dde394476"
+type = "listItem"
+composite = true
+origin = '''
+1. {{c2b0c33d4a45e77a-d3bc921dde394476-d41daa3fafdc93f7}}
+'''
+translate = '''
+1. {{c2b0c33d4a45e77a-d3bc921dde394476-d41daa3fafdc93f7}}
+'''
+
+[[block]]
+key = "c2b0c33d4a45e77a-d3bc921dde394476-d41daa3fafdc93f7"
+type = "paragraph"
+origin = '''
+**先展开对象检查已有范围**：在切片软件左侧切换到“对象”列表，展开当前模型，查看下方是否已经存在自动生成的高度范围修改器。
+'''
+translate = '''
+**Expand the object list first**: switch to the slicer's **Objects** tab and expand the model to see whether Lumina already wrote automatic height ranges.
+'''
+
+[[block]]
+key = "c2b0c33d4a45e77a-933fb7dfc984d6d1"
+type = "listItem"
+composite = true
+origin = '''
+2. {{c2b0c33d4a45e77a-933fb7dfc984d6d1-bb641276b227f442}}
+'''
+translate = '''
+2. {{c2b0c33d4a45e77a-933fb7dfc984d6d1-bb641276b227f442}}
+'''
+
+[[block]]
+key = "c2b0c33d4a45e77a-933fb7dfc984d6d1-bb641276b227f442"
+type = "paragraph"
+origin = '''
+**已有自动范围时直接核对边界**：重点核对底板终点高度与首个显色层起始高度是否正确，不需要再手工叠一层同类高度范围。
+'''
+translate = '''
+**Check existing boundaries before editing**: if automatic ranges are present, inspect where the backing ends and where the first color layer starts rather than adding a second overlapping height range.
+'''
+
+[[block]]
+key = "c2b0c33d4a45e77a-9ecca196e43e377e"
+type = "listItem"
+composite = true
+origin = '''
+3. {{c2b0c33d4a45e77a-9ecca196e43e377e-c7331c64dee4cf38}}
+'''
+translate = '''
+3. {{c2b0c33d4a45e77a-9ecca196e43e377e-c7331c64dee4cf38}}
+'''
+
+[[block]]
+key = "c2b0c33d4a45e77a-9ecca196e43e377e-c7331c64dee4cf38"
+type = "paragraph"
+origin = '''
+**需要完全手工控制时先关开关再导出**：如果想自己在切片软件里定义高度范围，先回到 Lumina 的“设置 → 打印与切片”关闭“底板层高修改器”，**重新生成一份干净的 3MF** 再添加手工修改器，并与原工程对照切片预览。
+'''
+translate = '''
+**Turn off the toggle and re-export for full manual control**: if you want to define height ranges manually in the slicer, disable **Base-plate layer-height modifier** in **Settings → Printer & Slicer**, **re-export a clean 3MF**, then add your manual range and compare previews.
+'''
+
+[[block]]
+key = "c2b0c33d4a45e77a-b3e5f009e836f818"
+type = "listItem"
+composite = true
+origin = '''
+4. {{c2b0c33d4a45e77a-b3e5f009e836f818-b576a4a7e2f598ef}}
+'''
+translate = '''
+4. {{c2b0c33d4a45e77a-b3e5f009e836f818-b576a4a7e2f598ef}}
+'''
+
+[[block]]
+key = "c2b0c33d4a45e77a-b3e5f009e836f818-b576a4a7e2f598ef"
+type = "paragraph"
+origin = '''
+**排查异常时一次只改一个变量**：保留原始 3MF 工程，不要在同一份工程里同时改翻面朝向、填充图案（如螺旋填充）和手工层高范围。每次只改一项，分别在切片预览里核对层高分布、填充走线与实际显色层数。
+'''
+translate = '''
+**Change one variable at a time when troubleshooting**: keep the original 3MF intact instead of changing orientation, infill pattern (such as Gyroid), and manual height ranges all at once. Re-slice after each change to inspect layer heights, infill toolpaths, and color layer count separately.
+'''
+
+[[block]]
+key = "db72c622bcdebb78"
+type = "paragraph"
+origin = '''
+关于首层厚度、显色层与底板层的配合关系，参见[底色层层高为什么要匹配](../../../knowledge/base-color-layer-height/base-color-layer-height.mdx)；手工添加高度范围的旧版示例及检查步骤参见[切片教程](../../../tutorials/slicer-guide/slicer-guide.mdx#进阶玩法显色面为顶面)。
+'''
+translate = '''
+For how first layer, color layers, and backing interact, see [Why Base-Color Layer Height Must Match](../../../knowledge/base-color-layer-height/base-color-layer-height.mdx); for the legacy manual height-range walkthrough, see [Slicer Guide](../../../tutorials/slicer-guide/slicer-guide.mdx#advanced-workflow-print-with-the-color-surface-on-top).
 '''

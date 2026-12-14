@@ -1,6 +1,6 @@
 [metadata]
 migration_layout = "preserved English structure; root blocks retain grouped or omitted source sections"
-reviewed_source = "66a1aa30e86fe6227af5ea83d9bd79e757a1c7b1b5ed4c7d0e460c6c6b2d7acd"
+reviewed_source = "83afc5bb7b8917b726dec104fe5a2001dc25be146248a369df751916a07999ca"
 
 [[block]]
 key = "30e48769af9ad967"
@@ -1397,6 +1397,325 @@ origin = '''
 先在常规单板尺寸下验证通过，再开启大画幅切分或批量生成。
 '''
 translate = '''
+'''
+
+[[block]]
+key = "ea62b73fa481ae7b"
+type = "heading"
+origin = '''
+## 症状七：源图正常、高保真正常，但矢量模式切片后底板冒出小点或针孔
+'''
+translate = '''
+## Symptom 7: Source art looks clean in High-Fidelity, but Vector slicing leaves tiny dots or pinholes on the base
+'''
+
+[[block]]
+key = "1bf1fb2b1c9acf6b"
+type = "paragraph"
+origin = '''
+如果同一张图切到高保真模式表现正常，改用 SVG 矢量模式后，在切片软件里却看到底板或色块交界冒出零星小点、针孔或极细缝隙，不要急着盲目套用口头建议，先按同一组基准做三步对照：
+'''
+translate = '''
+If the same artwork looks fine in High-Fidelity mode, yet switching to Vector mode produces scattered tiny dots, pinholes, or hairline gaps on the base after slicing, do not jump straight to word-of-mouth tweaks. Run a three-stage comparison under fixed conditions first:
+'''
+
+[[block]]
+key = "bb617be14f09d634"
+type = "heading"
+origin = '''
+### 1. 固定三项条件，逐段对比源 SVG、预览与切片走线
+'''
+translate = '''
+### 1. Lock three variables and compare source SVG, preview, and sliced toolpaths
+'''
+
+[[block]]
+key = "e0e3e49988d2f2c8"
+type = "paragraph"
+origin = '''
+保持**成品物理尺寸、同一层号与同一套配色**完全不变，按顺序对比：
+'''
+translate = '''
+Keep the **final physical size, exact layer number, and filament palette** identical, then inspect in order:
+'''
+
+[[block]]
+key = "61d548ffd2f6f5a3"
+type = "list"
+composite = true
+origin = '''
+{{61d548ffd2f6f5a3-128ac14e05e59b5a}}
+{{61d548ffd2f6f5a3-69335ef9eaba068f}}
+{{61d548ffd2f6f5a3-ae53d6414df2b737}}
+'''
+translate = '''
+{{61d548ffd2f6f5a3-128ac14e05e59b5a}}
+{{61d548ffd2f6f5a3-69335ef9eaba068f}}
+{{61d548ffd2f6f5a3-ae53d6414df2b737}}
+'''
+
+[[block]]
+key = "61d548ffd2f6f5a3-128ac14e05e59b5a"
+type = "listItem"
+composite = true
+origin = '''
+1. {{61d548ffd2f6f5a3-128ac14e05e59b5a-89a93b473804b8da}}
+'''
+translate = '''
+1. {{61d548ffd2f6f5a3-128ac14e05e59b5a-89a93b473804b8da}}
+'''
+
+[[block]]
+key = "61d548ffd2f6f5a3-128ac14e05e59b5a-89a93b473804b8da"
+type = "paragraph"
+origin = '''
+**源 SVG 文件**：在矢量编辑器中放大到故障位置，确认原路径之间有没有微小的漏缝、未合并的重叠边或肉眼不易察觉的孤立碎块；
+'''
+translate = '''
+**Source SVG file**: zoom into the exact spot in a vector editor to see whether adjacent paths leave hairline gaps, unmerged overlapping edges, or tiny stray fragments;
+'''
+
+[[block]]
+key = "61d548ffd2f6f5a3-69335ef9eaba068f"
+type = "listItem"
+composite = true
+origin = '''
+2. {{61d548ffd2f6f5a3-69335ef9eaba068f-b40ff5c83a5f600a}}
+'''
+translate = '''
+2. {{61d548ffd2f6f5a3-69335ef9eaba068f-b40ff5c83a5f600a}}
+'''
+
+[[block]]
+key = "61d548ffd2f6f5a3-69335ef9eaba068f-b40ff5c83a5f600a"
+type = "paragraph"
+origin = '''
+**Lumina 转换预览**：确认小点在 Lumina 2D 预览阶段是否已经出现；
+'''
+translate = '''
+**Lumina conversion preview**: check whether the dots or pinholes are already visible in Lumina's 2D preview;
+'''
+
+[[block]]
+key = "61d548ffd2f6f5a3-ae53d6414df2b737"
+type = "listItem"
+composite = true
+origin = '''
+3. {{61d548ffd2f6f5a3-ae53d6414df2b737-60fa7eb228b357e1}}
+'''
+translate = '''
+3. {{61d548ffd2f6f5a3-ae53d6414df2b737-60fa7eb228b357e1}}
+'''
+
+[[block]]
+key = "61d548ffd2f6f5a3-ae53d6414df2b737-60fa7eb228b357e1"
+type = "paragraph"
+origin = '''
+**切片软件走线预览**：查看该处到底是被挤出了独立颜色的杂色点，还是因为色块之间留出极细空白而露出了底板。
+'''
+translate = '''
+**Slicer toolpath preview**: verify whether the slicer is extruding isolated stray color dots or leaving tiny empty holes where the backing shows through.
+'''
+
+[[block]]
+key = "cf9cd75e1010328f"
+type = "heading"
+origin = '''
+### 2. 把“多余独立色块”和“封闭细孔 / 针孔”分开处理
+'''
+translate = '''
+### 2. Handle stray isolated color blocks separately from enclosed pinholes
+'''
+
+[[block]]
+key = "8ee7566c7d410019"
+type = "list"
+composite = true
+origin = '''
+{{8ee7566c7d410019-11fd967ea42fff5e}}
+{{8ee7566c7d410019-5ebe5e00b7d514e9}}
+'''
+translate = '''
+{{8ee7566c7d410019-11fd967ea42fff5e}}
+{{8ee7566c7d410019-5ebe5e00b7d514e9}}
+'''
+
+[[block]]
+key = "8ee7566c7d410019-11fd967ea42fff5e"
+type = "listItem"
+composite = true
+origin = '''
+- {{8ee7566c7d410019-11fd967ea42fff5e-c78f14f96a188af9}}
+'''
+translate = '''
+- {{8ee7566c7d410019-11fd967ea42fff5e-c78f14f96a188af9}}
+'''
+
+[[block]]
+key = "8ee7566c7d410019-11fd967ea42fff5e-c78f14f96a188af9"
+type = "paragraph"
+origin = '''
+**多余独立色块**：如果是源 SVG 里多出极小的异色碎片或孤立色块，应回到矢量软件删除碎块或合并相邻同色路径，不要指望补洞功能把它消除；
+'''
+translate = '''
+**Stray isolated color blocks**: if tiny foreign-colored fragments exist inside the source SVG, delete those fragments or union adjacent same-color paths in your vector editor; hole compensation will not remove separate painted blocks;
+'''
+
+[[block]]
+key = "8ee7566c7d410019-5ebe5e00b7d514e9"
+type = "listItem"
+composite = true
+origin = '''
+- {{8ee7566c7d410019-5ebe5e00b7d514e9-a5a197d4f7a86e66}}
+'''
+translate = '''
+- {{8ee7566c7d410019-5ebe5e00b7d514e9-a5a197d4f7a86e66}}
+'''
+
+[[block]]
+key = "8ee7566c7d410019-5ebe5e00b7d514e9-a5a197d4f7a86e66"
+type = "paragraph"
+origin = '''
+**封闭小孔或极窄细缝**：如果确认是相邻路径围出的微小空洞导致切片露底板，可以尝试开启**SVG 小洞补偿**做对照测试。
+'''
+translate = '''
+**Enclosed pinholes or hairline gaps**: if tiny enclosed voids between adjacent paths expose the backing during slicing, test **SVG hole compensation**.
+'''
+
+[[block]]
+key = "a7f9d616b37df1ce"
+type = "heading"
+origin = '''
+### 3. 开启“SVG 小洞补偿”并核查误封风险
+'''
+translate = '''
+### 3. Enable SVG hole compensation and check for sealed intentional holes
+'''
+
+[[block]]
+key = "dcc4d70149f5b2e3"
+type = "paragraph"
+origin = '''
+入口位置：**设置 → 转换与精度 → SVG 小洞补偿**（默认关闭）。该开关仅在**矢量模式**、当前输入全部为 SVG 且未开启掐丝珐琅时可用。
+'''
+translate = '''
+Location: **Settings → Conversion & Quality → SVG hole compensation** (off by default). The switch is enabled only when **Vector** mode is active, every input file is an SVG, and Cloisonné is turned off.
+'''
+
+[[block]]
+key = "8e93f26498c942a1"
+type = "mdxJsxFlowElement"
+origin = '''
+<img
+  src={require('./assets/svg-hole-compensation-setting.webp').default}
+  alt="设置中转换与精度页面的 SVG 小洞补偿开关，以及补孔面积上限和细缝宽度上限输入框"
+/>
+'''
+translate = '''
+<img
+  src={require('./assets/svg-hole-compensation-setting.webp').default}
+  alt="SVG hole compensation toggle under Settings > Conversion & Quality with Maximum hole area and Maximum thin-gap width inputs"
+/>
+'''
+
+[[block]]
+key = "f07580bd58d01b20"
+type = "paragraph"
+origin = '''
+开启后，可以按实际成品的物理尺寸调整两个筛选阈值：
+'''
+translate = '''
+When turned on, two physical-size thresholds control which enclosed internal gaps are filled:
+'''
+
+[[block]]
+key = "3e94d06759ed7db0"
+type = "list"
+composite = true
+origin = '''
+{{3e94d06759ed7db0-7300950fd73d78df}}
+{{3e94d06759ed7db0-5789876921030326}}
+'''
+translate = '''
+{{3e94d06759ed7db0-7300950fd73d78df}}
+{{3e94d06759ed7db0-5789876921030326}}
+'''
+
+[[block]]
+key = "3e94d06759ed7db0-7300950fd73d78df"
+type = "listItem"
+composite = true
+origin = '''
+- {{3e94d06759ed7db0-7300950fd73d78df-94c767401dcb7ed0}}
+'''
+translate = '''
+- {{3e94d06759ed7db0-7300950fd73d78df-94c767401dcb7ed0}}
+'''
+
+[[block]]
+key = "3e94d06759ed7db0-7300950fd73d78df-94c767401dcb7ed0"
+type = "paragraph"
+origin = '''
+**补孔面积上限 (mm²)**（默认 `0.5`）：填补面积小于等于此值的内部封闭空洞；设为 `0` 表示关闭按面积筛选。
+'''
+translate = '''
+**Maximum hole area (mm²)** (default `0.5`): fills enclosed interior holes at or below this area; set to `0` to disable area filtering.
+'''
+
+[[block]]
+key = "3e94d06759ed7db0-5789876921030326"
+type = "listItem"
+composite = true
+origin = '''
+- {{3e94d06759ed7db0-5789876921030326-4708f9fcd702544e}}
+'''
+translate = '''
+- {{3e94d06759ed7db0-5789876921030326-4708f9fcd702544e}}
+'''
+
+[[block]]
+key = "3e94d06759ed7db0-5789876921030326-4708f9fcd702544e"
+type = "paragraph"
+origin = '''
+**细缝宽度上限 (mm)**（默认 `0.1`）：按空洞面积与周长估算宽度，填补狭长的封闭细缝；设为 `0` 表示关闭细缝筛选。
+'''
+translate = '''
+**Maximum thin-gap width (mm)** (default `0.1`): estimates width from hole area and perimeter to close long, narrow enclosed gaps; set to `0` to disable thin-gap filtering.
+'''
+
+[[block]]
+key = "ffc4d87671bb3418"
+type = "paragraph"
+origin = '''
+只要满足以上任一项条件，软件就会沿用邻近颜色填补该封闭空隙，不会扩大画面外轮廓，也不会改动原始 SVG 文件。
+'''
+translate = '''
+Any enclosed void meeting either criterion is filled using neighboring colors. Outer silhouettes are not expanded and the original SVG file is not modified.
+'''
+
+[[block]]
+key = "a1a4d5490dd080c5"
+type = "admonition"
+composite = true
+origin = '''
+:::warning[开启后务必检查文字内孔、挂孔与有意窄缝]
+{{a1a4d5490dd080c5-fc1a35b8c8d72e2a}}
+:::
+'''
+translate = '''
+:::warning[Inspect text counters, hanging holes, and narrow slits after enabling]
+{{a1a4d5490dd080c5-fc1a35b8c8d72e2a}}
+:::
+'''
+
+[[block]]
+key = "a1a4d5490dd080c5-fc1a35b8c8d72e2a"
+type = "paragraph"
+origin = '''
+“SVG 小洞补偿”是按物理几何阈值自动填补封闭空白，不是只针对故障针孔的自动修复。开启后，务必重新生成预览并在切片走线中放大检查 **文字内孔（如 `O`、`A`、`B`、`e`）、挂孔、镂空图案和有意保留的细缝** 是否被误封；如果出现误封，调小面积/宽度阈值，或关闭开关并回到矢量编辑器精准修补源路径。
+'''
+translate = '''
+SVG hole compensation closes enclosed voids purely by physical geometry thresholds—it is not an automatic fix for every artifact. After turning it on, re-run preview and inspect sliced toolpaths closely to verify that **letter counters (`O`, `A`, `B`, `e`), hanging holes, cutouts, and intentional narrow slits** were not sealed by mistake. If needed, lower the thresholds or turn the toggle off and repair the paths directly in your vector editor.
 '''
 
 [[block]]

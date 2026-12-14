@@ -44,6 +44,22 @@ Some modules run local compute tasks on your machine. When you open one for the 
 - **Multi-mirror downloads:** Automatically selects fast verified mirrors (including regional PyPI and official checksum-verified mirrors), falls back across alternate endpoints if a connection stalls, and preserves completed installation stages;
 - **Automatic task cleanup:** Retained source copies and intermediate task artifacts are purged automatically 14 days after completion, or anytime manually from **Storage**.
 
+## Comparing the three image-to-SVG entries (missing options in screenshots)
+
+Community discussions often mix screenshots from three separate image-to-SVG tools: the **built-in Vectorizer**, **Creative Workshop extensions** (such as community module `community.img2svg`), and the **community group bot**. Their controls and release schedules are independent:
+
+| Entry | Platform | Version & setup state | Where it runs | Output handoff |
+| --- | --- | --- | --- | --- |
+| Built-in [Vectorizer](../../vector-and-extraction/vectorizer-overview/vectorizer-overview.mdx) | Desktop / Web | Ships with main app; ready immediately | Local or backing server | Download SVG or send directly to Converter |
+| Workshop extension (this page) | Desktop required for community & local-backend modules | Depends on main app version, module version, and 4-stage backend setup | Local managed backend | Export file or hand off directly to Converter |
+| Community group bot | Group chat | Managed separately by bot server | External upstream service | Returned in chat; download and import manually |
+
+If someone's screenshot shows parameters missing from your screen:
+
+1. Confirm whether the screenshot came from the built-in Vectorizer, a specific Workshop module, or the group bot;
+2. Check your main app version and module version against the public release status (in-discussion or beta parameters do not appear in the current stable build);
+3. If the group bot reports an upstream failure, switch to the local built-in Vectorizer or a desktop Workshop moduleâ€”do not reinstall desktop Lumina Studio for a group bot error.
+
 ## Troubleshooting
 
 ### Why does a local `.lumina-workshop` package fail to load or return 403?
@@ -60,6 +76,7 @@ Modules with a managed local backend prepare in four stages: **Python runtime â†
 
 ## Related pages
 
+- [Cache Maintenance & Disk Storage Overview](../../settings-import-export/cache-maintenance/cache-maintenance.mdx)
 - [Navigation, Language, Theme, and Connection Status](../navigation-and-status/navigation-and-status.mdx)
 - [Saving Projects and Share Cards](../../../knowledge/share-card-json/share-card-json.mdx)
 - [Import and Export Materials](../../materials-and-recipes/material-import-export/material-import-export.mdx)

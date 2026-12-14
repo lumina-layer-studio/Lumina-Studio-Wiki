@@ -1,5 +1,5 @@
 [metadata]
-reviewed_source = "172bfb1611acd0c92fbc96d0a047e8aef1904470052e0936f174f313e6a83d7c"
+reviewed_source = "09f773fdeafc87730c092074a30f3a4c4452064c5a8914691f08ef687685a647"
 
 [[block]]
 key = "8eddc10cff57f89f"
@@ -234,13 +234,13 @@ translate = '''
 '''
 
 [[block]]
-key = "16facc6c89056aef"
+key = "f4196bc230bb5426"
 type = "paragraph"
 origin = '''
-刷新云端目录只更新目录与安装状态，不会删除自测档案。不同来源中名字相同的条目也不一定是同一份数据。
+刷新云端目录只更新目录与安装状态，不会删除自测档案。不同来源中名字相同的条目也不一定是同一份数据；遇到多个同名档案时，建议点开详情逐项核对商品系列、作者、修订、验证次数、校准层高与黑白底实拍图（完整选料对照见[耗材档案和经典 LUT 怎么选](../../../knowledge/material-profile-selection/material-profile-selection.mdx#实例面对一排同名红色如何从选料核对到切片槽位)）。若想确认某条公开档案是否由 Lumina Box 测量、但列表暂未单独显示设备来源标签，也请直接点开详情查看原始档案名、作者与说明（参见[Lumina Box 测量梯度条与核对规范](../../../tutorials/box-measurement/box-measurement.mdx)）。
 '''
 translate = '''
-Refreshing the cloud catalog updates the catalog and installation status without deleting your own calibrations. Identically named entries from different sources are not necessarily the same data.
+Refreshing the cloud catalog updates only the listing and installation states without deleting self-calibrated profiles. Entries with the same name from different sources are not necessarily the same dataset; when several same-name profiles appear, open each detail page to compare product series, author, revision, verification count, calibrated layer height, and white/black gradient card previews (see the [worked red-profile example](../../../knowledge/material-profile-selection/material-profile-selection.mdx#worked-example-choosing-among-multiple-red-profiles-down-to-the-slicer-slot)). If you want to verify whether a public profile was measured with a Lumina Box and the catalog does not yet show a separate device tag, open its details and check the original profile name, author, and notes (see [Lumina Box Gradient Strip Specifications & Verification](../../../tutorials/box-measurement/box-measurement.mdx)).
 '''
 
 [[block]]
@@ -324,11 +324,11 @@ The public catalog can be browsed without connecting an account. Connect a commu
 '''
 
 [[block]]
-key = "c7772a05b7506816"
+key = "b65815623e831a7c"
 type = "paragraph"
 origin = '''
-相关页面：[云端 LUT 库](../../lut-management/cloud-lut-library/cloud-lut-library.mdx) · [耗材档案和经典 LUT 怎么选](../../../knowledge/material-profile-selection/material-profile-selection.mdx) · [色域覆盖](../material-gamut/material-gamut.mdx)。
+相关页面：[云端 LUT 库](../../lut-management/cloud-lut-library/cloud-lut-library.mdx) · [耗材档案和经典 LUT 怎么选](../../../knowledge/material-profile-selection/material-profile-selection.mdx) · [色域覆盖](../material-gamut/material-gamut.mdx) · [Lumina Box 测量梯度条与核对规范](../../../tutorials/box-measurement/box-measurement.mdx)。
 '''
 translate = '''
-Related pages: [Cloud LUT Library](../../lut-management/cloud-lut-library/cloud-lut-library.mdx) · [Material profiles or classic LUTs?](../../../knowledge/material-profile-selection/material-profile-selection.mdx) · [Gamut coverage](../material-gamut/material-gamut.mdx).
+Related pages: [Cloud LUT Library](../../lut-management/cloud-lut-library/cloud-lut-library.mdx) · [Choosing Between Material Profiles and Classic LUTs](../../../knowledge/material-profile-selection/material-profile-selection.mdx) · [Gamut Coverage](../material-gamut/material-gamut.mdx) · [Lumina Box Gradient Strip Specifications & Verification](../../../tutorials/box-measurement/box-measurement.mdx).
 '''

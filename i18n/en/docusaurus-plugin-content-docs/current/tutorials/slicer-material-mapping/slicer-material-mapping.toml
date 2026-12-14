@@ -1,6 +1,6 @@
 [metadata]
 migration_layout = "preserved English structure; root blocks retain grouped or omitted source sections"
-reviewed_source = "aecfb5e129badfe04f69d6a13a8098052d9489003a8660f2ff1e01886fd11652"
+reviewed_source = "7b253b076ba1f1402a11ade7bf7d4024272021a4c49498ce70fe21c17dd227eb"
 
 [[block]]
 key = "f58351d2dae08969"
@@ -1335,6 +1335,26 @@ origin = '''
 '''
 translate = '''
 Slicer swatches are approximate screen colors. As long as each object points to the right project filament and that project filament maps to the right physical slot, the printer will extrude the intended spool.
+'''
+
+[[block]]
+key = "a74a4351f57401a2"
+type = "heading"
+origin = '''
+### 切片器切到 15% 左右很久不动，应该继续等还是先改图？
+'''
+translate = '''
+### Slicing pauses around 15% for a long time—should I wait or edit the image?
+'''
+
+[[block]]
+key = "345210f31acf84e6"
+type = "paragraph"
+origin = '''
+请先区分卡在 Lumina 生成、打开 3MF 还是切片器计算走线；若导入正常但切片计算很慢，建议保留原工程并按[三步小样对比法](../slicer-guide/slicer-guide.mdx#切片卡在-15-或耗时很久三步小样对比法)裁一块复杂局部，在相同喷嘴与物理尺寸下比较原图、减色清理和转矢量的切片时间与细节。另外，在切片器中手动添加高度范围修改器前，先展开对象检查是否已经存在 Lumina 自动写入的[底板层高修改器](../../reference/settings-import-export/base-layer-modifier/base-layer-modifier.mdx)，避免重复叠加冲突。
+'''
+translate = '''
+Separate whether the stall occurs during Lumina export, opening the 3MF, or toolpath slicing. If the 3MF opens cleanly but slicing drags, keep your original project and follow the [three-step small sample test](../slicer-guide/slicer-guide.mdx#slicing-stuck-around-15-three-step-small-sample-test) to compare the original bitmap, a denoised version, and a local SVG at identical nozzle and physical scale. Also, before adding manual height range modifiers in your slicer, expand the object first to check whether Lumina already wrote an automatic [Base-plate layer-height modifier](../../reference/settings-import-export/base-layer-modifier/base-layer-modifier.mdx) so ranges do not collide.
 '''
 
 [[block]]

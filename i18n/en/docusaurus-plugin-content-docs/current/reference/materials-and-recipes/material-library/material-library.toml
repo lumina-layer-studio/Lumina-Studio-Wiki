@@ -1,5 +1,5 @@
 [metadata]
-reviewed_source = "507760d7d276d85ac7faa0febb418bb856d46c6b97c98acd4d8c3e84d4ba1f40"
+reviewed_source = "8435f97f75afbbb69b394d6d614c04420f3963206d6455020e667edf13e75a52"
 
 [[block]]
 key = "8dad3d61d33e952a"
@@ -286,13 +286,13 @@ translate = '''
 '''
 
 [[block]]
-key = "1e51be806d20bccd"
+key = "aa3c3622aa133b0a"
 type = "paragraph"
 origin = '''
-顶部工具栏中，“全选耗材”用于快速勾选当前列表中的档案以便批量导出；“刷新耗材库”用于重新读取本地存储中的最新档案列表。
+顶部工具栏中，“选择耗材”会进入多选模式，可配合“全选耗材”和“导出所选耗材”批量备份本地档案；当前公开版本不支持多选一键删除，删除操作保留在单份耗材卡片的详情中逐份确认（删除前建议先导出 ZIP 备份）。“刷新耗材库”用于重新读取本地存储中的最新档案列表。
 '''
 translate = '''
-In the top toolbar, **Select All** selects every archive in the list for batch export, and **Refresh Library** reloads the latest archives from local storage.
+In the top toolbar, **Select materials** opens multi-select mode so you can use **Select All** and **Export Selected** for batch ZIP backups; the current public release does not provide one-click batch deletion—single-profile deletion stays on each card's detail panel with confirmation (export a ZIP backup before deleting). **Refresh Library** reloads the latest local profiles from storage.
 '''
 
 [[block]]

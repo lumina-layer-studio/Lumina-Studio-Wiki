@@ -1,6 +1,6 @@
 [metadata]
 migration_layout = "preserved English structure; root blocks retain grouped or omitted source sections"
-reviewed_source = "63672d52d9d366fbfccb41a94df6be840573a91706fdcdbae74e32b1f70ab76d"
+reviewed_source = "570c30605aa1aab74e4423fa5db3f09c34ac992b19fdb43168e6ac9143dfb42a"
 
 [[block]]
 key = "71a60f8ac850cff2"
@@ -766,6 +766,307 @@ OrcaSlicer and its derivatives share the same parameter layout. Apply the equiva
 '''
 
 [[block]]
+key = "c3aa0517bbe69415"
+type = "heading"
+origin = '''
+## 切片卡在 15% 或耗时很久：三步小样对比法
+'''
+translate = '''
+## Slicing stuck around 15%: three-step small sample test
+'''
+
+[[block]]
+key = "8d37043ada86846f"
+type = "paragraph"
+origin = '''
+导出 3MF 成功后，如果在切片软件里切到 15% 左右停留十几分钟甚至更久（常见于像素画、杂色较多的位图或高节点数矢量图），先不要急着强关软件，也不要把某一次等待时间当成固定超时标准。
+'''
+translate = '''
+After a 3MF exports cleanly, slicing may stall around 15% for ten minutes or longer—especially on pixel art, noisy bitmaps, or dense vector files. Do not force-quit immediately, and do not treat a single wait duration as a universal timeout.
+'''
+
+[[block]]
+key = "057252a857d59bb3"
+type = "paragraph"
+origin = '''
+先分清卡在哪一个阶段：
+'''
+translate = '''
+Separate which stage is slow first:
+'''
+
+[[block]]
+key = "54e57b5b09c16fe9"
+type = "list"
+composite = true
+origin = '''
+{{54e57b5b09c16fe9-7b107613b916f180}}
+{{54e57b5b09c16fe9-27b38180860503f5}}
+{{54e57b5b09c16fe9-371ee76ff4c4779e}}
+'''
+translate = '''
+{{54e57b5b09c16fe9-7b107613b916f180}}
+{{54e57b5b09c16fe9-27b38180860503f5}}
+{{54e57b5b09c16fe9-371ee76ff4c4779e}}
+'''
+
+[[block]]
+key = "54e57b5b09c16fe9-7b107613b916f180"
+type = "listItem"
+composite = true
+origin = '''
+- {{54e57b5b09c16fe9-7b107613b916f180-73cfca34a17300d5}}
+'''
+translate = '''
+- {{54e57b5b09c16fe9-7b107613b916f180-73cfca34a17300d5}}
+'''
+
+[[block]]
+key = "54e57b5b09c16fe9-7b107613b916f180-73cfca34a17300d5"
+type = "paragraph"
+origin = '''
+**Lumina 生成预览或导出阶段慢**：按[网页端生成与下载故障排查](../../knowledge/web-generation-troubleshooting/web-generation-troubleshooting.mdx)排查；
+'''
+translate = '''
+**Slow during Lumina preview or export**: see [Web Generation and Download Troubleshooting](../../knowledge/web-generation-troubleshooting/web-generation-troubleshooting.mdx);
+'''
+
+[[block]]
+key = "54e57b5b09c16fe9-27b38180860503f5"
+type = "listItem"
+composite = true
+origin = '''
+- {{54e57b5b09c16fe9-27b38180860503f5-c91dcd1d948b5fea}}
+'''
+translate = '''
+- {{54e57b5b09c16fe9-27b38180860503f5-c91dcd1d948b5fea}}
+'''
+
+[[block]]
+key = "54e57b5b09c16fe9-27b38180860503f5-c91dcd1d948b5fea"
+type = "paragraph"
+origin = '''
+**切片软件打开 3MF 本身报错或打不开**：按[切片器检测与 3MF 打开排障](../../knowledge/slicer-path-and-open-troubleshooting/slicer-path-and-open-troubleshooting.mdx)排查；
+'''
+translate = '''
+**Error or failure while opening the 3MF in the slicer**: see [Slicer Detection and 3MF Opening Troubleshooting](../../knowledge/slicer-path-and-open-troubleshooting/slicer-path-and-open-troubleshooting.mdx);
+'''
+
+[[block]]
+key = "54e57b5b09c16fe9-371ee76ff4c4779e"
+type = "listItem"
+composite = true
+origin = '''
+- {{54e57b5b09c16fe9-371ee76ff4c4779e-6c50fa718c8e637a}}
+'''
+translate = '''
+- {{54e57b5b09c16fe9-371ee76ff4c4779e-6c50fa718c8e637a}}
+'''
+
+[[block]]
+key = "54e57b5b09c16fe9-371ee76ff4c4779e-6c50fa718c8e637a"
+type = "paragraph"
+origin = '''
+**导入正常，只在点击“切片”计算刀路时长时间停住**：用下面三步小样快速判断该继续等还是先改图。
+'''
+translate = '''
+**Opens normally, but stalls during toolpath slicing**: run the three-step small sample test below to decide whether to wait or simplify the artwork.
+'''
+
+[[block]]
+key = "063f16f18ed398b2"
+type = "heading"
+origin = '''
+### 第一步：保留原工程，裁一块复杂局部做基准
+'''
+translate = '''
+### Step 1: Keep the original project and crop one complex patch as a baseline
+'''
+
+[[block]]
+key = "714c7e6679c566cb"
+type = "paragraph"
+origin = '''
+把原工程完整留好不动。从原图中裁出一块颜色切换最密集的局部区域，固定好本次计划使用的喷嘴尺寸，并按与整图相同的物理比例（每毫米对应的像素数一致）导出 3MF，在切片软件里记录这段小样的切片耗时和走线细节。
+'''
+translate = '''
+Keep your full original project untouched. Crop one small area with the densest color changes, lock your target nozzle diameter, export at the exact same physical scale (same pixels per millimeter as the full print), and record both slicing time and toolpath detail.
+'''
+
+[[block]]
+key = "057b29cb3281f749"
+type = "heading"
+origin = '''
+### 第二步：同尺寸对比三种处理方案
+'''
+translate = '''
+### Step 2: Compare three treatments at the same physical size
+'''
+
+[[block]]
+key = "6932016c7622daf0"
+type = "paragraph"
+origin = '''
+保持喷嘴、层高与小样物理尺寸不变，分别导出以下三份小样并对比切片耗时与画面细节：
+'''
+translate = '''
+Keeping nozzle, layer height, and sample physical size identical, export and compare three small samples:
+'''
+
+[[block]]
+key = "67746b2b44cce4dc"
+type = "list"
+composite = true
+origin = '''
+{{67746b2b44cce4dc-7a82c05b2b7ab7b8}}
+{{67746b2b44cce4dc-878b7e07e7209b69}}
+{{67746b2b44cce4dc-65c1d734604e3b32}}
+'''
+translate = '''
+{{67746b2b44cce4dc-7a82c05b2b7ab7b8}}
+{{67746b2b44cce4dc-878b7e07e7209b69}}
+{{67746b2b44cce4dc-65c1d734604e3b32}}
+'''
+
+[[block]]
+key = "67746b2b44cce4dc-7a82c05b2b7ab7b8"
+type = "listItem"
+composite = true
+origin = '''
+1. {{67746b2b44cce4dc-7a82c05b2b7ab7b8-6ad90718fe8d07e4}}
+'''
+translate = '''
+1. {{67746b2b44cce4dc-7a82c05b2b7ab7b8-6ad90718fe8d07e4}}
+'''
+
+[[block]]
+key = "67746b2b44cce4dc-7a82c05b2b7ab7b8-6ad90718fe8d07e4"
+type = "paragraph"
+origin = '''
+**原图直接转换**：作为时间和画质基准；
+'''
+translate = '''
+**Original artwork as-is**: baseline slicing time and fidelity;
+'''
+
+[[block]]
+key = "67746b2b44cce4dc-878b7e07e7209b69"
+type = "listItem"
+composite = true
+origin = '''
+2. {{67746b2b44cce4dc-878b7e07e7209b69-9f8f1da7c579d00c}}
+'''
+translate = '''
+2. {{67746b2b44cce4dc-878b7e07e7209b69-9f8f1da7c579d00c}}
+'''
+
+[[block]]
+key = "67746b2b44cce4dc-878b7e07e7209b69-9f8f1da7c579d00c"
+type = "paragraph"
+origin = '''
+**减色 / 清理杂色后的位图**：合并背景噪点、压掉肉眼几乎看不出的细碎孤立杂色后再转换；
+'''
+translate = '''
+**Color-reduced / denoised bitmap**: clean up background speckles and tiny isolated color noise before converting;
+'''
+
+[[block]]
+key = "67746b2b44cce4dc-65c1d734604e3b32"
+type = "listItem"
+composite = true
+origin = '''
+3. {{67746b2b44cce4dc-65c1d734604e3b32-d9da9caa77e6367a}}
+'''
+translate = '''
+3. {{67746b2b44cce4dc-65c1d734604e3b32-d9da9caa77e6367a}}
+'''
+
+[[block]]
+key = "67746b2b44cce4dc-65c1d734604e3b32-d9da9caa77e6367a"
+type = "paragraph"
+origin = '''
+**局部转矢量（SVG）**：适合边界清晰、平涂色块或像素画类素材。
+'''
+translate = '''
+**Local vector (SVG) conversion**: best suited for flat fills, crisp edges, or pixel-style art.
+'''
+
+[[block]]
+key = "5d4a874f88c07c72"
+type = "heading"
+origin = '''
+### 第三步：按画面类型决定正式方案
+'''
+translate = '''
+### Step 3: Pick the full-print path by artwork type
+'''
+
+[[block]]
+key = "9182e3093df74b4d"
+type = "list"
+composite = true
+origin = '''
+{{9182e3093df74b4d-ca0db0172e855748}}
+{{9182e3093df74b4d-d7176ea98f415487}}
+'''
+translate = '''
+{{9182e3093df74b4d-ca0db0172e855748}}
+{{9182e3093df74b4d-d7176ea98f415487}}
+'''
+
+[[block]]
+key = "9182e3093df74b4d-ca0db0172e855748"
+type = "listItem"
+composite = true
+origin = '''
+- {{9182e3093df74b4d-ca0db0172e855748-d4c9c95e9c420753}}
+'''
+translate = '''
+- {{9182e3093df74b4d-ca0db0172e855748-d4c9c95e9c420753}}
+'''
+
+[[block]]
+key = "9182e3093df74b4d-ca0db0172e855748-d4c9c95e9c420753"
+type = "paragraph"
+origin = '''
+**平涂、徽标、清晰色块或像素风**：优先采用矢量（SVG）或减色清理后的方案，大幅减少细碎走线计算量；
+'''
+translate = '''
+**Flat fills, logos, crisp shapes, and pixel art**: prefer Vector (SVG) or color-cleaned bitmaps to cut redundant micro-toolpaths;
+'''
+
+[[block]]
+key = "9182e3093df74b4d-d7176ea98f415487"
+type = "listItem"
+composite = true
+origin = '''
+- {{9182e3093df74b4d-d7176ea98f415487-04d03c3f349c0cf9}}
+'''
+translate = '''
+- {{9182e3093df74b4d-d7176ea98f415487-04d03c3f349c0cf9}}
+'''
+
+[[block]]
+key = "9182e3093df74b4d-d7176ea98f415487-04d03c3f349c0cf9"
+type = "paragraph"
+origin = '''
+**照片、厚涂插画与柔和渐变**：继续保留高保真模式，优先通过清理孤立杂色与确认物理尺寸来缩短切片时间，不要强行把连续渐变降级为扁平矢量色块。
+'''
+translate = '''
+**Photos, painterly illustrations, and soft gradients**: stay in High-Fidelity mode and trim isolated noise or verify physical scale rather than flattening smooth gradients into vector blocks.
+'''
+
+[[block]]
+key = "0e75864deb7c34fe"
+type = "paragraph"
+origin = '''
+不同模式的选择依据见[高保真、像素艺术与矢量模式怎么选？](../../knowledge/image-mode-selection/image-mode-selection.mdx)。
+'''
+translate = '''
+For full mode comparisons, see [How to Choose Between High-Fidelity, Pixel Art, and Vector Mode](../../knowledge/image-mode-selection/image-mode-selection.mdx).
+'''
+
+[[block]]
 key = "b40055421a9d53ca"
 type = "heading"
 origin = '''
@@ -780,13 +1081,129 @@ Textured PEI build plates imprint their surface grain onto the bottom of a print
 '''
 
 [[block]]
-key = "d83545f848d89e1f"
+key = "af1ba6a81b86d473"
 type = "paragraph"
 origin = '''
-使用 PEI 纹理热床打印板时，底面纹路可能印在色卡或版画表面。若希望避开热床底纹，可将模型翻转 180° 使显色面朝上打印，并配合高度范围修改器加快背板打印速度：
+使用 PEI 纹理热床打印板时，底面纹路可能印在色卡或版画表面。较新版本的 Lumina Studio 已在生成设置中直接支持单面“观赏面朝上”以及自动写入底板可变层高；若你需要按旧版方式手动翻转模型并配置高度范围修改器，请先做以下冲突排查：
 '''
 translate = '''
-On a standard gradient card, the backing plate is `1.6 mm` thick. Once flipped, the white backing occupies `0–1.6 mm`. Set global **Initial layer height** to `0.2 mm`.
+On textured PEI build plates, plate grain can transfer onto a face-down print. Recent Lumina Studio builds already support single-sided viewing-face-up exports and automatic backing layer-height modifiers; if you flip a model manually and configure a height range modifier by hand, run this conflict check first:
+'''
+
+[[block]]
+key = "27ba210f8dc10cd1"
+type = "admonition"
+composite = true
+origin = '''
+:::warning[动手前先检查是否已有自动高度范围]
+{{27ba210f8dc10cd1-7600eca069a94de2}}
+:::
+'''
+translate = '''
+:::warning[Check for existing automatic height ranges before adding manual ones]
+{{27ba210f8dc10cd1-7600eca069a94de2}}
+:::
+'''
+
+[[block]]
+key = "27ba210f8dc10cd1-7600eca069a94de2"
+type = "list"
+composite = true
+origin = '''
+{{27ba210f8dc10cd1-7600eca069a94de2-dd10153c2f6424ca}}
+{{27ba210f8dc10cd1-7600eca069a94de2-53ec090fad0a9024}}
+{{27ba210f8dc10cd1-7600eca069a94de2-8e441ff3cfab09c2}}
+{{27ba210f8dc10cd1-7600eca069a94de2-d1b050ffa5048fad}}
+'''
+translate = '''
+{{27ba210f8dc10cd1-7600eca069a94de2-dd10153c2f6424ca}}
+{{27ba210f8dc10cd1-7600eca069a94de2-53ec090fad0a9024}}
+{{27ba210f8dc10cd1-7600eca069a94de2-8e441ff3cfab09c2}}
+{{27ba210f8dc10cd1-7600eca069a94de2-d1b050ffa5048fad}}
+'''
+
+[[block]]
+key = "27ba210f8dc10cd1-7600eca069a94de2-dd10153c2f6424ca"
+type = "listItem"
+composite = true
+origin = '''
+1. {{27ba210f8dc10cd1-7600eca069a94de2-dd10153c2f6424ca-5b34df7ddde52aab}}
+'''
+translate = '''
+1. {{27ba210f8dc10cd1-7600eca069a94de2-dd10153c2f6424ca-5b34df7ddde52aab}}
+'''
+
+[[block]]
+key = "27ba210f8dc10cd1-7600eca069a94de2-dd10153c2f6424ca-5b34df7ddde52aab"
+type = "paragraph"
+origin = '''
+先在切片软件左侧切换到“对象”列表并展开模型，检查是否已经存在 Lumina 自动写入的高度范围修改器。
+'''
+translate = '''
+Switch to the slicer's **Objects** list and expand the model to check whether Lumina already wrote automatic height range modifiers.
+'''
+
+[[block]]
+key = "27ba210f8dc10cd1-7600eca069a94de2-53ec090fad0a9024"
+type = "listItem"
+composite = true
+origin = '''
+2. {{27ba210f8dc10cd1-7600eca069a94de2-53ec090fad0a9024-e03f75be2d22685f}}
+'''
+translate = '''
+2. {{27ba210f8dc10cd1-7600eca069a94de2-53ec090fad0a9024-e03f75be2d22685f}}
+'''
+
+[[block]]
+key = "27ba210f8dc10cd1-7600eca069a94de2-53ec090fad0a9024-e03f75be2d22685f"
+type = "paragraph"
+origin = '''
+如果已有自动范围，先核对底板终点和首个显色层的位置，**不要在上面直接叠加第二套手工高度范围**。
+'''
+translate = '''
+If automatic ranges already exist, verify where the backing ends and where the first color layer begins—**do not stack a second manual height range on top**.
+'''
+
+[[block]]
+key = "27ba210f8dc10cd1-7600eca069a94de2-8e441ff3cfab09c2"
+type = "listItem"
+composite = true
+origin = '''
+3. {{27ba210f8dc10cd1-7600eca069a94de2-8e441ff3cfab09c2-b1b74338c1d3f13b}}
+'''
+translate = '''
+3. {{27ba210f8dc10cd1-7600eca069a94de2-8e441ff3cfab09c2-b1b74338c1d3f13b}}
+'''
+
+[[block]]
+key = "27ba210f8dc10cd1-7600eca069a94de2-8e441ff3cfab09c2-b1b74338c1d3f13b"
+type = "paragraph"
+origin = '''
+确实需要手工控制时，先在 Lumina 的“设置 → 打印与切片”关闭[底板层高修改器](../../reference/settings-import-export/base-layer-modifier/base-layer-modifier.mdx)，重新导出 3MF 后再按下方步骤添加。
+'''
+translate = '''
+If you need full manual control, turn off [Base-plate layer-height modifier](../../reference/settings-import-export/base-layer-modifier/base-layer-modifier.mdx) under **Settings → Printer & Slicer**, re-export the 3MF, and then follow the manual steps below.
+'''
+
+[[block]]
+key = "27ba210f8dc10cd1-7600eca069a94de2-d1b050ffa5048fad"
+type = "listItem"
+composite = true
+origin = '''
+4. {{27ba210f8dc10cd1-7600eca069a94de2-d1b050ffa5048fad-e30b5f2140018e81}}
+'''
+translate = '''
+4. {{27ba210f8dc10cd1-7600eca069a94de2-d1b050ffa5048fad-e30b5f2140018e81}}
+'''
+
+[[block]]
+key = "27ba210f8dc10cd1-7600eca069a94de2-d1b050ffa5048fad-e30b5f2140018e81"
+type = "paragraph"
+origin = '''
+保留原始工程，每次只改一个变量（层高范围、填充图案或朝向分开改），改完一项就切一次预览确认层高、填充和显色层数。
+'''
+translate = '''
+Keep the original project intact and change only one variable at a time (height range, infill pattern, or orientation), previewing layer heights, infill, and color layer count after each change.
 '''
 
 [[block]]
@@ -888,32 +1305,35 @@ Slice the plate and inspect the top layers in **Preview**. The uppermost **5** l
 '''
 
 [[block]]
-key = "952384f4b885c411"
+key = "bf0e8bfaa2a3e139"
 type = "list"
 composite = true
 origin = '''
-{{952384f4b885c411-952384f4b885c411}}
+{{bf0e8bfaa2a3e139-bf0e8bfaa2a3e139}}
 '''
 translate = '''
+{{bf0e8bfaa2a3e139-bf0e8bfaa2a3e139}}
 '''
 
 [[block]]
-key = "952384f4b885c411-952384f4b885c411"
+key = "bf0e8bfaa2a3e139-bf0e8bfaa2a3e139"
 type = "listItem"
 composite = true
 origin = '''
-3. {{952384f4b885c411-952384f4b885c411-7fda383578812aaa}}
+3. {{bf0e8bfaa2a3e139-bf0e8bfaa2a3e139-5f84c06d3eb65b02}}
 '''
 translate = '''
+3. {{bf0e8bfaa2a3e139-bf0e8bfaa2a3e139-5f84c06d3eb65b02}}
 '''
 
 [[block]]
-key = "952384f4b885c411-952384f4b885c411-7fda383578812aaa"
+key = "bf0e8bfaa2a3e139-bf0e8bfaa2a3e139-5f84c06d3eb65b02"
 type = "paragraph"
 origin = '''
-切片后检查最顶部的显色层：正常情况下最上方应恰好为 `5` 层颜色层；若变成 `4` 层或 `6` 层，请重新核对首层层高与修改器高度范围。
+切片后检查最顶部的显色层：以 5 层配方的示例模型为例，正常情况下最上方应恰好为 `5` 层颜色层；若变成 `4` 层或 `6` 层，请重新核对首层层高与修改器高度范围。**这里的 `5` 层仅适用于该示例配方**；如果当前作品使用了动态层数或其他自定义显色层数，请以你在 Lumina 中实际设置的显色层数为准核对。
 '''
 translate = '''
+After slicing, inspect the topmost color layers: for this 5-layer example recipe, the top should show exactly `5` color layers; if it shows `4` or `6`, re-check the initial layer height and height range modifier. **The `5`-layer count applies only to this example recipe**—when using dynamic layers or another custom layer count, match the color layer count configured in Lumina.
 '''
 
 [[block]]
@@ -933,12 +1353,12 @@ translate = '''
 '''
 
 [[block]]
-key = "a02a04306627a110"
+key = "23f6b81117fe0a01"
 type = "admonition"
 composite = true
 origin = '''
 :::tip[换算背板厚度]
-{{a02a04306627a110-1394763757b3a8b8}}
+{{23f6b81117fe0a01-e088b8e0b8a40608}}
 :::
 '''
 translate = '''
@@ -948,10 +1368,11 @@ Match the modifier range to your model's actual backing thickness. For example, 
 '''
 
 [[block]]
-key = "a02a04306627a110-1394763757b3a8b8"
+key = "23f6b81117fe0a01-e088b8e0b8a40608"
 type = "paragraph"
 origin = '''
-日常打印其他版画模型时，只需按实际生成的背板厚度设置高度范围即可。例如生成时将背板厚度设为 `1 mm`，则首层层高设为 `0.2 mm`，高度范围修改器设为 `0–1 mm`、层高 `0.2 mm`，即可在不影响顶部 `5` 层显色层的前提下快速打完背板。
+日常打印其他版画模型时，只需按实际生成的背板厚度设置高度范围即可。例如生成时将背板厚度设为 `1 mm`，则首层层高设为 `0.2 mm`，高度范围修改器设为 `0–1 mm`、层高 `0.2 mm`，再按当前作品实际的显色层数逐层核对顶部彩色层即可。
 '''
 translate = '''
+For other lithophane or multi-color prints, set the height range to your actual generated backing thickness. For example, with a `1 mm` backing, set the initial layer height to `0.2 mm` and the height range modifier to `0–1 mm` at `0.2 mm` layer height, then verify the actual top color layer count for your project.
 '''

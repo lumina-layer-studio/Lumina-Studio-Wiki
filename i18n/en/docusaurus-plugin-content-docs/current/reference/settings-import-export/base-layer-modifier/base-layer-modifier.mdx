@@ -1,12 +1,12 @@
 ---
-title: "Base-plate Layer-height Modifier"
-description: "How the Base-plate Layer-height Modifier calculates variable layer ranges, where it applies, and when it is skipped."
+title: "Base-Plate Layer-Height Modifier"
+description: "How Lumina computes and writes automatic backing layer-height ranges, compatible slicers, skip conditions, and avoiding conflicts with manual height ranges."
 sidebar_position: 2
 ---
 
 # Base-plate Layer-height Modifier
 
-**Base-plate Layer-height Modifier** writes variable layer-height ranges into the exported 3MF so the plain backing prints with coarser layers to save time, while the colored artwork above retains its fine layer height.
+Enabling **Base-plate layer-height modifier** under **Settings → Printer & Slicer** writes variable layer-height ranges into exported 3MF projects: pure backing layers print with a coarser layer height to save time while the color layers stay at the fine target layer height.
 
 <img
   src={require('./assets/01-base-layer-modifier.webp').default}
@@ -15,21 +15,29 @@ sidebar_position: 2
 
 ## Layer-height rules
 
-The base-plate layer height equals half the nozzle diameter:
+During 3MF export, Lumina accounts for the fixed first layer, nozzle diameter, and selected machine layer-height limits, then picks the safest coarse height closest to `nozzle × 0.5` that **lands cleanly on the backing boundary** (typical targets shown below):
 
-| Nozzle | Base-plate layer height |
+| Nozzle | Typical target backing layer height |
 | --- | --- |
-| 0.2 mm | 0.1 mm |
-| 0.4 mm | 0.2 mm |
+| 0.2 mm | 0.10 mm |
+| 0.4 mm | 0.20 mm |
 
-Lumina Studio writes this range into the 3MF `layer_config_ranges` metadata, allowing compatible slicers to apply separate layer heights to the backing and color layers within the same object.
+If the nominal target height does not divide the remaining backing thickness evenly, Lumina selects another safe height that lands cleanly on the boundary so remainder rounding never drops or shifts color layers. The calculated intervals are written to `layer_config_ranges` inside the 3MF for the slicer to apply automatically.
 
-## Scope
+## Compatibility and automatic skip conditions
 
-- Supported for Bambu-family slicer output only; hidden when another slicer is selected.
-- Automatically skipped on double-sided models, which require symmetric layer sequencing across both faces.
-- Regenerate the 3MF after toggling this option or changing the nozzle size.
+- Supported slicers that accept `layer_config_ranges`: Bambu Studio, OrcaSlicer, Snapmaker Orca, ElegooSlicer, Anycubic Slicer Next, Flash Studio Desktop, QIDI Studio, and PrusaSlicer. Switching to an unsupported slicer hides this toggle automatically.
+- Applies only to the compatible slicer currently chosen in Settings and uses that slicer's printer limits.
+- Automatically skipped for **double-sided prints**, **reliefs**, **model textures**, **separate-project backing exports**, or whenever no safe coarse layer height exists for the chosen backing thickness and printer.
+- Re-export the 3MF after changing this toggle, switching slicers, or changing nozzle sizes.
 
-Inspect the sliced layer-height preview before printing to confirm smooth transitions between the backing and color layers.
+## Do not stack manual height ranges on top of automatic ranges
 
-See [Why Base-color Layer Height Must Match](../../../knowledge/base-color-layer-height/base-color-layer-height.mdx) for details on how first layers, color layers, and backing thickness work together.
+Recent 3MF exports already include automatic backing layer-height ranges by default. If you follow an older slicing guide (such as flipping a print face-up and right-clicking **Height range modifier**), check in this order so conflicting ranges do not block edits, miscount layers, or coarsen the color face:
+
+1. **Expand the object list first**: switch to the slicer's **Objects** tab and expand the model to see whether Lumina already wrote automatic height ranges.
+2. **Check existing boundaries before editing**: if automatic ranges are present, inspect where the backing ends and where the first color layer starts rather than adding a second overlapping height range.
+3. **Turn off the toggle and re-export for full manual control**: if you want to define height ranges manually in the slicer, disable **Base-plate layer-height modifier** in **Settings → Printer & Slicer**, **re-export a clean 3MF**, then add your manual range and compare previews.
+4. **Change one variable at a time when troubleshooting**: keep the original 3MF intact instead of changing orientation, infill pattern (such as Gyroid), and manual height ranges all at once. Re-slice after each change to inspect layer heights, infill toolpaths, and color layer count separately.
+
+For how first layer, color layers, and backing interact, see [Why Base-Color Layer Height Must Match](../../../knowledge/base-color-layer-height/base-color-layer-height.mdx); for the legacy manual height-range walkthrough, see [Slicer Guide](../../../tutorials/slicer-guide/slicer-guide.mdx#advanced-workflow-print-with-the-color-surface-on-top).

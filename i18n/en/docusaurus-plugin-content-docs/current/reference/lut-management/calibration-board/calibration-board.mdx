@@ -28,6 +28,22 @@ After generation, the right panel displays the full-board preview alongside per-
 
 Keep the outer positioning border intact when photographing and cropping the board. During extraction, select the exact color mode and page number used to generate each board, and keep each extraction session limited to photos from the same calibration mode.
 
+## What if a multi-plate calibration board collides with the prime tower?
+
+Plate 2 and later plates generated in 5-color extended or 8-color mode occupy a large footprint and may overlap the default prime tower position in your slicer. **Never scale down the calibration board to make room**—scaling alters patch size, spacing, and layer height ratios, which breaks LUT extraction alignment.
+
+<img
+  src={require('./assets/02-prime-tower-clearance.webp').default}
+  alt="Explanatory diagram: keep the calibration board at 100% scale and move, reshape, or split plates instead of shrinking the board"
+/>
+
+Keep the calibration board at 100% original geometry and resolve clearance in this order:
+
+1. **Reposition the prime tower**: in the slicer's Prepare view, drag the prime tower to an open edge outside the board border;
+2. **Reshape the prime tower**: under **Others → Prime tower**, turn off **Enable rib wall** and increase **Width** to flatten the tower into a slim strip (see [Slicer Guide: Reshape the prime tower](../../../tutorials/slicer-guide/slicer-guide.mdx#step-8-reshape-the-prime-tower));
+3. **Split plates or adjust Patch Size in Lumina**: move extra pages onto separate build plates, or return to this page and reduce **Patch Size** before regenerating rather than scaling inside the slicer;
+4. **Check top-down sliced preview**: after slicing, inspect the top-down view to confirm the entire calibration border clears the prime tower and stays within the printable area.
+
 Next:
 
 - [LUT Extraction Workflow](../lut-extractor/lut-extractor.mdx)
