@@ -27,6 +27,11 @@ You can also open the dropdown menu next to the button and select **Generate & D
 
 If a filament-preset or build-plate prompt appears before generation, confirm those choices first. Whenever you edit the artwork, color assignments, or structure settings, generate a fresh 3MF so your exported file reflects the latest changes. In the desktop app, you can configure a default save folder in Settings; save dialogs open there first while still letting you pick another folder per download.
 
+## Automatic planar print tuning and 3MF compression
+
+- **`0°` monotonic solid infill and optical shell alignment for planar prints:** For standard planar exports (face down, flat face up, or double-sided—excluding relief, model texture, and custom 3MF templates), Lumina Studio matches bottom or top shell layers to the actual single-side optical layer count (including transparent coating) and applies uniform `0°` monotonic internal solid infill across all 8 natively supported slicers so criss-cross lines do not show through thin optical layers.
+- **Compressed 3MF project bundling:** When exporting a 3MF with embedded editable project data, Lumina applies fast compression to large geometry data while leaving already-compressed images untouched, keeping file size much smaller without slowing down slicer loading or hurting compatibility.
+
 ## Checks in Your Slicer
 
 A 3MF carries mesh geometry and material metadata, while your slicer controls the final machine-specific settings. Before sending a print job, verify:

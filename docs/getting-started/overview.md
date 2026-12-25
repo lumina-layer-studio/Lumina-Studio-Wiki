@@ -6,7 +6,7 @@ sidebar_position: 1
 
 # Lumina Studio
 
-项目源码与本地运行说明见 [Lumina-Layers 公开仓库](https://github.com/lumina-layer-studio/Lumina-Layers)。如果通过启动器安装时遇到激活提示，请查看[使用启动器激活 Lumina Studio](./launcher-activation/launcher-activation.mdx)。
+项目源码与本地运行说明见 [Lumina-Layers 公开仓库](https://github.com/lumina-layer-studio/Lumina-Layers)。如果通过启动器安装时遇到激活提示，请查看[使用启动器激活 Lumina Studio](./launcher-activation/launcher-activation.mdx)；了解启动器作品库、长按防误触与旧版覆盖更新，请查看[启动器作品库、防误触与更新维护](./launcher-library-and-updates/launcher-library-and-updates.mdx)。
 
 ## 项目介绍
 
@@ -18,7 +18,7 @@ Lumina Studio 是面向多材料 FDM 叠色打印的开源软件。它基于实�
 Lumina Studio 内置图像矢量化工具，使用方法见[从位图生成 SVG](../knowledge/bitmap-to-svg/bitmap-to-svg.mdx)。你也可以使用独立开源工具：https://github.com/Neroued/neroued_vectorizer
 :::
 
-我们与多家耗材厂商合作，直接基于各品牌现有的量产颜色打印并精校拍摄色卡预设，不要求厂商定制特定颜色或透光率，也不收取合作费用。部分渠道推广链接产生的少量佣金全部用于社区抽奖与项目开发。同时，软件完全支持用户自制并分享色卡与耗材档案。
+我与多家耗材厂商合作，直接基于各品牌现有的量产颜色打印并精校拍摄色卡预设，不要求厂商定制特定颜色或透光率，也不收取合作费用。部分渠道推广链接产生的少量佣金全部用于社区抽奖与项目开发。同时，软件完全支持用户自制并分享色卡与耗材档案。
 
 :::tip[项目理念]
 开源开放，合作共创。

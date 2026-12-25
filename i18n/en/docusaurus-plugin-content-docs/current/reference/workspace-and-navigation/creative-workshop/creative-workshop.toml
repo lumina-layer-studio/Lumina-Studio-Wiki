@@ -1,20 +1,20 @@
 [metadata]
-reviewed_source = "3a537cd7943c791475405c477f5ab1635374c1c2b5cd31e31bcd79d2d2dbb035"
+reviewed_source = "d83465a0409cd48b9a8cb5dc46bae746ddd7d19d594e50937a2af219b8ac3507"
 
 [[block]]
-key = "4938421e702150b9"
+key = "15f42697586181f2"
 type = "yaml"
 origin = '''
 ---
 title: "创意工坊"
-description: "安装与管理隔离运行的图像扩展模块，配置本机托管 Python 后端，并将处理结果交回图像转换或耗材库。"
+description: "在统一目录中浏览、安装与管理创意工坊扩展模块，配置本机托管 Python 后端与测色硬件，并将处理结果交回图像转换或耗材库。"
 sidebar_position: 4
 ---
 '''
 translate = '''
 ---
 title: "Creative Workshop"
-description: "Install and manage sandboxed image extension modules, configure the managed local Python runtime, and hand results back to Converter or the material library."
+description: "Browse, install, and manage Creative Workshop modules from a unified catalog, configure local Python backends and colorimeter hardware, and send results back to Converter or the material library."
 sidebar_position: 4
 ---
 '''
@@ -30,59 +30,69 @@ translate = '''
 '''
 
 [[block]]
-key = "64e7ed0d2cfce832"
+key = "f233fee31b23f7ca"
 type = "paragraph"
 origin = '''
-主导航中的**创意工坊**用于在受控沙箱中浏览、安装和运行图像处理扩展模块（如拼豆工作台、像素边框生成等），处理完成后可直接将结果交回“图像转换”或本地耗材库，无需手动导出再重新上传。
+主导航中的**创意工坊**提供统一的扩展模块目录，用于浏览、安装和运行官方与社区图像处理扩展（如拼豆工作台、像素工坊、矢量化引擎、高度图与测色探头联动等）。处理完成后可直接将结果交回“图像转换”或本地耗材库，无需手动导出再重新上传。
 '''
 translate = '''
-**Creative Workshop** in the primary navigation bar lets you browse, install, and run sandboxed image-processing extension modules—such as the bead pattern workbench and pixel-border generator—and hand finished outputs straight to **Converter** or your local material library without manually exporting and re-uploading files.
+**Creative Workshop** in the primary navigation bar offers a unified catalog to browse, install, and run official and community extensions—such as Fuse Bead Studio, Pixel Border Studio, vectorizers, height-map tools, and colorimeter integrations. Finished outputs can be handed straight to **Converter** or your local material library without manual exporting and re-uploading.
 '''
 
 [[block]]
-key = "96703d3787d81430"
+key = "c99d90d90fe86e87"
 type = "mdxJsxFlowElement"
 origin = '''
 <img
   src={require('./assets/01-creative-workshop.webp').default}
-  alt="Lumina Studio 创意工坊的已安装与发现页面"
+  alt="Lumina Studio 创意工坊的发现页面，展示统一目录中的插件真实图标与右上角连接测色硬件入口"
 />
 '''
 translate = '''
 <img
   src={require('./assets/01-creative-workshop.webp').default}
-  alt="Installed and Discover views inside Creative Workshop in Lumina Studio"
+  alt="Discover view in Lumina Studio Creative Workshop showing real plugin icons in the unified catalog and the top-right Connect Colorimeter button"
 />
 '''
 
 [[block]]
-key = "644a1901ef0bfb4a"
+key = "74440ada825962be"
 type = "heading"
 origin = '''
-## 页面分区
+## 页面分区与极简目录
 '''
 translate = '''
-## Views
+## Views and unified catalog
 '''
 
 [[block]]
-key = "1604c988c1149483"
+key = "d23dd98965615992"
 type = "table"
 origin = '''
 | 视图 | 用途 |
 | --- | --- |
 | 已安装 | 查看本机已装模块的启用状态、当前版本号与更新提示，执行打开、停用、回退或卸载 |
-| 发现 | 从签名校验的工坊目录浏览官方及社区模块，查看权限说明并一键安装 |
+| 发现 | 从统一线上目录浏览全部官方与社区模块（兼容各代扩展格式），卡片直接展示插件真实图标、作者与简介，点击即可安装；网络波动时自动回退本地缓存目录 |
+| 开发者 | 导入本地 `.lumina-workshop` 单文件安装包，或填写仓库与版本号从 GitHub Release 安装调试 |
 | 存储 | 查看托管 Python 后端环境、共享模型与临时任务数据的磁盘占用并按需清理 |
-| 开发者 | 在桌面版中导入本地 `.lumina-workshop` 单文件包，或指定精确语义版本从 GitHub Release 安装调试 |
 '''
 translate = '''
 | View | Purpose |
 | --- | --- |
 | Installed | Check enabled status, installed versions, and update notices; open, disable, roll back, or uninstall modules |
-| Discover | Browse official and community modules from the signature-verified Workshop catalog, inspect permissions, and install |
+| Discover | Browse all official and community modules in one online catalog (supporting all extension generations) with real plugin icons, publisher names, and descriptions; falls back to cached catalog data if the network is temporarily unavailable |
+| Developer | Import a local `.lumina-workshop` package or install a specific version from a GitHub Release for testing |
 | Storage | Inspect disk usage across managed Python runtimes, shared models, and temporary task files, and clean them up on demand |
-| Developer | Import local `.lumina-workshop` bundles in the desktop app or install an exact semantic version from a GitHub Release for testing |
+'''
+
+[[block]]
+key = "0b16c29f0143e966"
+type = "paragraph"
+origin = '''
+页面右上角提供**连接测色硬件**按钮，默认收起不占首屏空间，需要配合串口测色探头使用时点击展开即可；未安装外部创作形态插件时，侧边栏不会显示多余的演示卡片。
+'''
+translate = '''
+The **Connect Colorimeter** button sits tucked away in the top-right corner so it stays out of the way until you need a serial colorimeter probe. When no external form-factor plugin is installed, the sidebar stays clean with no extra demo cards.
 '''
 
 [[block]]
@@ -96,78 +106,80 @@ Switching top-level pages preserves a module's saved local projects. Uninstallin
 '''
 
 [[block]]
-key = "09100360bcf6db7e"
+key = "94b559e106d07caa"
 type = "heading"
 origin = '''
-## 权限确认与沙箱隔离
+## 权限确认
 '''
 translate = '''
-## Permission review and sandboxing
+## Permission confirmation
 '''
 
 [[block]]
-key = "defe1489021efb2a"
+key = "dfdd7187b66d0bc5"
 type = "paragraph"
 origin = '''
-首次安装模块，或新版本请求了此前未授予的权限时，Lumina Studio 会先暂存安装包并弹出权限清单，经你确认后才会激活运行。常见受控权限包括：
+首次安装模块，或新版本请求了此前未授予的权限时，Lumina Studio 会先准备好安装包并弹出权限清单，经你确认后才会启动并激活。常见权限包括：
 '''
 translate = '''
-When you install a module for the first time—or when an update requests permissions not previously granted—Lumina Studio stages the package and presents a permission prompt before activating it. Common controlled permissions include:
+When you install a module for the first time—or when an update requests permissions not previously granted—Lumina Studio prepares the package and shows a permission checklist before launching and activating it. Common permissions include:
 '''
 
 [[block]]
-key = "6e80a9a4e4127194"
+key = "6ce5ac49168b2c38"
 type = "list"
 composite = true
 origin = '''
-{{6e80a9a4e4127194-560a5900c0e1af36}}
-{{6e80a9a4e4127194-fd0e46f3f036b042}}
-{{6e80a9a4e4127194-2f5c183078598e70}}
-{{6e80a9a4e4127194-8e758c36b78c4618}}
-{{6e80a9a4e4127194-735b681cb5c36dc6}}
+{{6ce5ac49168b2c38-0b84559551cd7b46}}
+{{6ce5ac49168b2c38-fd0e46f3f036b042}}
+{{6ce5ac49168b2c38-2f5c183078598e70}}
+{{6ce5ac49168b2c38-8e758c36b78c4618}}
+{{6ce5ac49168b2c38-1966c544e2e29af9}}
+{{6ce5ac49168b2c38-46696c9742cce69c}}
 '''
 translate = '''
-{{6e80a9a4e4127194-560a5900c0e1af36}}
-{{6e80a9a4e4127194-fd0e46f3f036b042}}
-{{6e80a9a4e4127194-2f5c183078598e70}}
-{{6e80a9a4e4127194-8e758c36b78c4618}}
-{{6e80a9a4e4127194-735b681cb5c36dc6}}
+{{6ce5ac49168b2c38-0b84559551cd7b46}}
+{{6ce5ac49168b2c38-fd0e46f3f036b042}}
+{{6ce5ac49168b2c38-2f5c183078598e70}}
+{{6ce5ac49168b2c38-8e758c36b78c4618}}
+{{6ce5ac49168b2c38-1966c544e2e29af9}}
+{{6ce5ac49168b2c38-46696c9742cce69c}}
 '''
 
 [[block]]
-key = "6e80a9a4e4127194-560a5900c0e1af36"
+key = "6ce5ac49168b2c38-0b84559551cd7b46"
 type = "listItem"
 composite = true
 origin = '''
-- {{6e80a9a4e4127194-560a5900c0e1af36-e62da02ed7729892}}
+- {{6ce5ac49168b2c38-0b84559551cd7b46-eed9952b9f610fc7}}
 '''
 translate = '''
-- {{6e80a9a4e4127194-560a5900c0e1af36-e62da02ed7729892}}
+- {{6ce5ac49168b2c38-0b84559551cd7b46-eed9952b9f610fc7}}
 '''
 
 [[block]]
-key = "6e80a9a4e4127194-560a5900c0e1af36-e62da02ed7729892"
+key = "6ce5ac49168b2c38-0b84559551cd7b46-eed9952b9f610fc7"
 type = "paragraph"
 origin = '''
-**选择图片**：由用户显式选取输入图片；
+**选择图片**：由你主动选取输入图片；
 '''
 translate = '''
-**Choose images:** Lets you explicitly pick input images for the module;
+**Pick images:** Choose input images explicitly.
 '''
 
 [[block]]
-key = "6e80a9a4e4127194-fd0e46f3f036b042"
+key = "6ce5ac49168b2c38-fd0e46f3f036b042"
 type = "listItem"
 composite = true
 origin = '''
-- {{6e80a9a4e4127194-fd0e46f3f036b042-1b17ea2827fbe4a7}}
+- {{6ce5ac49168b2c38-fd0e46f3f036b042-1b17ea2827fbe4a7}}
 '''
 translate = '''
-- {{6e80a9a4e4127194-fd0e46f3f036b042-1b17ea2827fbe4a7}}
+- {{6ce5ac49168b2c38-fd0e46f3f036b042-1b17ea2827fbe4a7}}
 '''
 
 [[block]]
-key = "6e80a9a4e4127194-fd0e46f3f036b042-1b17ea2827fbe4a7"
+key = "6ce5ac49168b2c38-fd0e46f3f036b042-1b17ea2827fbe4a7"
 type = "paragraph"
 origin = '''
 **读写模块工程**：在该模块专属存储空间内保存草稿与历史；
@@ -177,18 +189,18 @@ translate = '''
 '''
 
 [[block]]
-key = "6e80a9a4e4127194-2f5c183078598e70"
+key = "6ce5ac49168b2c38-2f5c183078598e70"
 type = "listItem"
 composite = true
 origin = '''
-- {{6e80a9a4e4127194-2f5c183078598e70-d96eb6ae0513a40f}}
+- {{6ce5ac49168b2c38-2f5c183078598e70-d96eb6ae0513a40f}}
 '''
 translate = '''
-- {{6e80a9a4e4127194-2f5c183078598e70-d96eb6ae0513a40f}}
+- {{6ce5ac49168b2c38-2f5c183078598e70-d96eb6ae0513a40f}}
 '''
 
 [[block]]
-key = "6e80a9a4e4127194-2f5c183078598e70-d96eb6ae0513a40f"
+key = "6ce5ac49168b2c38-2f5c183078598e70-d96eb6ae0513a40f"
 type = "paragraph"
 origin = '''
 **读取当前打印色库**：读取当前选中的耗材或 LUT 色板以辅助配色预览；
@@ -198,18 +210,18 @@ translate = '''
 '''
 
 [[block]]
-key = "6e80a9a4e4127194-8e758c36b78c4618"
+key = "6ce5ac49168b2c38-8e758c36b78c4618"
 type = "listItem"
 composite = true
 origin = '''
-- {{6e80a9a4e4127194-8e758c36b78c4618-3ee285d3583359ca}}
+- {{6ce5ac49168b2c38-8e758c36b78c4618-3ee285d3583359ca}}
 '''
 translate = '''
-- {{6e80a9a4e4127194-8e758c36b78c4618-3ee285d3583359ca}}
+- {{6ce5ac49168b2c38-8e758c36b78c4618-3ee285d3583359ca}}
 '''
 
 [[block]]
-key = "6e80a9a4e4127194-8e758c36b78c4618-3ee285d3583359ca"
+key = "6ce5ac49168b2c38-8e758c36b78c4618-3ee285d3583359ca"
 type = "paragraph"
 origin = '''
 **将图像交给转换器**：把处理完的位图或 SVG 直接送入“图像转换”；
@@ -219,34 +231,55 @@ translate = '''
 '''
 
 [[block]]
-key = "6e80a9a4e4127194-735b681cb5c36dc6"
+key = "6ce5ac49168b2c38-1966c544e2e29af9"
 type = "listItem"
 composite = true
 origin = '''
-- {{6e80a9a4e4127194-735b681cb5c36dc6-6b2d85978325d18a}}
+- {{6ce5ac49168b2c38-1966c544e2e29af9-6a73dbb7d23b14e2}}
 '''
 translate = '''
-- {{6e80a9a4e4127194-735b681cb5c36dc6-6b2d85978325d18a}}
+- {{6ce5ac49168b2c38-1966c544e2e29af9-6a73dbb7d23b14e2}}
 '''
 
 [[block]]
-key = "6e80a9a4e4127194-735b681cb5c36dc6-6b2d85978325d18a"
+key = "6ce5ac49168b2c38-1966c544e2e29af9-6a73dbb7d23b14e2"
 type = "paragraph"
 origin = '''
-**导入耗材到耗材库**：发起耗材归档导入请求，写入前仍需经宿主弹窗二次确认并完成归档结构校验。
+**导入耗材到耗材库**：发起耗材归档导入请求，写入前仍会弹出二次确认窗口让你核对来源；
 '''
 translate = '''
-**Import materials into the material library after you confirm:** Requests importing a filament archive, which still requires explicit confirmation in a host dialog and archive-integrity validation before anything is written.
+**Import materials into library:** Request a material archive import; a confirmation dialog still asks you to check the source before writing.
 '''
 
 [[block]]
-key = "5bdfbca840d5ddfd"
-type = "paragraph"
+key = "6ce5ac49168b2c38-46696c9742cce69c"
+type = "listItem"
+composite = true
 origin = '''
-在桌面安全模式下，前端扩展运行在无任意网络与任意磁盘路径权限的独立沙箱中；在网页浏览器环境中，仅预装模块与签名目录中的官方纯前端模块可受限运行，社区模块与本机后端模块需使用桌面版。
+- {{6ce5ac49168b2c38-46696c9742cce69c-0ed552e78cac6177}}
 '''
 translate = '''
-In desktop secure mode, frontend extensions run inside an isolated sandbox without arbitrary network or filesystem access. In web-browser builds, only bundled modules and signed official frontend-only modules run in restricted mode; community modules and modules requiring a local Python backend require the desktop app.
+- {{6ce5ac49168b2c38-46696c9742cce69c-0ed552e78cac6177}}
+'''
+
+[[block]]
+key = "6ce5ac49168b2c38-46696c9742cce69c-0ed552e78cac6177"
+type = "paragraph"
+origin = '''
+**连接串口硬件**：仅在测色类扩展需要读写测色探头时申请。
+'''
+translate = '''
+**Connect serial hardware:** Requested only by color-measurement extensions that talk to a physical probe.
+'''
+
+[[block]]
+key = "ca9033654b110677"
+type = "paragraph"
+origin = '''
+需要运行本地 Python 计算后端的模块建议在桌面版中使用，纯前端扩展可按提示直接打开运行。
+'''
+translate = '''
+Modules that require a local Python compute backend are best used in the desktop app, while frontend-only extensions can be opened and run directly.
 '''
 
 [[block]]
@@ -270,33 +303,33 @@ Some modules run local compute tasks on your machine. When you open one for the 
 '''
 
 [[block]]
-key = "5a2e8a646f5421ca"
+key = "6ef8da83b92a7a95"
 type = "list"
 composite = true
 origin = '''
-{{5a2e8a646f5421ca-5df35ff846a4154d}}
-{{5a2e8a646f5421ca-777eb636eaa1a0d0}}
-{{5a2e8a646f5421ca-e543d12a95583484}}
+{{6ef8da83b92a7a95-5df35ff846a4154d}}
+{{6ef8da83b92a7a95-a26dcb19bd0b773b}}
+{{6ef8da83b92a7a95-e543d12a95583484}}
 '''
 translate = '''
-{{5a2e8a646f5421ca-5df35ff846a4154d}}
-{{5a2e8a646f5421ca-777eb636eaa1a0d0}}
-{{5a2e8a646f5421ca-e543d12a95583484}}
+{{6ef8da83b92a7a95-5df35ff846a4154d}}
+{{6ef8da83b92a7a95-a26dcb19bd0b773b}}
+{{6ef8da83b92a7a95-e543d12a95583484}}
 '''
 
 [[block]]
-key = "5a2e8a646f5421ca-5df35ff846a4154d"
+key = "6ef8da83b92a7a95-5df35ff846a4154d"
 type = "listItem"
 composite = true
 origin = '''
-- {{5a2e8a646f5421ca-5df35ff846a4154d-5ffcae5dca03b1e9}}
+- {{6ef8da83b92a7a95-5df35ff846a4154d-5ffcae5dca03b1e9}}
 '''
 translate = '''
-- {{5a2e8a646f5421ca-5df35ff846a4154d-5ffcae5dca03b1e9}}
+- {{6ef8da83b92a7a95-5df35ff846a4154d-5ffcae5dca03b1e9}}
 '''
 
 [[block]]
-key = "5a2e8a646f5421ca-5df35ff846a4154d-5ffcae5dca03b1e9"
+key = "6ef8da83b92a7a95-5df35ff846a4154d-5ffcae5dca03b1e9"
 type = "paragraph"
 origin = '''
 **按需启停**：后端仅在模块执行任务时启动，空闲后自动停止，不常驻占用内存；
@@ -306,39 +339,39 @@ translate = '''
 '''
 
 [[block]]
-key = "5a2e8a646f5421ca-777eb636eaa1a0d0"
+key = "6ef8da83b92a7a95-a26dcb19bd0b773b"
 type = "listItem"
 composite = true
 origin = '''
-- {{5a2e8a646f5421ca-777eb636eaa1a0d0-81af97210752a66c}}
+- {{6ef8da83b92a7a95-a26dcb19bd0b773b-c499929b8c73c292}}
 '''
 translate = '''
-- {{5a2e8a646f5421ca-777eb636eaa1a0d0-81af97210752a66c}}
+- {{6ef8da83b92a7a95-a26dcb19bd0b773b-c499929b8c73c292}}
 '''
 
 [[block]]
-key = "5a2e8a646f5421ca-777eb636eaa1a0d0-81af97210752a66c"
+key = "6ef8da83b92a7a95-a26dcb19bd0b773b-c499929b8c73c292"
 type = "paragraph"
 origin = '''
-**多源下载**：默认自动选择可用高速源（含清华 PyPI 镜像与官方校验镜像），单源受阻时自动尝试备用地址并保留已完成的分阶段进度；
+**多源下载**：默认自动选择可用高速源（含清华镜像与官方备用源），单源受阻时自动尝试备用地址并保留已完成的分阶段进度；
 '''
 translate = '''
-**Multi-mirror downloads:** Automatically selects fast verified mirrors (including regional PyPI and official checksum-verified mirrors), falls back across alternate endpoints if a connection stalls, and preserves completed installation stages;
+**Multi-source downloads:** Automatically picks fast available mirrors (including Tsinghua and official fallback mirrors), switching seamlessly if one source stalls while preserving completed steps.
 '''
 
 [[block]]
-key = "5a2e8a646f5421ca-e543d12a95583484"
+key = "6ef8da83b92a7a95-e543d12a95583484"
 type = "listItem"
 composite = true
 origin = '''
-- {{5a2e8a646f5421ca-e543d12a95583484-96c1461c921484b8}}
+- {{6ef8da83b92a7a95-e543d12a95583484-96c1461c921484b8}}
 '''
 translate = '''
-- {{5a2e8a646f5421ca-e543d12a95583484-96c1461c921484b8}}
+- {{6ef8da83b92a7a95-e543d12a95583484-96c1461c921484b8}}
 '''
 
 [[block]]
-key = "5a2e8a646f5421ca-e543d12a95583484-96c1461c921484b8"
+key = "6ef8da83b92a7a95-e543d12a95583484-96c1461c921484b8"
 type = "paragraph"
 origin = '''
 **任务数据清理**：保留的原图副本与中间结果会在任务完成 14 天后自动清理，也可随时在“存储”视图手动删除。
@@ -358,31 +391,31 @@ translate = '''
 '''
 
 [[block]]
-key = "448f5f951f0e35c1"
+key = "9057debfd66f3029"
 type = "paragraph"
 origin = '''
-社区里常同时讨论三种位图转 SVG 的方式：**内置“图像转矢量”**、**创意工坊扩展**（例如社区模块 `community.img2svg` 等）以及**群机器人**。三者的选项面板和发布节奏相互独立：
+社区里常同时讨论三种位图转 SVG 的方式：**内置“图像转矢量”**、**创意工坊扩展**（例如社区模块 `Lumina-IMTVec 矢量引擎`、`Samina Desk` 等）以及**群机器人**。三者的选项面板和发布节奏相互独立：
 '''
 translate = '''
-Community discussions often mix screenshots from three separate image-to-SVG tools: the **built-in Vectorizer**, **Creative Workshop extensions** (such as community module `community.img2svg`), and the **community group bot**. Their controls and release schedules are independent:
+Community discussions often mix three different bitmap-to-SVG tools: the **built-in Vectorizer**, **Creative Workshop extensions** (such as `Lumina-IMTVec Vectorizer` or `Samina Desk`), and **community chat bots**. Their panels and release schedules are completely separate:
 '''
 
 [[block]]
-key = "d1aae62729b4c69b"
+key = "1519d6132bacdc30"
 type = "table"
 origin = '''
 | 入口类型 | 运行平台 | 版本与准备状态 | 处理位置 | 输出去向 |
 | --- | --- | --- | --- | --- |
 | 内置[图像转矢量](../../vector-and-extraction/vectorizer-overview/vectorizer-overview.mdx) | 桌面版 / 网页版 | 随主程序版本更新，打开即用 | 本机或对应后端 | 下载 SVG 或一键送入“图像转换” |
-| 创意工坊扩展（本页） | 社区与本机后端模块需桌面版 | 取决于主程序版本、模块版本号及四阶段环境准备状态 | 本机托管后端 | 导出文件或授权直接送入“图像转换” |
+| 创意工坊扩展（本页） | 带本地后端的模块需桌面版 | 取决于主程序版本、模块版本号及四阶段环境准备状态 | 本机托管后端或扩展页面 | 导出文件或授权直接送入“图像转换” |
 | 社区群机器人 | 群聊窗口 | 由群机器人服务端独立维护 | 外部上游服务 | 群内回传文件，手动下载后再导入 |
 '''
 translate = '''
-| Entry | Platform | Version & setup state | Where it runs | Output handoff |
+| Entry | Platform | Version and readiness | Where it runs | Output destination |
 | --- | --- | --- | --- | --- |
-| Built-in [Vectorizer](../../vector-and-extraction/vectorizer-overview/vectorizer-overview.mdx) | Desktop / Web | Ships with main app; ready immediately | Local or backing server | Download SVG or send directly to Converter |
-| Workshop extension (this page) | Desktop required for community & local-backend modules | Depends on main app version, module version, and 4-stage backend setup | Local managed backend | Export file or hand off directly to Converter |
-| Community group bot | Group chat | Managed separately by bot server | External upstream service | Returned in chat; download and import manually |
+| Built-in [Vectorizer](../../vector-and-extraction/vectorizer-overview/vectorizer-overview.mdx) | Desktop / Web | Ships with Lumina Studio, ready immediately | Local or web backend | Download SVG or send straight to Converter |
+| Creative Workshop extension (this page) | Desktop required for local Python backends | Depends on app version, module version, and 4-stage setup | Managed local backend or extension view | Export file or send straight to Converter |
+| Community chat bot | Group chat | Maintained separately by the bot server | External service | Sent back in chat; download and import manually |
 '''
 
 [[block]]
@@ -396,33 +429,33 @@ If someone's screenshot shows parameters missing from your screen:
 '''
 
 [[block]]
-key = "0a902445f6d58f9d"
+key = "29b45f00c2d11cfa"
 type = "list"
 composite = true
 origin = '''
-{{0a902445f6d58f9d-965bbfb7dfe5b8a2}}
-{{0a902445f6d58f9d-1bfecc6a3e18c7ed}}
-{{0a902445f6d58f9d-22b09529c2e3f89d}}
+{{29b45f00c2d11cfa-965bbfb7dfe5b8a2}}
+{{29b45f00c2d11cfa-a12ea594da400b2a}}
+{{29b45f00c2d11cfa-54197f7d49179eaa}}
 '''
 translate = '''
-{{0a902445f6d58f9d-965bbfb7dfe5b8a2}}
-{{0a902445f6d58f9d-1bfecc6a3e18c7ed}}
-{{0a902445f6d58f9d-22b09529c2e3f89d}}
+{{29b45f00c2d11cfa-965bbfb7dfe5b8a2}}
+{{29b45f00c2d11cfa-a12ea594da400b2a}}
+{{29b45f00c2d11cfa-54197f7d49179eaa}}
 '''
 
 [[block]]
-key = "0a902445f6d58f9d-965bbfb7dfe5b8a2"
+key = "29b45f00c2d11cfa-965bbfb7dfe5b8a2"
 type = "listItem"
 composite = true
 origin = '''
-1. {{0a902445f6d58f9d-965bbfb7dfe5b8a2-de7593d9503238b7}}
+1. {{29b45f00c2d11cfa-965bbfb7dfe5b8a2-de7593d9503238b7}}
 '''
 translate = '''
-1. {{0a902445f6d58f9d-965bbfb7dfe5b8a2-de7593d9503238b7}}
+1. {{29b45f00c2d11cfa-965bbfb7dfe5b8a2-de7593d9503238b7}}
 '''
 
 [[block]]
-key = "0a902445f6d58f9d-965bbfb7dfe5b8a2-de7593d9503238b7"
+key = "29b45f00c2d11cfa-965bbfb7dfe5b8a2-de7593d9503238b7"
 type = "paragraph"
 origin = '''
 先核对截图来自内置“图像转矢量”、某个创意工坊模块还是群机器人；
@@ -432,45 +465,45 @@ Confirm whether the screenshot came from the built-in Vectorizer, a specific Wor
 '''
 
 [[block]]
-key = "0a902445f6d58f9d-1bfecc6a3e18c7ed"
+key = "29b45f00c2d11cfa-a12ea594da400b2a"
 type = "listItem"
 composite = true
 origin = '''
-2. {{0a902445f6d58f9d-1bfecc6a3e18c7ed-2d8c4510a919ae86}}
+2. {{29b45f00c2d11cfa-a12ea594da400b2a-e40d6d0ae00d1888}}
 '''
 translate = '''
-2. {{0a902445f6d58f9d-1bfecc6a3e18c7ed-2d8c4510a919ae86}}
+2. {{29b45f00c2d11cfa-a12ea594da400b2a-e40d6d0ae00d1888}}
 '''
 
 [[block]]
-key = "0a902445f6d58f9d-1bfecc6a3e18c7ed-2d8c4510a919ae86"
+key = "29b45f00c2d11cfa-a12ea594da400b2a-e40d6d0ae00d1888"
 type = "paragraph"
 origin = '''
-确认自己的主程序版本与模块版本是否为已公开发布版本（仍在开发讨论中的内测参数不会出现在当前正式版中）；
+确认自己的主程序版本与模块版本是否为已公开发布版本（仍在开发讨论中的测试参数不会出现在当前正式版中）；
 '''
 translate = '''
-Check your main app version and module version against the public release status (in-discussion or beta parameters do not appear in the current stable build);
+Check your main app version and module version against the public release status (experimental parameters still under discussion do not appear in the current stable build).
 '''
 
 [[block]]
-key = "0a902445f6d58f9d-22b09529c2e3f89d"
+key = "29b45f00c2d11cfa-54197f7d49179eaa"
 type = "listItem"
 composite = true
 origin = '''
-3. {{0a902445f6d58f9d-22b09529c2e3f89d-8e15c16afd62cc2b}}
+3. {{29b45f00c2d11cfa-54197f7d49179eaa-57ab40ae3d9989f3}}
 '''
 translate = '''
-3. {{0a902445f6d58f9d-22b09529c2e3f89d-8e15c16afd62cc2b}}
+3. {{29b45f00c2d11cfa-54197f7d49179eaa-57ab40ae3d9989f3}}
 '''
 
 [[block]]
-key = "0a902445f6d58f9d-22b09529c2e3f89d-8e15c16afd62cc2b"
+key = "29b45f00c2d11cfa-54197f7d49179eaa-57ab40ae3d9989f3"
 type = "paragraph"
 origin = '''
-如果只是群机器人报上游服务失败，直接改用本机内置“图像转矢量”或桌面端创意工坊模块即可，不需要重装桌面端 Lumina Studio。
+如果只是群机器人暂时不可用，直接改用本机内置“图像转矢量”或桌面端创意工坊模块即可，不需要重装桌面端 Lumina Studio。
 '''
 translate = '''
-If the group bot reports an upstream failure, switch to the local built-in Vectorizer or a desktop Workshop module—do not reinstall desktop Lumina Studio for a group bot error.
+If a community chat bot is temporarily unavailable, switch to the built-in Vectorizer or a desktop Workshop module—no need to reinstall Lumina Studio.
 '''
 
 [[block]]
@@ -484,23 +517,23 @@ translate = '''
 '''
 
 [[block]]
-key = "c928032c0b89916c"
+key = "17eecb540f2afb77"
 type = "heading"
 origin = '''
-### 本地 `.lumina-workshop` 模块包导入后无法加载或提示 403 怎么办？
+### 本地 `.lumina-workshop` 模块包或 GitHub 安装包打不开怎么办？
 '''
 translate = '''
-### Why does a local `.lumina-workshop` package fail to load or return 403?
+### What if a local `.lumina-workshop` or GitHub-installed module fails to open?
 '''
 
 [[block]]
-key = "58a7de3bec2ab734"
+key = "1f799fbd1afaeb25"
 type = "paragraph"
 origin = '''
-请先确认是在**桌面版**的“创意工坊 → 开发者”视图中导入（网页版受沙箱限制，仅支持预装与签名目录中的官方纯前端模块，不运行社区包或本机 Python 后端模块）。安装或升级版本时，若模块声明了新的敏感权限，必须在权限确认弹窗中同意后才会生效；如仍报 403 或校验失败，请核对模块包声明的能力列表及与当前 Lumina 版本的兼容性。
+请先确认已升级到最新的 Lumina Studio 正式版（新版已修复本地安装包与 GitHub 安装的扩展模块打开失败的问题，无需额外切入开发模式）。如果安装或升级时模块新增了权限，请先在权限确认弹窗中点击同意；若仍无法启动，检查安装包是否完整、与当前主程序版本是否兼容，或在“已安装”页面卸载后重新导入。
 '''
 translate = '''
-Verify you are importing it from **Creative Workshop → Developer** in the **desktop app** (the web version runs in a stricter sandbox that only allows bundled and signed official frontend-only modules, not community packages or local Python backends). After installing or upgrading a module, accept any newly requested permissions in the confirmation dialog; if 403 or validation errors persist, check the package's declared capabilities and version compatibility.
+Update to the latest stable Lumina Studio release first (recent updates fixed opening issues for local `.lumina-workshop` packages and GitHub-installed modules, with no extra developer mode required). If an install or update requests new permissions, accept them in the confirmation dialog; if the module still fails to open, verify the package is complete and compatible with your app version, or uninstall and re-import it from **Installed**.
 '''
 
 [[block]]

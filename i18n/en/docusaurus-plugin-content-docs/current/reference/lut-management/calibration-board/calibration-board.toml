@@ -1,5 +1,5 @@
 [metadata]
-reviewed_source = "6c6a5573570ed6f11c6d6134bd0b7910b9da7118bf4f8cf018d6168381f8eda6"
+reviewed_source = "206323d355f8e1681cec6b1fdaa61ac70e11f2be23505da080239c2f4acc657d"
 
 [[block]]
 key = "6ccc9df920223f01"
@@ -40,18 +40,43 @@ A calibration board arranges the layering recipes of a selected color mode into 
 '''
 
 [[block]]
-key = "335f2ea0b040c12e"
+key = "fb8d202e55964809"
+type = "admonition"
+composite = true
+origin = '''
+:::tip[首次自建耗材色彩数据：推荐优先使用耗材档案]
+{{fb8d202e55964809-5181cbca9a0b7f79}}
+:::
+'''
+translate = '''
+:::tip[New filament color data: start with Material Profiles]
+{{fb8d202e55964809-5181cbca9a0b7f79}}
+:::
+'''
+
+[[block]]
+key = "fb8d202e55964809-5181cbca9a0b7f79"
+type = "paragraph"
+origin = '''
+页面顶部新增了可关闭的**“推荐优先使用耗材档案”**引导条。如果想为手头耗材建立色彩数据，建议先点击**去耗材库找现成档案**；没有同款时，再点击**去打印单卷梯度卡**按单卷校准——省时省料、成功率更高，以后换掉其中一卷线材也不用整套重打。全量 LUT 校准板耗时长且对拍照条件更敏感，更适合维护已有经典 LUT 配方时使用。点击右上角**不再提示**即可在当前设备永久收起该引导，不会影响正常使用。
+'''
+translate = '''
+A dismissible **Material Profiles Recommended First** banner now sits at the top of this page. If you want to build color data for filaments on hand, click **Browse Material Library** to check for ready-made profiles first, or click **Print Gradient Card** to calibrate a single spool—it saves time and filament with a higher success rate, and swapping one spool later never requires reprinting the whole set. Full LUT calibration boards take longer and are more sensitive to photo conditions, so they are best reserved for maintaining existing classic LUT recipes. Click **Don't show again** in the top-right corner to hide the banner permanently on this device without affecting normal use.
+'''
+
+[[block]]
+key = "7f190e9d45fd4372"
 type = "mdxJsxFlowElement"
 origin = '''
 <img
   src={require('./assets/01-calibration-board.webp').default}
-  alt="LUT 校准板生成参数"
+  alt="生成校准板页面顶部的推荐优先使用耗材档案引导条与校准板生成参数"
 />
 '''
 translate = '''
 <img
   src={require('./assets/01-calibration-board.webp').default}
-  alt="LUT calibration-board parameters"
+  alt="Calibration Board page showing the Material Profiles Recommended First banner and board parameters"
 />
 '''
 

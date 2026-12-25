@@ -1,5 +1,5 @@
 [metadata]
-reviewed_source = "9dcd54ab003522a069daf17e1324b6450fc51286f9bd2122fda0a1ad781720e6"
+reviewed_source = "39cd4e2960857b2b5d042cafad315da6ffc9f32c706f3848db332f7abc384934"
 
 [[block]]
 key = "fed80dc384b75250"
@@ -105,6 +105,71 @@ origin = '''
 '''
 translate = '''
 If a filament-preset or build-plate prompt appears before generation, confirm those choices first. Whenever you edit the artwork, color assignments, or structure settings, generate a fresh 3MF so your exported file reflects the latest changes. In the desktop app, you can configure a default save folder in Settings; save dialogs open there first while still letting you pick another folder per download.
+'''
+
+[[block]]
+key = "0e202a61ce1d0b8a"
+type = "heading"
+origin = '''
+## 平面打印自动优化与 3MF 体积压缩
+'''
+translate = '''
+## Automatic planar print tuning and 3MF compression
+'''
+
+[[block]]
+key = "567ab4ca198d222f"
+type = "list"
+composite = true
+origin = '''
+{{567ab4ca198d222f-eba64026c10b588f}}
+{{567ab4ca198d222f-c21d2640e9a09c33}}
+'''
+translate = '''
+{{567ab4ca198d222f-eba64026c10b588f}}
+{{567ab4ca198d222f-c21d2640e9a09c33}}
+'''
+
+[[block]]
+key = "567ab4ca198d222f-eba64026c10b588f"
+type = "listItem"
+composite = true
+origin = '''
+- {{567ab4ca198d222f-eba64026c10b588f-4a9d6351f4e89f8e}}
+'''
+translate = '''
+- {{567ab4ca198d222f-eba64026c10b588f-4a9d6351f4e89f8e}}
+'''
+
+[[block]]
+key = "567ab4ca198d222f-eba64026c10b588f-4a9d6351f4e89f8e"
+type = "paragraph"
+origin = '''
+**平面打印 `0°` 单调实心填充与光学壳层对齐**：导出常规平面作品（观赏面朝下、平面朝上或双面，不含浮雕、模型贴图或自定义 3MF 模板）时，Lumina Studio 会按单面实际光学显色层数（含透明镀层）自动对齐底部或顶部壳层层数，并将内部实心填充统一设为 `0°` 单调走线（适配全部 8 款原生支持的切片软件），避免交叉斜线在薄显色层下透出网格痕；
+'''
+translate = '''
+**`0°` monotonic solid infill and optical shell alignment for planar prints:** For standard planar exports (face down, flat face up, or double-sided—excluding relief, model texture, and custom 3MF templates), Lumina Studio matches bottom or top shell layers to the actual single-side optical layer count (including transparent coating) and applies uniform `0°` monotonic internal solid infill across all 8 natively supported slicers so criss-cross lines do not show through thin optical layers.
+'''
+
+[[block]]
+key = "567ab4ca198d222f-c21d2640e9a09c33"
+type = "listItem"
+composite = true
+origin = '''
+- {{567ab4ca198d222f-c21d2640e9a09c33-65775721fd6ca5c0}}
+'''
+translate = '''
+- {{567ab4ca198d222f-c21d2640e9a09c33-65775721fd6ca5c0}}
+'''
+
+[[block]]
+key = "567ab4ca198d222f-c21d2640e9a09c33-65775721fd6ca5c0"
+type = "paragraph"
+origin = '''
+**附带工程的 3MF 自动压缩减负**：导出附带可编辑工程数据的 3MF 时，软件会对大型几何描述内容执行高速压缩、跳过已压缩图片，大幅缩小最终 3MF 文件体积，同时不影响切片软件打开速度与兼容性。
+'''
+translate = '''
+**Compressed 3MF project bundling:** When exporting a 3MF with embedded editable project data, Lumina applies fast compression to large geometry data while leaving already-compressed images untouched, keeping file size much smaller without slowing down slicer loading or hurting compatibility.
 '''
 
 [[block]]

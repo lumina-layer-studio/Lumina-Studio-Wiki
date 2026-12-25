@@ -1,5 +1,5 @@
 [metadata]
-reviewed_source = "e2237dcabfed17f9d12ef6bc0f87a804e27e5f422b54762aee4fec769c9acf78"
+reviewed_source = "6966bca7aaf51f757ebc2268233ca291d7d1fc09302b6174840ee69a984892a8"
 
 [[block]]
 key = "a2eb181399bada46"
@@ -40,18 +40,28 @@ LUT Extractor samples every color block in a photographed calibration board and 
 '''
 
 [[block]]
-key = "80d4887e2cf0f4dc"
+key = "18255345294262d0"
+type = "paragraph"
+origin = '''
+如果你是首次为手头线材建立色彩数据，左侧栏顶部同样提供了可关闭的**推荐优先使用耗材档案**提示条，可直接跳转到**去耗材库找现成档案**或**去打印单卷梯度卡**；仅维护现有经典 LUT 时点击**不再提示**收起即可。
+'''
+translate = '''
+If you are creating new filament color data for the first time, the top of the left sidebar also displays a dismissible **Material Profiles** guide banner with direct buttons for **Browse Material Library** and **Print Gradient Card**. Click **Don't show again** if you only need to maintain classic LUTs.
+'''
+
+[[block]]
+key = "009dcea6d0c3e482"
 type = "mdxJsxFlowElement"
 origin = '''
 <img
   src={require('./assets/01-lut-extractor.webp').default}
-  alt="等待上传校准板照片的 LUT 提取器"
+  alt="LUT 提取器界面，包含左侧栏顶部的耗材档案优先引导提示条与等待上传校准板照片的区域"
 />
 '''
 translate = '''
 <img
   src={require('./assets/01-lut-extractor.webp').default}
-  alt="LUT Extractor waiting for a calibration-board photograph"
+  alt="LUT Extractor showing the Material Profiles guide banner at the top of the sidebar and the photo upload area"
 />
 '''
 

@@ -26,7 +26,7 @@ If the panel is not visible on the right after switching to **Creative Center**,
 
 ## Coating height and whole-layer rounding
 
-The slider runs from **0.04 to 0.12 mm** in **0.02 mm** steps, defaulting to **0.08 mm**. Because prints build in whole layers, Lumina divides the chosen coating height by the active model layer height, rounds to the nearest whole number (minimum 1 layer), and outputs an effective thickness of **complete layers × model layer height**.
+The slider ranges from **0.04 to 0.20 mm** in **0.02 mm** steps, with a default of **0.08 mm**. Because printing stacks whole layers, Lumina rounds `coating height ÷ active model layer height` to the nearest whole number (with a minimum of 1 layer), so the final physical thickness equals **whole layers × active model layer height**.
 
 - For example, with a `0.08 mm` model layer height, selecting `0.04 mm` prints `1` layer (`0.08 mm` actual), whereas selecting `0.12 mm` prints `2` layers (`0.16 mm` actual).
 - When you need a specific layer count or thickness, pick an exact multiple of the active model layer height and verify the actual layer count in slicer preview.

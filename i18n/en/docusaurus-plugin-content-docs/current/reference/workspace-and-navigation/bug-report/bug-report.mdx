@@ -6,7 +6,12 @@ sidebar_position: 3
 
 # Report a bug and diagnostic information
 
-When you run into a generation error, unexpected preview, or broken workflow, open **Report a bug** from the top bar. Lumina packages diagnostic data from your active task and sends it directly to the official issue-collection service—no personal sending email account required.
+When you run into a generation error, unexpected preview, or broken workflow, open **Report a bug** from the top-right menu in Lumina Studio. Lumina packages diagnostic data in the background and sends it directly to the official issue-collection service—no personal sending email account required.
+
+:::tip[Choose the right entry: Launcher vs. Lumina Studio]
+- **Installation, updates, startup failures, device activation, or Library issues:** Open **Lumina Launcher → Settings → Help & diagnostics → Launcher support** and click **Report a launcher issue** (see [Launcher Library, Safeguards, and Updates](../../../getting-started/launcher-library-and-updates/launcher-library-and-updates.mdx)).
+- **Image import, preview color mismatch, recipe calculation, or 3MF generation issues:** Use **Report a bug** inside **Lumina Studio** (covered on this page) so your active conversion context is included.
+:::
 
 ## Reproduce the issue before opening the form
 
@@ -25,9 +30,9 @@ If you want maintainers to follow up once the issue is investigated, enable the 
 
 ## What may be attached
 
-Depending on your active session, a report can bundle conversion parameters, device selections, recent actions, error logs, and available source images, SVGs, meshes, LUTs, material archives, and generated outputs. Included files reflect whatever is currently loaded in the session.
+Diagnostic packaging runs in the background so submitting a report does not freeze the window. Depending on what is loaded in your session, the bundle includes conversion parameters, device settings, recent actions, actual error logs, and available source images, SVGs, models, LUTs, material profiles, or exports. If an optional large file or total bundle size exceeds the upload limit, Lumina always preserves core logs, screenshots, LUTs, and material profiles, skips oversized optional attachments cleanly while keeping them on disk, and notes them in the ticket summary so the upload still succeeds.
 
-Developers use these files to reproduce the fault. Before sending, check the attachment summary to make sure you have permission to share any client artwork or proprietary models, and check screenshots for account names, notifications, or other private details.
+These attachments help me reproduce and pinpoint the problem. Before sending, review the context and attachment list to make sure no confidential client artwork or restricted models are attached, and check that screenshots contain no account details, notifications, or personal information.
 
 ## Ticket ID and upload status
 
@@ -45,7 +50,7 @@ Wait until the status shows **Upload succeeded** before closing the dialog so al
 
 ## If submission fails
 
-When submitting, Lumina uploads diagnostic packages over a direct connection first and automatically retries over a fallback proxy route if local network conditions block direct access. If submission still fails, click **Retry** first; if repeated retries fail, copy the fallback report text from the dialog and send it along with your ticket ID and reproduction steps. Mail-based fallback options appear only when direct and proxy uploads are unavailable.
+Lumina tries a direct upload first and automatically falls back to a relay channel when local network conditions block direct transfer. If an upload still fails, click **Retry** first; if retries do not succeed, copy the fallback report text together with the ticket ID and reproduction steps and send them to me. System email and QQ Mail fallback options are only needed when online submission is unavailable.
 
 If the original task was closed, replaced by a new session, or missing key files, reopen the project, trigger the issue again, and collect a fresh report.
 

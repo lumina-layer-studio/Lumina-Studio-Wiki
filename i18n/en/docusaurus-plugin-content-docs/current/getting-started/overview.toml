@@ -1,5 +1,5 @@
 [metadata]
-reviewed_source = "25ede923ab74362af433950c74a3b31cb54bd2092de60666fb64780412502e07"
+reviewed_source = "d3fad4c70769b35487c11f86e0185fbde572de66f96df2ca5799bb94c117dd47"
 
 [[block]]
 key = "5d4992b7c16e47e5"
@@ -30,13 +30,13 @@ translate = '''
 '''
 
 [[block]]
-key = "5476abac7a200e27"
+key = "e8e0af33bab6934d"
 type = "paragraph"
 origin = '''
-项目源码与本地运行说明见 [Lumina-Layers 公开仓库](https://github.com/lumina-layer-studio/Lumina-Layers)。如果通过启动器安装时遇到激活提示，请查看[使用启动器激活 Lumina Studio](./launcher-activation/launcher-activation.mdx)。
+项目源码与本地运行说明见 [Lumina-Layers 公开仓库](https://github.com/lumina-layer-studio/Lumina-Layers)。如果通过启动器安装时遇到激活提示，请查看[使用启动器激活 Lumina Studio](./launcher-activation/launcher-activation.mdx)；了解启动器作品库、长按防误触与旧版覆盖更新，请查看[启动器作品库、防误触与更新维护](./launcher-library-and-updates/launcher-library-and-updates.mdx)。
 '''
 translate = '''
-Source code and local setup instructions are available in the [Lumina-Layers repository](https://github.com/lumina-layer-studio/Lumina-Layers). If Lumina Launcher prompts you to activate your device, see [Activate Lumina Studio with the Launcher](./launcher-activation/launcher-activation.mdx).
+Source code and local build instructions live in the [Lumina-Layers public repository](https://github.com/lumina-layer-studio/Lumina-Layers). If you see an activation prompt while installing via the launcher, see [Activate Lumina Studio with the Launcher](./launcher-activation/launcher-activation.mdx); for the launcher Library, hold-to-confirm safeguards, and manual overwrite updates, see [Launcher Library, Safeguards, and Updates](./launcher-library-and-updates/launcher-library-and-updates.mdx).
 '''
 
 [[block]]
@@ -95,13 +95,13 @@ Lumina Studio includes a built-in Vectorizer; see [Convert a Bitmap to SVG](../k
 '''
 
 [[block]]
-key = "686ec88a500405ac"
+key = "e27a9ec7faca1a35"
 type = "paragraph"
 origin = '''
-我们与多家耗材厂商合作，直接基于各品牌现有的量产颜色打印并精校拍摄色卡预设，不要求厂商定制特定颜色或透光率，也不收取合作费用。部分渠道推广链接产生的少量佣金全部用于社区抽奖与项目开发。同时，软件完全支持用户自制并分享色卡与耗材档案。
+我与多家耗材厂商合作，直接基于各品牌现有的量产颜色打印并精校拍摄色卡预设，不要求厂商定制特定颜色或透光率，也不收取合作费用。部分渠道推广链接产生的少量佣金全部用于社区抽奖与项目开发。同时，软件完全支持用户自制并分享色卡与耗材档案。
 '''
 translate = '''
-We collaborate with filament makers to calibrate presets directly from their standard production colors—without requiring custom colors or special transmittance targets, and without charging fees. Users can also calibrate and share their own presets and material profiles.
+I work directly with filament makers to print and calibrate color-chart presets from their standard off-the-shelf colors—no custom pigments, no special translucency requirements, and no partnership fees. Small affiliate commissions from select video links go publicly toward community giveaways and project development. You can also calibrate and share your own color charts and material profiles at any time.
 '''
 
 [[block]]
