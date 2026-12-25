@@ -1,0 +1,76 @@
+---
+title: "Launcher Library, Safeguards, and Updates"
+description: "Overview of Lumina Launcher's local Library, hold-to-confirm safeguards, clear trash and busy-file notices, support routing, and manual overwrite updates from 0.1.21."
+sidebar_position: 2.5
+---
+
+# Launcher Library, Safeguards, and Updates
+
+Starting with versions `0.1.23` through `0.1.26`, Lumina Launcher goes beyond downloading and launching the app: it adds a built-in **Library**, unified **hold-to-confirm** safeguards, clear **Trash and cleanup feedback**, and separate support routes for launcher vs. app issues. If your device is not activated yet, start with [Activate Lumina Studio with the Launcher](../launcher-activation/launcher-activation.mdx).
+
+## Library and Recent Works
+
+Open **Library** from the left sidebar—or check **Recent works** on **Home**—to browse your saved models, editable projects, and source images in one place:
+
+- **Browse by type:** Switch between **All**, **Models**, **Projects**, and **Images**, or click **New from image** on Home to send a picture straight into Lumina Studio.
+- **Favorites, collections, and filters:** Star favorite works, group them into custom **Collections** (deleting a collection never deletes the underlying files), and filter by keyword, source (**Saved by Lumina** / **Local file**), or filament color count (`≤ 4 colors (single AMS)`, `5–8 colors`, `9+ colors`).
+- **3D preview and export history:** Open any work to drag-rotate and zoom its 3MF preview right inside the launcher, inspect linked source images and projects, and review past exports.
+- **Originals separated from slicer copies:** Sending a work to your slicer hands over an independent working copy. Clearing **Slicer working copies** in **Settings** only removes unused copies and leaves your Library originals untouched (save any edits made in your slicer as a new file first).
+
+If a local file on your computer was moved or renamed, the Library flags it and lets you click **Locate file** to restore the link.
+
+## Unified hold-to-confirm safeguards
+
+To prevent accidental deletions or cleanups from a stray click, every destructive or cleanup action in the launcher now uses a unified **hold-to-confirm** button:
+
+- **Covered actions:** Deleting works, moving to or emptying Trash, uninstalling app versions, clearing temporary cache, clearing slicer working copies, and retrying leftover or pending file cleanup.
+- **Clear feedback:** A quick tap prompts **Hold to confirm**; holding displays **Keep holding…** as the fill bar completes. Releasing early cancels safely.
+- **Keyboard support:** When focused on the button, hold **Space** or **Enter** to confirm, or press **Esc** to cancel.
+
+## Clear Trash summary and busy-file notices
+
+After moving items to **Trash** and using **Hold to empty trash**, the launcher shows a plain summary of how many works were removed, how many files were deleted, and how much disk space was freed.
+
+If some files cannot be deleted right away, the launcher explains why in plain language and keeps them safe instead of failing silently:
+
+| Notice | Meaning and next step |
+| --- | --- |
+| The file is in use | A slicer, preview window, or file manager currently has the file open. Close that app, then use **Hold to retry file cleanup**. |
+| Studio is saving a file | Lumina Studio is finishing an export. Wait a few seconds and try again. |
+| Updated in Studio and returned to the library | A work in Trash was just edited and saved again in Lumina Studio, so the launcher returns it to the Library to protect your latest version. |
+| The list changed | Trash contents changed while you were reviewing them. Click **Refresh trash** to check the updated list, then hold to confirm. |
+
+When uninstalling an older Lumina Studio build on **Versions**, if any files are still locked by another app, the launcher reports the remaining files clearly—close the app using them and use **Hold to remove leftover files** to finish cleanup.
+
+## Support routing: Launcher vs. Lumina Studio
+
+To help me diagnose problems faster, pick the support entry that matches where the issue happened:
+
+- **Installation, updates, startup failures, device activation, or Library issues:** Open **Settings → Help & diagnostics → Launcher support** in Lumina Launcher and click **Report a launcher issue**. It collects app and system versions, system errors, startup details, and recent log excerpts, and **never attaches activation credentials, images, models, or project files** (you can optionally allow a device activation lookup for that ticket). While you are typing a draft, automatic launcher updates and restarts wait so your draft is not interrupted.
+- **Image import, preview color mismatch, recipe calculation, or 3MF generation issues:** Open Lumina Studio and choose **Report a bug** from the top-right menu so the main app can attach your active task context (see [Report a bug and diagnostic information](../../reference/workspace-and-navigation/bug-report/bug-report.mdx)).
+
+## Incremental updates and version history
+
+Starting with `0.1.22`, Lumina Launcher downloads only files that actually changed when updating Lumina Studio, and files shared across versions are stored only once on disk—making routine updates much smaller and saving storage space. In the latest `0.1.26` release, I also eliminated leftover recovery folders and temporary files on your desktop or in Applications after automatic updates, and improved Windows resilience against antivirus scans and temporary file locks during updates. On **Versions**, installed builds and older releases available in your channel are clearly separated so you can switch or install a previous build whenever needed.
+
+## FAQ: What if launcher 0.1.21 fails to auto-update?
+
+If your computer is still running **Lumina Launcher `0.1.21` or earlier**, clicking "Check launcher update" inside the app may fail or fail to switch into the new build after restarting.
+
+You do not need to uninstall anything—simply replace the launcher manually:
+
+1. Quit **Lumina Studio** and the old **Lumina Launcher** completely.
+2. Download the latest official Lumina Launcher (`0.1.26` or newer) from the official website or the [official Quark Drive mirror](https://pan.quark.cn/s/c97fa97c2aba).
+3. Overwrite or replace the old launcher binary directly:
+   - **Windows:** Replace the old `.exe` with the newly downloaded `.exe`, then open it.
+   - **macOS:** Open the new `.dmg`, drag **Lumina Launcher** into **Applications**, and choose **Replace** when prompted.
+
+:::tip[Manual replacement preserves activation and personal data]
+Manually replacing the launcher **does not lose your device activation**, **does not use up another device seat**, and **does not delete your personal data, local material library, classic LUTs, Library works, or installed Lumina Studio versions**. After opening the new launcher, automatic updates resume normally.
+:::
+
+## Related pages
+
+- [Activate Lumina Studio with the Launcher](../launcher-activation/launcher-activation.mdx)
+- [Report a bug and diagnostic information](../../reference/workspace-and-navigation/bug-report/bug-report.mdx)
+- [Save projects and share cards](../../knowledge/share-card-json/share-card-json.mdx)

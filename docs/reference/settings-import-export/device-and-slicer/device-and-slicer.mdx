@@ -47,7 +47,10 @@ sidebar_position: 1
 
 “擦料塔自动摆放”默认开启，由 Lumina 按当前设备尺寸自动排布模型与擦料塔；关闭后则保留模板原有的擦料塔位置参数，方便在切片软件中手动摆放。若导出时提示需人工核对摆放，请在切片软件中检查模型、裙边与擦料塔间距。
 
-Bambu Studio、OrcaSlicer、PrusaSlicer、ElegooSlicer、Snapmaker Orca、QIDI Studio、Flash Studio 与 AnycubicSlicer Next 各自支持对应的机型、喷嘴规格、打印板与多色通道上限，切换切片软件后即可在下拉菜单中查看受支持的设备范围。
+Bambu Studio、OrcaSlicer、PrusaSlicer、ElegooSlicer、Snapmaker Orca、QIDI Studio、Flash Studio 与 AnycubicSlicer Next 各自支持对应的机型、喷嘴规格、打印板与多色通道配置，切换切片软件后即可在下拉菜单中查看受支持的设备范围。
+
+- **Snapmaker U1 多色盒扩展**：在 Snapmaker Orca 与 OrcaSlicer 中导出 Snapmaker U1 工程时，已放开原先 4 色的耗材槽位上限，完整保留 4 把物理挤出头配置与原生擦料塔，支持配合多色盒或 MMU 套件导出 8 色、16 色等更多色数的多色 3MF；
+- **拓竹 P3C / H3C 细层兼容**：使用 `0.4 mm` 喷嘴导出细层多色平面作品时，软件会自动关闭可能影响显色层精度的混色子层参数（自定义 3MF 模板与多盘合并路径同样生效）。
 
 相关页面：
 

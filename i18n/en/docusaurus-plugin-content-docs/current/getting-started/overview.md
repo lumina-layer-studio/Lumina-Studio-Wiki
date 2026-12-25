@@ -6,7 +6,7 @@ sidebar_position: 1
 
 # Lumina Studio
 
-Source code and local setup instructions are available in the [Lumina-Layers repository](https://github.com/lumina-layer-studio/Lumina-Layers). If Lumina Launcher prompts you to activate your device, see [Activate Lumina Studio with the Launcher](./launcher-activation/launcher-activation.mdx).
+Source code and local build instructions live in the [Lumina-Layers public repository](https://github.com/lumina-layer-studio/Lumina-Layers). If you see an activation prompt while installing via the launcher, see [Activate Lumina Studio with the Launcher](./launcher-activation/launcher-activation.mdx); for the launcher Library, hold-to-confirm safeguards, and manual overwrite updates, see [Launcher Library, Safeguards, and Updates](./launcher-library-and-updates/launcher-library-and-updates.mdx).
 
 ## Project overview
 
@@ -18,7 +18,7 @@ Following the public 1.x releases and a ground-up 2.0 rebuild, active developmen
 Lumina Studio includes a built-in Vectorizer; see [Convert a Bitmap to SVG](../knowledge/bitmap-to-svg/bitmap-to-svg.mdx). A standalone open-source tool is also available at https://github.com/Neroued/neroued_vectorizer.
 :::
 
-We collaborate with filament makers to calibrate presets directly from their standard production colors—without requiring custom colors or special transmittance targets, and without charging fees. Users can also calibrate and share their own presets and material profiles.
+I work directly with filament makers to print and calibrate color-chart presets from their standard off-the-shelf colors—no custom pigments, no special translucency requirements, and no partnership fees. Small affiliate commissions from select video links go publicly toward community giveaways and project development. You can also calibrate and share your own color charts and material profiles at any time.
 
 :::tip[Project philosophy]
 Open source, open collaboration, and community co-creation.

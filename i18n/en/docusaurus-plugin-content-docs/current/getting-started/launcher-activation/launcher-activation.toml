@@ -1,5 +1,5 @@
 [metadata]
-reviewed_source = "2151bb9c6ccf10f71b36c888c2ce79e1c91a49e43dcf326b8679bd781e18ed8b"
+reviewed_source = "b11f050638edaa0f7b19b86ea0374bac78396a8bad925e79506e47f385081d8a"
 
 [[block]]
 key = "1316211cf949a56a"
@@ -790,31 +790,31 @@ Once your device shows **Activated**, install the application:
 '''
 
 [[block]]
-key = "4e562029b0e912d0"
+key = "b027517bee303aa5"
 type = "list"
 composite = true
 origin = '''
-{{4e562029b0e912d0-88fc461bd6e49d79}}
-{{4e562029b0e912d0-87a9ac2808fac897}}
+{{b027517bee303aa5-88fc461bd6e49d79}}
+{{b027517bee303aa5-cd523ad35c0f6ba2}}
 '''
 translate = '''
-{{4e562029b0e912d0-88fc461bd6e49d79}}
-{{4e562029b0e912d0-87a9ac2808fac897}}
+{{b027517bee303aa5-88fc461bd6e49d79}}
+{{b027517bee303aa5-cd523ad35c0f6ba2}}
 '''
 
 [[block]]
-key = "4e562029b0e912d0-88fc461bd6e49d79"
+key = "b027517bee303aa5-88fc461bd6e49d79"
 type = "listItem"
 composite = true
 origin = '''
-1. {{4e562029b0e912d0-88fc461bd6e49d79-2783e39ebc913d99}}
+1. {{b027517bee303aa5-88fc461bd6e49d79-2783e39ebc913d99}}
 '''
 translate = '''
-1. {{4e562029b0e912d0-88fc461bd6e49d79-2783e39ebc913d99}}
+1. {{b027517bee303aa5-88fc461bd6e49d79-2783e39ebc913d99}}
 '''
 
 [[block]]
-key = "4e562029b0e912d0-88fc461bd6e49d79-2783e39ebc913d99"
+key = "b027517bee303aa5-88fc461bd6e49d79-2783e39ebc913d99"
 type = "paragraph"
 origin = '''
 在启动器“首页”选择目标版本，点击“安装”。
@@ -824,24 +824,24 @@ On **Home**, select an available release and click **Install**.
 '''
 
 [[block]]
-key = "4e562029b0e912d0-87a9ac2808fac897"
+key = "b027517bee303aa5-cd523ad35c0f6ba2"
 type = "listItem"
 composite = true
 origin = '''
-2. {{4e562029b0e912d0-87a9ac2808fac897-fe5f455d2750ddb4}}
+2. {{b027517bee303aa5-cd523ad35c0f6ba2-3ee6808b085c376a}}
 '''
 translate = '''
-2. {{4e562029b0e912d0-87a9ac2808fac897-fe5f455d2750ddb4}}
+2. {{b027517bee303aa5-cd523ad35c0f6ba2-3ee6808b085c376a}}
 '''
 
 [[block]]
-key = "4e562029b0e912d0-87a9ac2808fac897-fe5f455d2750ddb4"
+key = "b027517bee303aa5-cd523ad35c0f6ba2-3ee6808b085c376a"
 type = "paragraph"
 origin = '''
-下载安装完成后，点击“启动 Lumina”打开软件。后续也可在“版本”页管理或切换已安装版本。
+下载安装完成后，点击“启动 Lumina”打开软件。后续也可在“版本”页管理或切换已安装版本，或在“作品库”浏览与管理本机作品（详见[启动器作品库、防误触与更新维护](../launcher-library-and-updates/launcher-library-and-updates.mdx)）。
 '''
 translate = '''
-After installation completes, click **Launch Lumina**. Installed builds can also be managed from **Versions**.
+After installation completes, click **Launch Lumina**. You can manage or switch installed builds from **Versions**, and browse your local works in **Library** (see [Launcher Library, Safeguards, and Updates](../launcher-library-and-updates/launcher-library-and-updates.mdx)).
 '''
 
 [[block]]
@@ -1188,6 +1188,36 @@ Lumina Launcher, your device activation record, and the Lumina Studio runtime di
 '''
 
 [[block]]
+key = "b0f13e3335d5f441"
+type = "heading"
+origin = '''
+### 老版本启动器（0.1.21 及更早版本）自动更新失败怎么办？
+'''
+translate = '''
+### What if an older launcher (0.1.21 or earlier) fails to auto-update?
+'''
+
+[[block]]
+key = "4e8300626b01a333"
+type = "paragraph"
+origin = '''
+如果你当前使用的是 `0.1.21` 或更早版本的 Lumina Launcher，在应用内执行自动更新时可能失败或无法正常完成重启。请先完全退出 Lumina Studio 与旧版启动器，直接前往官网或[官方夸克网盘](https://pan.quark.cn/s/c97fa97c2aba)下载最新正式版启动器（`0.1.26` 及以上），手动覆盖替换原来的启动器程序（Windows 替换旧版 `.exe`，macOS 拖入“应用程序”选择替换）。
+'''
+translate = '''
+If you are still running Lumina Launcher `0.1.21` or earlier, the built-in automatic launcher update may fail or fail to restart into the new version. Quit Lumina Studio and the old launcher completely, download the latest official Lumina Launcher (`0.1.26` or newer) from the official website or the [official Quark Drive mirror](https://pan.quark.cn/s/c97fa97c2aba), and replace the old launcher directly (on Windows, replace the old `.exe`; on macOS, drag the new app into Applications and choose **Replace**).
+'''
+
+[[block]]
+key = "4dc336ce0f938d82"
+type = "paragraph"
+origin = '''
+**手动覆盖替换不会丢失你的设备激活状态，不会消耗新的设备名额，也不会删除个人资料、耗材库、作品库或已安装的 Lumina Studio 版本。**覆盖打开新版后即可恢复正常自动更新，更多说明见[启动器作品库、防误触与更新维护](../launcher-library-and-updates/launcher-library-and-updates.mdx)。
+'''
+translate = '''
+**Manually replacing the launcher does not lose your device activation, does not consume an extra device seat, and does not delete your personal data, material library, Library works, or installed Lumina Studio versions.** Once you open the updated launcher, automatic updates work normally again. See [Launcher Library, Safeguards, and Updates](../launcher-library-and-updates/launcher-library-and-updates.mdx) for details.
+'''
+
+[[block]]
 key = "0e9e399c45d9cca6"
 type = "heading"
 origin = '''
@@ -1198,13 +1228,13 @@ translate = '''
 '''
 
 [[block]]
-key = "fcef8062e894de8e"
+key = "4222154b0d970c9c"
 type = "paragraph"
 origin = '''
-请将 Lumina Launcher 更新至最新正式版（`0.1.19` 及以上）。新版启动器包含 Patreon 网页授权入口，并会自动修复 Windows 自定义安装目录及旧版管理员权限遗留的运行时访问权限问题，保留本机已有耗材与配置数据。
+请将 Lumina Launcher 更新至最新正式版（`0.1.26` 及以上）。新版启动器包含 Patreon 网页授权入口、本地作品库与长按防误触，并会自动修复 Windows 自定义安装目录及旧版管理员权限遗留的运行时访问权限问题，保留本机已有耗材与配置数据。
 '''
 translate = '''
-Update Lumina Launcher to version `0.1.19` or newer. Current builds include browser-based Patreon sign-in and automatically repair Windows runtime sandbox permissions in custom installation folders or directories previously created under administrator privileges, while preserving your local materials and settings.
+Update Lumina Launcher to the latest official release (`0.1.26` or newer). Recent releases include Patreon web sign-in, the local Library, hold-to-confirm safeguards, and automatic fixes for custom Windows install folders and legacy administrator permission issues—while keeping your existing materials and settings intact.
 '''
 
 [[block]]

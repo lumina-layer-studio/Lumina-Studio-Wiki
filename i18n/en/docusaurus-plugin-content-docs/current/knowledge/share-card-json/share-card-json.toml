@@ -1,5 +1,5 @@
 [metadata]
-reviewed_source = "6019bb3ece7ff80cb431b68bd93324b0243cec515022ffabaf1221e52b0c2ae7"
+reviewed_source = "3bb00846a086d20cff88fa607215f6dd329a974896283a973781022d51039f21"
 
 [[block]]
 key = "8d5b9754f232fe29"
@@ -50,21 +50,21 @@ translate = '''
 '''
 
 [[block]]
-key = "45729e635e308577"
+key = "2491534c09ad54c8"
 type = "table"
 origin = '''
 | 文件 | 界面入口 | 用途 |
 | --- | --- | --- |
 | `.lumina.json` | 保存项目 | 本地项目留档、跨设备迁移、后续继续微调 |
 | PNG 分享卡 | 导出分享卡 | 直观展示预览封面，同时将可恢复的项目数据随原始 PNG 一并分享 |
-| 3MF 或 ZIP | 生成、生成并下载 | 导入切片软件检查走线并打印，不包含二次编辑所需的图层与选区状态 |
+| 3MF 或 ZIP | 生成、生成并下载 | 导入切片软件检查走线并打印；常规平面与拼图 3MF 会自动随包附带压缩后的可编辑工程数据，显著减小文件体积且不影响切片器正常打开 |
 '''
 translate = '''
-| File | Control | Purpose |
+| File | Where to export | Purpose |
 | --- | --- | --- |
-| `.lumina.json` | Save Project | Archive projects locally, move work between computers, or resume editing later |
-| PNG share card | Export Share Card | Showcase a preview cover while embedding the full restorable project inside the original PNG |
-| 3MF or ZIP | Generate / Generate and download | Inspect toolpaths and print in a slicer (does not store editable selection or recoloring state) |
+| `.lumina.json` | Save Project | Local archiving, moving across computers, and continuing edits later |
+| PNG Share Card | Export Share Card | Shows a visual preview cover while embedding recoverable project data inside the original PNG |
+| 3MF or ZIP | Generate / Generate & Download | Open in your slicer to check toolpaths and print; standard planar and puzzle 3MFs automatically bundle compressed editable project data so file size stays compact without affecting slicer compatibility |
 '''
 
 [[block]]

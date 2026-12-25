@@ -1,0 +1,702 @@
+[metadata]
+reviewed_source = "570d967e1a3b4af8889e3e17cff941f1d5dc92777c5cad62174d59dd1e45fd3a"
+
+[[block]]
+key = "29f9aa00e5ccbba5"
+type = "yaml"
+origin = '''
+---
+title: "启动器作品库、防误触与更新维护"
+description: "介绍 Lumina Launcher 的作品库、长按防误触、回收站占用提示、问题反馈分流，以及 0.1.21 旧版手动覆盖更新方法。"
+sidebar_position: 2.5
+---
+'''
+translate = '''
+---
+title: "Launcher Library, Safeguards, and Updates"
+description: "Overview of Lumina Launcher's local Library, hold-to-confirm safeguards, clear trash and busy-file notices, support routing, and manual overwrite updates from 0.1.21."
+sidebar_position: 2.5
+---
+'''
+
+[[block]]
+key = "25298c1f26d07ad4"
+type = "heading"
+origin = '''
+# 启动器作品库、防误触与更新维护
+'''
+translate = '''
+# Launcher Library, Safeguards, and Updates
+'''
+
+[[block]]
+key = "e1f8b0bb1eec19d1"
+type = "paragraph"
+origin = '''
+从 `0.1.23` 到 `0.1.26` 版本开始，Lumina Launcher 不再只是下载和启动软件的入口，还整合了本地**作品库**、统一的**长按确认防误触**、清晰的**回收站与空间清理提示**，以及按故障场景区分的**问题反馈入口**。如果你尚未激活启动器，请先阅读[使用启动器激活 Lumina Studio](../launcher-activation/launcher-activation.mdx)。
+'''
+translate = '''
+Starting with versions `0.1.23` through `0.1.26`, Lumina Launcher goes beyond downloading and launching the app: it adds a built-in **Library**, unified **hold-to-confirm** safeguards, clear **Trash and cleanup feedback**, and separate support routes for launcher vs. app issues. If your device is not activated yet, start with [Activate Lumina Studio with the Launcher](../launcher-activation/launcher-activation.mdx).
+'''
+
+[[block]]
+key = "3a7d097cf1503256"
+type = "heading"
+origin = '''
+## 作品库与首页最近作品
+'''
+translate = '''
+## Library and Recent Works
+'''
+
+[[block]]
+key = "1577344f582c28d2"
+type = "paragraph"
+origin = '''
+在启动器左侧切到**作品库**（或在**首页**的“最近作品”区域），可以统一查看本机保存的模型、可编辑工程与原图素材：
+'''
+translate = '''
+Open **Library** from the left sidebar—or check **Recent works** on **Home**—to browse your saved models, editable projects, and source images in one place:
+'''
+
+[[block]]
+key = "e7f008d202f39f6a"
+type = "list"
+composite = true
+origin = '''
+{{e7f008d202f39f6a-54b92db8bb077319}}
+{{e7f008d202f39f6a-6b0e1d49da7d0433}}
+{{e7f008d202f39f6a-8f2b8339ab2681af}}
+{{e7f008d202f39f6a-99666b34da45c748}}
+'''
+translate = '''
+{{e7f008d202f39f6a-54b92db8bb077319}}
+{{e7f008d202f39f6a-6b0e1d49da7d0433}}
+{{e7f008d202f39f6a-8f2b8339ab2681af}}
+{{e7f008d202f39f6a-99666b34da45c748}}
+'''
+
+[[block]]
+key = "e7f008d202f39f6a-54b92db8bb077319"
+type = "listItem"
+composite = true
+origin = '''
+- {{e7f008d202f39f6a-54b92db8bb077319-177cd539523e3c0b}}
+'''
+translate = '''
+- {{e7f008d202f39f6a-54b92db8bb077319-177cd539523e3c0b}}
+'''
+
+[[block]]
+key = "e7f008d202f39f6a-54b92db8bb077319-177cd539523e3c0b"
+type = "paragraph"
+origin = '''
+**按类型浏览**：支持切换**全部**、**模型**、**工程**与**图库**四个视图，也能通过首页的**选图新建**直接挑图进入 Lumina Studio 创作；
+'''
+translate = '''
+**Browse by type:** Switch between **All**, **Models**, **Projects**, and **Images**, or click **New from image** on Home to send a picture straight into Lumina Studio.
+'''
+
+[[block]]
+key = "e7f008d202f39f6a-6b0e1d49da7d0433"
+type = "listItem"
+composite = true
+origin = '''
+- {{e7f008d202f39f6a-6b0e1d49da7d0433-27841e69bccb707d}}
+'''
+translate = '''
+- {{e7f008d202f39f6a-6b0e1d49da7d0433-27841e69bccb707d}}
+'''
+
+[[block]]
+key = "e7f008d202f39f6a-6b0e1d49da7d0433-27841e69bccb707d"
+type = "paragraph"
+origin = '''
+**收藏、合集与多维筛选**：可以为常用作品加星收藏、按主题建立**合集**归类（删除合集不会影响作品原件），并按关键词、来源（Lumina 保存 / 电脑本地）以及耗材色数（`≤ 4 色（单 AMS）`、`5–8 色`、`9 色以上`）快速筛选；
+'''
+translate = '''
+**Favorites, collections, and filters:** Star favorite works, group them into custom **Collections** (deleting a collection never deletes the underlying files), and filter by keyword, source (**Saved by Lumina** / **Local file**), or filament color count (`≤ 4 colors (single AMS)`, `5–8 colors`, `9+ colors`).
+'''
+
+[[block]]
+key = "e7f008d202f39f6a-8f2b8339ab2681af"
+type = "listItem"
+composite = true
+origin = '''
+- {{e7f008d202f39f6a-8f2b8339ab2681af-78f79be8fd8f2513}}
+'''
+translate = '''
+- {{e7f008d202f39f6a-8f2b8339ab2681af-78f79be8fd8f2513}}
+'''
+
+[[block]]
+key = "e7f008d202f39f6a-8f2b8339ab2681af-78f79be8fd8f2513"
+type = "paragraph"
+origin = '''
+**立体预览与关联历史**：点开作品详情后，可直接在启动器内拖拽旋转、缩放预览 3MF 立体模型，查看关联原图、关联工程及历次导出历史；
+'''
+translate = '''
+**3D preview and export history:** Open any work to drag-rotate and zoom its 3MF preview right inside the launcher, inspect linked source images and projects, and review past exports.
+'''
+
+[[block]]
+key = "e7f008d202f39f6a-99666b34da45c748"
+type = "listItem"
+composite = true
+origin = '''
+- {{e7f008d202f39f6a-99666b34da45c748-53b33b8733b93d1b}}
+'''
+translate = '''
+- {{e7f008d202f39f6a-99666b34da45c748-53b33b8733b93d1b}}
+'''
+
+[[block]]
+key = "e7f008d202f39f6a-99666b34da45c748-53b33b8733b93d1b"
+type = "paragraph"
+origin = '''
+**原件与切片副本分离**：从作品库直接发往切片软件时，启动器会交付独立工作副本。在**设置**中清理**切片软件工作副本**时，只会清理未被占用的临时副本，不会动到作品库里的原件（若你在切片软件里改过参数，请先另存为新文件）。
+'''
+translate = '''
+**Originals separated from slicer copies:** Sending a work to your slicer hands over an independent working copy. Clearing **Slicer working copies** in **Settings** only removes unused copies and leaves your Library originals untouched (save any edits made in your slicer as a new file first).
+'''
+
+[[block]]
+key = "180a461d1094bced"
+type = "paragraph"
+origin = '''
+如果某个电脑本地文件被你手动改名或移走了位置，作品库会给出缺失提示，点击**重新找到文件**重新定位即可恢复关联。
+'''
+translate = '''
+If a local file on your computer was moved or renamed, the Library flags it and lets you click **Locate file** to restore the link.
+'''
+
+[[block]]
+key = "a4bf463d3799247c"
+type = "heading"
+origin = '''
+## 统一长按确认，防止误删
+'''
+translate = '''
+## Unified hold-to-confirm safeguards
+'''
+
+[[block]]
+key = "e59dfc8392fac5e3"
+type = "paragraph"
+origin = '''
+为了避免随手点错造成作品、版本或缓存丢失，启动器内所有不可逆或清理类高风险操作都已统一改为**长按确认**：
+'''
+translate = '''
+To prevent accidental deletions or cleanups from a stray click, every destructive or cleanup action in the launcher now uses a unified **hold-to-confirm** button:
+'''
+
+[[block]]
+key = "4876039e14a4993e"
+type = "list"
+composite = true
+origin = '''
+{{4876039e14a4993e-f66957e9d1a6e300}}
+{{4876039e14a4993e-7d7703694d46196d}}
+{{4876039e14a4993e-ab00e88df3d9153b}}
+'''
+translate = '''
+{{4876039e14a4993e-f66957e9d1a6e300}}
+{{4876039e14a4993e-7d7703694d46196d}}
+{{4876039e14a4993e-ab00e88df3d9153b}}
+'''
+
+[[block]]
+key = "4876039e14a4993e-f66957e9d1a6e300"
+type = "listItem"
+composite = true
+origin = '''
+- {{4876039e14a4993e-f66957e9d1a6e300-25f2754f31b7a1b3}}
+'''
+translate = '''
+- {{4876039e14a4993e-f66957e9d1a6e300-25f2754f31b7a1b3}}
+'''
+
+[[block]]
+key = "4876039e14a4993e-f66957e9d1a6e300-25f2754f31b7a1b3"
+type = "paragraph"
+origin = '''
+涉及范围：删除作品、移入或清空回收站、卸载已安装版本、清理临时缓存、清理切片软件工作副本，以及重试清理残留或待处理文件；
+'''
+translate = '''
+**Covered actions:** Deleting works, moving to or emptying Trash, uninstalling app versions, clearing temporary cache, clearing slicer working copies, and retrying leftover or pending file cleanup.
+'''
+
+[[block]]
+key = "4876039e14a4993e-7d7703694d46196d"
+type = "listItem"
+composite = true
+origin = '''
+- {{4876039e14a4993e-7d7703694d46196d-28280fc8f8de8fc0}}
+'''
+translate = '''
+- {{4876039e14a4993e-7d7703694d46196d-28280fc8f8de8fc0}}
+'''
+
+[[block]]
+key = "4876039e14a4993e-7d7703694d46196d-28280fc8f8de8fc0"
+type = "paragraph"
+origin = '''
+操作反馈：如果只是轻点一下，按钮会立刻提示**请长按确认**；持续按住期间会显示**继续按住…**与进度填充，按满后才会真正执行，中途松手自动取消；
+'''
+translate = '''
+**Clear feedback:** A quick tap prompts **Hold to confirm**; holding displays **Keep holding…** as the fill bar completes. Releasing early cancels safely.
+'''
+
+[[block]]
+key = "4876039e14a4993e-ab00e88df3d9153b"
+type = "listItem"
+composite = true
+origin = '''
+- {{4876039e14a4993e-ab00e88df3d9153b-4de781361c1ac548}}
+'''
+translate = '''
+- {{4876039e14a4993e-ab00e88df3d9153b-4de781361c1ac548}}
+'''
+
+[[block]]
+key = "4876039e14a4993e-ab00e88df3d9153b-4de781361c1ac548"
+type = "paragraph"
+origin = '''
+键盘操作：焦点落在按钮上时，也可以长按**空格**或 **Enter** 键确认，按 **Esc** 键取消。
+'''
+translate = '''
+**Keyboard support:** When focused on the button, hold **Space** or **Enter** to confirm, or press **Esc** to cancel.
+'''
+
+[[block]]
+key = "bac8ee335e4de6e8"
+type = "heading"
+origin = '''
+## 回收站清空回执与文件占用提示
+'''
+translate = '''
+## Clear Trash summary and busy-file notices
+'''
+
+[[block]]
+key = "da0319515b31994a"
+type = "paragraph"
+origin = '''
+在作品库中将作品移入**回收站**并长按**按住清空回收站**后，启动器会返回一份明确的结果回执，显示本次**移除了多少件作品、删除了多少个文件、释放了多少空间**。
+'''
+translate = '''
+After moving items to **Trash** and using **Hold to empty trash**, the launcher shows a plain summary of how many works were removed, how many files were deleted, and how much disk space was freed.
+'''
+
+[[block]]
+key = "fdd0026eae57b293"
+type = "paragraph"
+origin = '''
+如果其中部分文件暂时无法删除，启动器不会静默跳过，而是按实际原因给出直白提示并安全保留相关文件：
+'''
+translate = '''
+If some files cannot be deleted right away, the launcher explains why in plain language and keeps them safe instead of failing silently:
+'''
+
+[[block]]
+key = "26a768e961e178e4"
+type = "table"
+origin = '''
+| 常见提示情况 | 含义与处理方式 |
+| --- | --- |
+| 文件正被占用 | 切片软件、预览窗口或资源管理器正在打开该文件；先关闭占用程序，再长按**长按重试清理待处理文件** |
+| Studio 正在交付文件 | Lumina Studio 正在写入新导出的文件；稍候几秒待保存完成后再重试 |
+| 作品在 Studio 中有更新 | 回收站里的某件作品刚刚又在 Lumina Studio 中被编辑更新，启动器会自动把它保留回作品库，避免误删最新成果 |
+| 列表已变需重新确认 | 回收站内容在操作间隙发生了变化；点击**刷新回收站**核对最新列表后再长按确认 |
+'''
+translate = '''
+| Notice | Meaning and next step |
+| --- | --- |
+| The file is in use | A slicer, preview window, or file manager currently has the file open. Close that app, then use **Hold to retry file cleanup**. |
+| Studio is saving a file | Lumina Studio is finishing an export. Wait a few seconds and try again. |
+| Updated in Studio and returned to the library | A work in Trash was just edited and saved again in Lumina Studio, so the launcher returns it to the Library to protect your latest version. |
+| The list changed | Trash contents changed while you were reviewing them. Click **Refresh trash** to check the updated list, then hold to confirm. |
+'''
+
+[[block]]
+key = "0b37d0e4feb29bfe"
+type = "paragraph"
+origin = '''
+在**版本**页卸载旧版 Lumina Studio 时，如果仍有文件被其他程序占用，启动器同样会明确提示有残留文件，关闭对应程序后直接点击**长按清理残留文件**即可收尾。
+'''
+translate = '''
+When uninstalling an older Lumina Studio build on **Versions**, if any files are still locked by another app, the launcher reports the remaining files clearly—close the app using them and use **Hold to remove leftover files** to finish cleanup.
+'''
+
+[[block]]
+key = "338985d0be1c0a2e"
+type = "heading"
+origin = '''
+## 问题反馈：分清启动器与主程序入口
+'''
+translate = '''
+## Support routing: Launcher vs. Lumina Studio
+'''
+
+[[block]]
+key = "1ed4d621cdbc3d23"
+type = "paragraph"
+origin = '''
+为了让我更快定位问题，请按故障发生的位置选择对应的反馈入口：
+'''
+translate = '''
+To help me diagnose problems faster, pick the support entry that matches where the issue happened:
+'''
+
+[[block]]
+key = "d65bb279bcf63763"
+type = "list"
+composite = true
+origin = '''
+{{d65bb279bcf63763-e2e6e7ff9ffac7c8}}
+{{d65bb279bcf63763-7bed2d190774c461}}
+'''
+translate = '''
+{{d65bb279bcf63763-e2e6e7ff9ffac7c8}}
+{{d65bb279bcf63763-7bed2d190774c461}}
+'''
+
+[[block]]
+key = "d65bb279bcf63763-e2e6e7ff9ffac7c8"
+type = "listItem"
+composite = true
+origin = '''
+- {{d65bb279bcf63763-e2e6e7ff9ffac7c8-0713a528b87f4710}}
+'''
+translate = '''
+- {{d65bb279bcf63763-e2e6e7ff9ffac7c8-0713a528b87f4710}}
+'''
+
+[[block]]
+key = "d65bb279bcf63763-e2e6e7ff9ffac7c8-0713a528b87f4710"
+type = "paragraph"
+origin = '''
+**安装、更新、启动失败、设备激活或作品库异常**：打开 Lumina Launcher 的**设置 → 帮助与诊断 → 启动器问题反馈**，点击**提交启动器工单**。该入口会自动收集启动器与软件版本、系统报错、启动过程与近期日志片段，**不会附带你的激活凭证、图片、模型或工程文件**；如需排查激活记录，可按需勾选“允许查询本次设备激活记录”。填写工单草稿期间，启动器会自动延后自动更新和重启，不会打断你的输入。
+'''
+translate = '''
+**Installation, updates, startup failures, device activation, or Library issues:** Open **Settings → Help & diagnostics → Launcher support** in Lumina Launcher and click **Report a launcher issue**. It collects app and system versions, system errors, startup details, and recent log excerpts, and **never attaches activation credentials, images, models, or project files** (you can optionally allow a device activation lookup for that ticket). While you are typing a draft, automatic launcher updates and restarts wait so your draft is not interrupted.
+'''
+
+[[block]]
+key = "d65bb279bcf63763-7bed2d190774c461"
+type = "listItem"
+composite = true
+origin = '''
+- {{d65bb279bcf63763-7bed2d190774c461-1ec56345c89ada61}}
+'''
+translate = '''
+- {{d65bb279bcf63763-7bed2d190774c461-1ec56345c89ada61}}
+'''
+
+[[block]]
+key = "d65bb279bcf63763-7bed2d190774c461-1ec56345c89ada61"
+type = "paragraph"
+origin = '''
+**导入图片、预览偏色、配色计算或 3MF 生成异常**：请打开 Lumina Studio，在右上角菜单选择**反馈问题**，让主程序同步附带当前任务的转换参数与上下文（详见[反馈问题与诊断信息](../../reference/workspace-and-navigation/bug-report/bug-report.mdx)）。
+'''
+translate = '''
+**Image import, preview color mismatch, recipe calculation, or 3MF generation issues:** Open Lumina Studio and choose **Report a bug** from the top-right menu so the main app can attach your active task context (see [Report a bug and diagnostic information](../../reference/workspace-and-navigation/bug-report/bug-report.mdx)).
+'''
+
+[[block]]
+key = "1511b64c41e18f94"
+type = "heading"
+origin = '''
+## 增量更新与历史版本管理
+'''
+translate = '''
+## Incremental updates and version history
+'''
+
+[[block]]
+key = "f7a5e2a57c2e4d44"
+type = "paragraph"
+origin = '''
+从 `0.1.22` 起，Lumina Launcher 升级了按需增量更新方式：每次升级 Lumina Studio 时只下载有变化的文件，多个版本共用的文件在硬盘上也只保存一份，日常更新下载更小、磁盘占用更省。在最新的 `0.1.26` 版本中，我还彻底消除了自动更新后桌面或应用程序目录残留恢复文件夹与临时文件的情况，并增强了 Windows 对杀毒软件与文件占用的更新容错。在**版本**页可以分别查看本机**已安装版本**以及当前频道下你有权限安装的**历史版本**，需要回退排查时可以直接切换或安装。
+'''
+translate = '''
+Starting with `0.1.22`, Lumina Launcher downloads only files that actually changed when updating Lumina Studio, and files shared across versions are stored only once on disk—making routine updates much smaller and saving storage space. In the latest `0.1.26` release, I also eliminated leftover recovery folders and temporary files on your desktop or in Applications after automatic updates, and improved Windows resilience against antivirus scans and temporary file locks during updates. On **Versions**, installed builds and older releases available in your channel are clearly separated so you can switch or install a previous build whenever needed.
+'''
+
+[[block]]
+key = "049b0fd270b23375"
+type = "heading"
+origin = '''
+## 常见问题：0.1.21 旧版启动器自动更新失败怎么办？
+'''
+translate = '''
+## FAQ: What if launcher 0.1.21 fails to auto-update?
+'''
+
+[[block]]
+key = "892896d4b6108c87"
+type = "paragraph"
+origin = '''
+如果你电脑里当前安装的还是 **`0.1.21` 或更早版本的 Lumina Launcher**，点击应用内的“检查启动器更新”时可能会出现更新失败或重启后未切到新版的情况。
+'''
+translate = '''
+If your computer is still running **Lumina Launcher `0.1.21` or earlier**, clicking "Check launcher update" inside the app may fail or fail to switch into the new build after restarting.
+'''
+
+[[block]]
+key = "4548f5c1b7453ad6"
+type = "paragraph"
+origin = '''
+遇到这种情况，不需要卸载重来，直接手动覆盖替换即可：
+'''
+translate = '''
+You do not need to uninstall anything—simply replace the launcher manually:
+'''
+
+[[block]]
+key = "0641f8c10f6440aa"
+type = "list"
+composite = true
+origin = '''
+{{0641f8c10f6440aa-a45c5ab346bb7d4e}}
+{{0641f8c10f6440aa-42642fa59f5ce7f0}}
+{{0641f8c10f6440aa-7e4d60e1167ed10f}}
+'''
+translate = '''
+{{0641f8c10f6440aa-a45c5ab346bb7d4e}}
+{{0641f8c10f6440aa-42642fa59f5ce7f0}}
+{{0641f8c10f6440aa-7e4d60e1167ed10f}}
+'''
+
+[[block]]
+key = "0641f8c10f6440aa-a45c5ab346bb7d4e"
+type = "listItem"
+composite = true
+origin = '''
+1. {{0641f8c10f6440aa-a45c5ab346bb7d4e-14017a2ae7211667}}
+'''
+translate = '''
+1. {{0641f8c10f6440aa-a45c5ab346bb7d4e-14017a2ae7211667}}
+'''
+
+[[block]]
+key = "0641f8c10f6440aa-a45c5ab346bb7d4e-14017a2ae7211667"
+type = "paragraph"
+origin = '''
+先完全退出正在运行的 **Lumina Studio** 与旧版 **Lumina Launcher**；
+'''
+translate = '''
+Quit **Lumina Studio** and the old **Lumina Launcher** completely.
+'''
+
+[[block]]
+key = "0641f8c10f6440aa-42642fa59f5ce7f0"
+type = "listItem"
+composite = true
+origin = '''
+2. {{0641f8c10f6440aa-42642fa59f5ce7f0-ff9901d3f45a334a}}
+'''
+translate = '''
+2. {{0641f8c10f6440aa-42642fa59f5ce7f0-ff9901d3f45a334a}}
+'''
+
+[[block]]
+key = "0641f8c10f6440aa-42642fa59f5ce7f0-ff9901d3f45a334a"
+type = "paragraph"
+origin = '''
+前往官网或[官方夸克网盘](https://pan.quark.cn/s/c97fa97c2aba)下载最新正式版启动器（`0.1.26` 及以上）；
+'''
+translate = '''
+Download the latest official Lumina Launcher (`0.1.26` or newer) from the official website or the [official Quark Drive mirror](https://pan.quark.cn/s/c97fa97c2aba).
+'''
+
+[[block]]
+key = "0641f8c10f6440aa-7e4d60e1167ed10f"
+type = "listItem"
+composite = true
+origin = '''
+3. {{0641f8c10f6440aa-7e4d60e1167ed10f-e373379efa8389c8}}
+   {{0641f8c10f6440aa-7e4d60e1167ed10f-87ab9bff1dba0aac}}
+'''
+translate = '''
+3. {{0641f8c10f6440aa-7e4d60e1167ed10f-e373379efa8389c8}}
+   {{0641f8c10f6440aa-7e4d60e1167ed10f-87ab9bff1dba0aac}}
+'''
+
+[[block]]
+key = "0641f8c10f6440aa-7e4d60e1167ed10f-e373379efa8389c8"
+type = "paragraph"
+origin = '''
+直接覆盖替换原来的启动器程序：
+'''
+translate = '''
+Overwrite or replace the old launcher binary directly:
+'''
+
+[[block]]
+key = "0641f8c10f6440aa-7e4d60e1167ed10f-87ab9bff1dba0aac"
+type = "list"
+composite = true
+origin = '''
+{{0641f8c10f6440aa-7e4d60e1167ed10f-87ab9bff1dba0aac-9667236ff86edaa2}}
+{{0641f8c10f6440aa-7e4d60e1167ed10f-87ab9bff1dba0aac-4cbe2f071789d6af}}
+'''
+translate = '''
+{{0641f8c10f6440aa-7e4d60e1167ed10f-87ab9bff1dba0aac-9667236ff86edaa2}}
+{{0641f8c10f6440aa-7e4d60e1167ed10f-87ab9bff1dba0aac-4cbe2f071789d6af}}
+'''
+
+[[block]]
+key = "0641f8c10f6440aa-7e4d60e1167ed10f-87ab9bff1dba0aac-9667236ff86edaa2"
+type = "listItem"
+composite = true
+origin = '''
+- {{0641f8c10f6440aa-7e4d60e1167ed10f-87ab9bff1dba0aac-9667236ff86edaa2-fa7a9f0d7d9a7c65}}
+'''
+translate = '''
+- {{0641f8c10f6440aa-7e4d60e1167ed10f-87ab9bff1dba0aac-9667236ff86edaa2-fa7a9f0d7d9a7c65}}
+'''
+
+[[block]]
+key = "0641f8c10f6440aa-7e4d60e1167ed10f-87ab9bff1dba0aac-9667236ff86edaa2-fa7a9f0d7d9a7c65"
+type = "paragraph"
+origin = '''
+**Windows**：用下载好的新版启动器 `.exe` 直接覆盖或替换旧版程序文件，再双击打开；
+'''
+translate = '''
+**Windows:** Replace the old `.exe` with the newly downloaded `.exe`, then open it.
+'''
+
+[[block]]
+key = "0641f8c10f6440aa-7e4d60e1167ed10f-87ab9bff1dba0aac-4cbe2f071789d6af"
+type = "listItem"
+composite = true
+origin = '''
+- {{0641f8c10f6440aa-7e4d60e1167ed10f-87ab9bff1dba0aac-4cbe2f071789d6af-02d1a02f6e4d27e6}}
+'''
+translate = '''
+- {{0641f8c10f6440aa-7e4d60e1167ed10f-87ab9bff1dba0aac-4cbe2f071789d6af-02d1a02f6e4d27e6}}
+'''
+
+[[block]]
+key = "0641f8c10f6440aa-7e4d60e1167ed10f-87ab9bff1dba0aac-4cbe2f071789d6af-02d1a02f6e4d27e6"
+type = "paragraph"
+origin = '''
+**macOS**：打开新版 `.dmg` 镜像，将 **Lumina Launcher** 拖入“应用程序”文件夹，并在系统提示时选择**替换**。
+'''
+translate = '''
+**macOS:** Open the new `.dmg`, drag **Lumina Launcher** into **Applications**, and choose **Replace** when prompted.
+'''
+
+[[block]]
+key = "da848ff57eefe464"
+type = "admonition"
+composite = true
+origin = '''
+:::tip[手动覆盖不会丢失激活与个人资料]
+{{da848ff57eefe464-5e3f25400260ff18}}
+:::
+'''
+translate = '''
+:::tip[Manual replacement preserves activation and personal data]
+{{da848ff57eefe464-5e3f25400260ff18}}
+:::
+'''
+
+[[block]]
+key = "da848ff57eefe464-5e3f25400260ff18"
+type = "paragraph"
+origin = '''
+直接手动覆盖替换新版启动器**不会丢失你已有的设备激活状态**，**不会额外占用新的设备绑定名额**，也**不会删除你的个人资料、本地耗材库、经典 LUT、作品库或已经安装好的 Lumina Studio 版本**。替换完成后直接打开新版启动器，后续即可恢复正常的自动更新。
+'''
+translate = '''
+Manually replacing the launcher **does not lose your device activation**, **does not use up another device seat**, and **does not delete your personal data, local material library, classic LUTs, Library works, or installed Lumina Studio versions**. After opening the new launcher, automatic updates resume normally.
+'''
+
+[[block]]
+key = "2ebb014b8f68bd72"
+type = "heading"
+origin = '''
+## 相关页面
+'''
+translate = '''
+## Related pages
+'''
+
+[[block]]
+key = "13d84c6ab49791bc"
+type = "list"
+composite = true
+origin = '''
+{{13d84c6ab49791bc-801950c458aa7ac1}}
+{{13d84c6ab49791bc-f42ab9918f1d00fc}}
+{{13d84c6ab49791bc-4270b1626e08abee}}
+'''
+translate = '''
+{{13d84c6ab49791bc-801950c458aa7ac1}}
+{{13d84c6ab49791bc-f42ab9918f1d00fc}}
+{{13d84c6ab49791bc-4270b1626e08abee}}
+'''
+
+[[block]]
+key = "13d84c6ab49791bc-801950c458aa7ac1"
+type = "listItem"
+composite = true
+origin = '''
+- {{13d84c6ab49791bc-801950c458aa7ac1-a335b6dd299ff2f5}}
+'''
+translate = '''
+- {{13d84c6ab49791bc-801950c458aa7ac1-a335b6dd299ff2f5}}
+'''
+
+[[block]]
+key = "13d84c6ab49791bc-801950c458aa7ac1-a335b6dd299ff2f5"
+type = "paragraph"
+origin = '''
+[使用启动器激活 Lumina Studio](../launcher-activation/launcher-activation.mdx)
+'''
+translate = '''
+[Activate Lumina Studio with the Launcher](../launcher-activation/launcher-activation.mdx)
+'''
+
+[[block]]
+key = "13d84c6ab49791bc-f42ab9918f1d00fc"
+type = "listItem"
+composite = true
+origin = '''
+- {{13d84c6ab49791bc-f42ab9918f1d00fc-2689ee23e239ad18}}
+'''
+translate = '''
+- {{13d84c6ab49791bc-f42ab9918f1d00fc-2689ee23e239ad18}}
+'''
+
+[[block]]
+key = "13d84c6ab49791bc-f42ab9918f1d00fc-2689ee23e239ad18"
+type = "paragraph"
+origin = '''
+[反馈问题与诊断信息](../../reference/workspace-and-navigation/bug-report/bug-report.mdx)
+'''
+translate = '''
+[Report a bug and diagnostic information](../../reference/workspace-and-navigation/bug-report/bug-report.mdx)
+'''
+
+[[block]]
+key = "13d84c6ab49791bc-4270b1626e08abee"
+type = "listItem"
+composite = true
+origin = '''
+- {{13d84c6ab49791bc-4270b1626e08abee-8f77ce62635ff594}}
+'''
+translate = '''
+- {{13d84c6ab49791bc-4270b1626e08abee-8f77ce62635ff594}}
+'''
+
+[[block]]
+key = "13d84c6ab49791bc-4270b1626e08abee-8f77ce62635ff594"
+type = "paragraph"
+origin = '''
+[保存项目与分享卡](../../knowledge/share-card-json/share-card-json.mdx)
+'''
+translate = '''
+[Save projects and share cards](../../knowledge/share-card-json/share-card-json.mdx)
+'''

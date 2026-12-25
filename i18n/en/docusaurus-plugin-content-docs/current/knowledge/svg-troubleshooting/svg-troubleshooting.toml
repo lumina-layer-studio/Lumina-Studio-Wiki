@@ -1,6 +1,6 @@
 [metadata]
 migration_layout = "preserved English structure; root blocks retain grouped or omitted source sections"
-reviewed_source = "83afc5bb7b8917b726dec104fe5a2001dc25be146248a369df751916a07999ca"
+reviewed_source = "c443631d4f5e74af99dad724896634420bad2ff286d35fd045ba321a9d2798fa"
 
 [[block]]
 key = "30e48769af9ad967"
@@ -1255,13 +1255,13 @@ translate = '''
 '''
 
 [[block]]
-key = "7049ef043a6cd9e9"
+key = "3b996c882e74c133"
 type = "paragraph"
 origin = '''
-SVG 的处理耗时取决于锚点与路径数量而非文件字节大小——几百 KB 的描摹稿也可能包含数十万个节点。可按顺序瘦身：
+当前版本已升级原生多线程矢量建网与更快的 2D 预览复用机制，复杂多色 SVG 的预览与 3MF 建网速度比早期版本成倍提升。但 SVG 的处理耗时仍取决于锚点与路径数量而非文件字节大小——几百 KB 的自动描摹稿也可能包含数十万个节点。若遇极端复杂素材仍偏慢，可按顺序瘦身：
 '''
 translate = '''
-Processing time scales with anchor-point and path count rather than file size—even a 1 MB auto-traced SVG can contain hundreds of thousands of nodes. To streamline heavy files:
+Current builds use a native multi-threaded vector meshing engine along with faster 2D preview and structure reuse, making complex multicolor SVG previews and 3MF generation dramatically faster than earlier releases. Processing time still scales with anchor and path count rather than byte size—a few-hundred-KB auto-traced file can easily carry hundreds of thousands of nodes. If an unusually heavy file is still slow, trim it in order:
 '''
 
 [[block]]

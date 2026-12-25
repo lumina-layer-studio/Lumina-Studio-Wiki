@@ -123,7 +123,7 @@ Clean logos and icons trace cleanly once prepped, whereas photographs and painte
 
 ## Symptom 6: Excessive nodes slow down preview or generation
 
-Processing time scales with anchor-point and path count rather than file size—even a 1 MB auto-traced SVG can contain hundreds of thousands of nodes. To streamline heavy files:
+Current builds use a native multi-threaded vector meshing engine along with faster 2D preview and structure reuse, making complex multicolor SVG previews and 3MF generation dramatically faster than earlier releases. Processing time still scales with anchor and path count rather than byte size—a few-hundred-KB auto-traced file can easily carry hundreds of thousands of nodes. If an unusually heavy file is still slow, trim it in order:
 
 1. Delete off-canvas, hidden, and duplicate objects.
 2. Unite touching same-color shapes.

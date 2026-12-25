@@ -1,70 +1,73 @@
 ---
 title: "Creative Workshop"
-description: "Install and manage sandboxed image extension modules, configure the managed local Python runtime, and hand results back to Converter or the material library."
+description: "Browse, install, and manage Creative Workshop modules from a unified catalog, configure local Python backends and colorimeter hardware, and send results back to Converter or the material library."
 sidebar_position: 4
 ---
 
 # Creative Workshop
 
-**Creative Workshop** in the primary navigation bar lets you browse, install, and run sandboxed image-processing extension modules—such as the bead pattern workbench and pixel-border generator—and hand finished outputs straight to **Converter** or your local material library without manually exporting and re-uploading files.
+**Creative Workshop** in the primary navigation bar offers a unified catalog to browse, install, and run official and community extensions—such as Fuse Bead Studio, Pixel Border Studio, vectorizers, height-map tools, and colorimeter integrations. Finished outputs can be handed straight to **Converter** or your local material library without manual exporting and re-uploading.
 
 <img
   src={require('./assets/01-creative-workshop.webp').default}
-  alt="Installed and Discover views inside Creative Workshop in Lumina Studio"
+  alt="Discover view in Lumina Studio Creative Workshop showing real plugin icons in the unified catalog and the top-right Connect Colorimeter button"
 />
 
-## Views
+## Views and unified catalog
 
 | View | Purpose |
 | --- | --- |
 | Installed | Check enabled status, installed versions, and update notices; open, disable, roll back, or uninstall modules |
-| Discover | Browse official and community modules from the signature-verified Workshop catalog, inspect permissions, and install |
+| Discover | Browse all official and community modules in one online catalog (supporting all extension generations) with real plugin icons, publisher names, and descriptions; falls back to cached catalog data if the network is temporarily unavailable |
+| Developer | Import a local `.lumina-workshop` package or install a specific version from a GitHub Release for testing |
 | Storage | Inspect disk usage across managed Python runtimes, shared models, and temporary task files, and clean them up on demand |
-| Developer | Import local `.lumina-workshop` bundles in the desktop app or install an exact semantic version from a GitHub Release for testing |
+
+The **Connect Colorimeter** button sits tucked away in the top-right corner so it stays out of the way until you need a serial colorimeter probe. When no external form-factor plugin is installed, the sidebar stays clean with no extra demo cards.
 
 Switching top-level pages preserves a module's saved local projects. Uninstalling a module keeps its local project data by default unless you explicitly check **Also delete local projects**.
 
-## Permission review and sandboxing
+## Permission confirmation
 
-When you install a module for the first time—or when an update requests permissions not previously granted—Lumina Studio stages the package and presents a permission prompt before activating it. Common controlled permissions include:
+When you install a module for the first time—or when an update requests permissions not previously granted—Lumina Studio prepares the package and shows a permission checklist before launching and activating it. Common permissions include:
 
-- **Choose images:** Lets you explicitly pick input images for the module;
+- **Pick images:** Choose input images explicitly.
 - **Read and write module projects:** Saves drafts and history inside that module's isolated storage scope;
 - **Read the current print color library:** Reads the active filament or LUT palette to assist color matching;
 - **Hand images to the converter:** Sends processed bitmaps or SVGs straight into **Converter**;
-- **Import materials into the material library after you confirm:** Requests importing a filament archive, which still requires explicit confirmation in a host dialog and archive-integrity validation before anything is written.
+- **Import materials into library:** Request a material archive import; a confirmation dialog still asks you to check the source before writing.
+- **Connect serial hardware:** Requested only by color-measurement extensions that talk to a physical probe.
 
-In desktop secure mode, frontend extensions run inside an isolated sandbox without arbitrary network or filesystem access. In web-browser builds, only bundled modules and signed official frontend-only modules run in restricted mode; community modules and modules requiring a local Python backend require the desktop app.
+Modules that require a local Python compute backend are best used in the desktop app, while frontend-only extensions can be opened and run directly.
 
 ## Managed local Python runtime and download mirrors
 
 Some modules run local compute tasks on your machine. When you open one for the first time, Lumina lists the required Python interpreter, package dependencies, and model download sizes, and automatically reuses any matching shared runtime already installed.
 
 - **On-demand lifecycle:** Managed backends start only when a module runs a task and shut down automatically once idle, avoiding background memory overhead;
-- **Multi-mirror downloads:** Automatically selects fast verified mirrors (including regional PyPI and official checksum-verified mirrors), falls back across alternate endpoints if a connection stalls, and preserves completed installation stages;
+- **Multi-source downloads:** Automatically picks fast available mirrors (including Tsinghua and official fallback mirrors), switching seamlessly if one source stalls while preserving completed steps.
 - **Automatic task cleanup:** Retained source copies and intermediate task artifacts are purged automatically 14 days after completion, or anytime manually from **Storage**.
 
 ## Comparing the three image-to-SVG entries (missing options in screenshots)
 
-Community discussions often mix screenshots from three separate image-to-SVG tools: the **built-in Vectorizer**, **Creative Workshop extensions** (such as community module `community.img2svg`), and the **community group bot**. Their controls and release schedules are independent:
+Community discussions often mix three different bitmap-to-SVG tools: the **built-in Vectorizer**, **Creative Workshop extensions** (such as `Lumina-IMTVec Vectorizer` or `Samina Desk`), and **community chat bots**. Their panels and release schedules are completely separate:
 
-| Entry | Platform | Version & setup state | Where it runs | Output handoff |
+| Entry | Platform | Version and readiness | Where it runs | Output destination |
 | --- | --- | --- | --- | --- |
-| Built-in [Vectorizer](../../vector-and-extraction/vectorizer-overview/vectorizer-overview.mdx) | Desktop / Web | Ships with main app; ready immediately | Local or backing server | Download SVG or send directly to Converter |
-| Workshop extension (this page) | Desktop required for community & local-backend modules | Depends on main app version, module version, and 4-stage backend setup | Local managed backend | Export file or hand off directly to Converter |
-| Community group bot | Group chat | Managed separately by bot server | External upstream service | Returned in chat; download and import manually |
+| Built-in [Vectorizer](../../vector-and-extraction/vectorizer-overview/vectorizer-overview.mdx) | Desktop / Web | Ships with Lumina Studio, ready immediately | Local or web backend | Download SVG or send straight to Converter |
+| Creative Workshop extension (this page) | Desktop required for local Python backends | Depends on app version, module version, and 4-stage setup | Managed local backend or extension view | Export file or send straight to Converter |
+| Community chat bot | Group chat | Maintained separately by the bot server | External service | Sent back in chat; download and import manually |
 
 If someone's screenshot shows parameters missing from your screen:
 
 1. Confirm whether the screenshot came from the built-in Vectorizer, a specific Workshop module, or the group bot;
-2. Check your main app version and module version against the public release status (in-discussion or beta parameters do not appear in the current stable build);
-3. If the group bot reports an upstream failure, switch to the local built-in Vectorizer or a desktop Workshop module—do not reinstall desktop Lumina Studio for a group bot error.
+2. Check your main app version and module version against the public release status (experimental parameters still under discussion do not appear in the current stable build).
+3. If a community chat bot is temporarily unavailable, switch to the built-in Vectorizer or a desktop Workshop module—no need to reinstall Lumina Studio.
 
 ## Troubleshooting
 
-### Why does a local `.lumina-workshop` package fail to load or return 403?
+### What if a local `.lumina-workshop` or GitHub-installed module fails to open?
 
-Verify you are importing it from **Creative Workshop → Developer** in the **desktop app** (the web version runs in a stricter sandbox that only allows bundled and signed official frontend-only modules, not community packages or local Python backends). After installing or upgrading a module, accept any newly requested permissions in the confirmation dialog; if 403 or validation errors persist, check the package's declared capabilities and version compatibility.
+Update to the latest stable Lumina Studio release first (recent updates fixed opening issues for local `.lumina-workshop` packages and GitHub-installed modules, with no extra developer mode required). If an install or update requests new permissions, accept them in the confirmation dialog; if the module still fails to open, verify the package is complete and compatible with your app version, or uninstall and re-import it from **Installed**.
 
 ### A module stays stuck on "Preparing", fails to download, or its backend will not start. What should I check?
 
